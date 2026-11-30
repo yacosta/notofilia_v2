@@ -102,10 +102,10 @@ describe('Tim Prusmack Educational $1 print, 12/250', () => {
     const { milestones, catalogPieceForHolding } = await import('../lib/milestones.ts');
     const { collectionNoteSeeds } = await import('./collection-note-catalog.ts');
     assert.equal(milestones[0]?.holdingId, 'us-15-centavos-fraccional-1869');
-    assert.match(milestones[0]?.href ?? '', /50-centavos-fraccionarios-1875/);
+    assert.match(milestones[0]?.href ?? '', /15-centavos-fraccional-1869/);
     assert.match(
       milestones[0]?.image ?? '',
-      /united-states-fractional-50-cents-series-1875-crawford-fr1381/,
+      /united-states-fractional-15-cents-fourth-issue-columbia-fr1269/,
     );
     assert.equal(
       milestones.some((row) => row.holdingId === 'us-prusmack-educational-1-dolar-1896-12-250'),
