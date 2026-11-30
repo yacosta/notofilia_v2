@@ -82,15 +82,15 @@ describe('US Confederate T-68 $10 serial 83148', () => {
     ].join('\n');
     assert.doesNotMatch(publicCopy, /precio|hammer|realized|estimate/i);
     const { milestones } = await import('../lib/milestones.ts');
-    assert.equal(milestones[0]?.holdingId, 'us-50-centavos-fraccionarios-1875');
-    assert.match(milestones[0]?.href ?? '', /50-centavos-fraccionarios-1875/);
+    assert.equal(milestones[0]?.holdingId, 'us-15-centavos-fraccional-1869');
+    assert.match(milestones[0]?.href ?? '', /15-centavos-fraccional-1869/);
     assert.match(
       milestones[0]?.image ?? '',
-      /united-states-fractional-50-cents-series-1875-crawford-fr1381/,
+      /united-states-fractional-15-cents-fourth-issue-columbia-fr1269/,
     );
-    assert.equal(additions.at(-1)?.id, 'us-50-centavos-fraccionarios-1875');
+    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
     assert.equal(additions.at(-1)?.kind, 'banknote');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-50-centavos-fraccionarios-1875');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
     assert.equal(
       additions.filter((row) => row.id === 'us-csa-1864-10-83148').length,
       1,

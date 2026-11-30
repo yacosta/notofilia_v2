@@ -57,10 +57,10 @@ describe('Fractional Currency 10¢ Series of 1874 (P#122)', () => {
     assert.equal(note.metaDescription.es.length <= META_DESCRIPTION_MAX, true);
     assert.equal(note.metaDescription.en.length <= META_DESCRIPTION_MAX, true);
     assert.equal(additions.filter((row) => row.id === 'us-10-centavos-fraccional-1874').length, 1);
-    assert.equal(additions.at(-1)?.id, 'us-50-centavos-fraccionarios-1875');
+    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
     assert.equal(additions.at(-1)?.kind, 'banknote');
     assert.equal(catalogAdditions.filter((row) => row.id === 'us-10-centavos-fraccional-1874').length, 1);
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-50-centavos-fraccionarios-1875');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
   });
 
   it('names the scans for search and keeps the supplied frame', () => {

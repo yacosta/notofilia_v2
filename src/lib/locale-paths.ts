@@ -219,6 +219,11 @@ export const PATH_PREFIX_PAIRS: PathPair[] = [
     aliases: ['/coleccion/united-states/10-cents-fractional-currency-1874/'],
   },
   {
+    es: '/coleccion/estados-unidos/15-centavos-fraccional-1869/',
+    en: '/collection/united-states/15-cents-fractional-currency-1869/',
+    aliases: ['/coleccion/united-states/15-cents-fractional-currency-1869/'],
+  },
+  {
     es: '/coleccion/estados-unidos/5-dolares-city-bank-new-haven/',
     en: '/collection/united-states/5-dollars-city-bank-new-haven/',
     aliases: ['/coleccion/united-states/5-dollars-city-bank-new-haven/'],
@@ -768,6 +773,8 @@ export function englishRedirects(): Record<string, string> {
     '/en/coleccion/estados-unidos/5-dolares-city-bank-new-haven/',
     '/en/coleccion/estados-unidos/10-centavos-fraccional-1874/',
     '/en/coleccion/united-states/10-cents-fractional-currency-1874/',
+    '/en/coleccion/estados-unidos/15-centavos-fraccional-1869/',
+    '/en/coleccion/united-states/15-cents-fractional-currency-1869/',
     '/en/coleccion/estados-unidos/5-dolares-continental-1779/',
     '/en/coleccion/estados-unidos/5-chelines-pensilvania-1773/',
     '/en/coleccion/estados-unidos/2-chelines-6-peniques-pensilvania-1773/',

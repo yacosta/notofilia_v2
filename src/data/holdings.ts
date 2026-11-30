@@ -267,6 +267,7 @@ export const additions: Holding[] = [
   { id: 'us-frn-2003-2-minneapolis-i00011690', kind: 'banknote', country: 'US' },
   { id: 'us-10-centavos-fraccional-1874', kind: 'banknote', country: 'US' },
   { id: 'us-50-centavos-fraccionarios-1875', kind: 'banknote', country: 'US' },
+  { id: 'us-15-centavos-fraccional-1869', kind: 'banknote', country: 'US' },
 ];
 
 /** Newly added catalog records (fichas), independent of piece counts. */
@@ -458,6 +459,7 @@ export const catalogAdditions: CatalogEntry[] = [
   { id: 'us-frn-2003-2-minneapolis-i00011690' },
   { id: 'us-10-centavos-fraccional-1874' },
   { id: 'us-50-centavos-fraccionarios-1875' },
+  { id: 'us-15-centavos-fraccional-1869' },
 ];
 
 export type CollectionStats = {

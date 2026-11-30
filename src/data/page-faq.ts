@@ -381,8 +381,18 @@ export const seriesFaqs: Record<string, FaqItem[]> = {
         en: 'What are National Bank Notes, Fractional Currency, and Coin Notes?',
       },
       answer: {
-        es: 'Tres clases federales. Los National Bank Notes (1863–1935) los emitieron bancos con carta, respaldados por bonos del Tesoro, con el nombre de la plaza y el número de charter; en esta colección aún no hay uno documentado. La Fractional Currency (1862–1876) fue papel de 3 a 50 centavos cuando desapareció la moneda; ya tienen ficha el 10 centavos de la Quinta Emisión, serie de 1874, P#122, y el 50 centavos, Fr. 1381. Los Treasury Notes o Coin Notes (1890–1891) vienen de la Sherman Silver Purchase Act y aún no tienen ficha; la Educational Series de 1896 es un certificado de plata, no esa clase.',
-        en: 'Three federal classes. National Bank Notes (1863–1935) were issued by chartered banks, secured by Treasury bonds, with the town name and charter number; this collection does not yet hold a documented example. Fractional Currency (1862–1876) was 3¢-to-50¢ paper when coin disappeared; the Fifth Issue 10¢, Series of 1874, P#122, and the Fifth Issue 50¢, Fr. 1381, already have note pages. Treasury or Coin Notes (1890–1891) come from the Sherman Silver Purchase Act and still have no note page; the 1896 Educational Series is a Silver Certificate issue, not that class.',
+        es: 'Tres clases federales. Los National Bank Notes (1863–1935) los emitieron bancos con carta, respaldados por bonos del Tesoro, con el nombre de la plaza y el número de charter; en esta colección aún no hay uno documentado. La Fractional Currency (1862–1876) fue papel de 3 a 50 centavos cuando desapareció la moneda; ya tienen ficha el 15 centavos de la Cuarta Emisión, Fr. 1269 provisional, el 10 centavos de la Quinta Emisión, serie de 1874, P#122, y el 50 centavos, Fr. 1381. Los Treasury Notes o Coin Notes (1890–1891) vienen de la Sherman Silver Purchase Act y aún no tienen ficha; la Educational Series de 1896 es un certificado de plata, no esa clase.',
+        en: 'Three federal classes. National Bank Notes (1863–1935) were issued by chartered banks, secured by Treasury bonds, with the town name and charter number; this collection does not yet hold a documented example. Fractional Currency (1862–1876) was 3¢-to-50¢ paper when coin disappeared; the Fourth Issue 15¢, Fr. 1269 provisional, the Fifth Issue 10¢, Series of 1874, P#122, and the Fifth Issue 50¢, Fr. 1381, already have note pages. Treasury or Coin Notes (1890–1891) come from the Sherman Silver Purchase Act and still have no note page; the 1896 Educational Series is a Silver Certificate issue, not that class.',
+      },
+    },
+    {
+      question: {
+        es: '¿Qué es el 15 centavos Fractional Currency Fr. 1269?',
+        en: 'What is the Fractional Currency 15¢ Fr. 1269?',
+      },
+      answer: {
+        es: 'Es un billete fraccionario de la Cuarta Emisión (1869–1875), P#116c · N#213520 · Fr. 1269 provisional, con busto alegórico de Columbia, sello rojo grande del Tesoro, fibras violetas y extremo derecho teñido de azul, y firmas Allison–Spinner. El anverso lleva el pie National Bank Note Co., New York; el reverso, American Bank Note Co., New York. No lleva serial impreso. Las fibras violetas y el extremo azul descartan Fr. 1267/1268 (fibras rosadas); el diámetro exacto del sello frente al Fr. 1271 no se midió en esta fotografía. Sin encapsular.',
+        en: 'It is a Fourth Issue fractional note (1869–1875), P#116c · N#213520 · Fr. 1269 provisional, with an allegorical bust of Columbia, a large red Treasury seal, violet fibers and a blue-tinted right end, and Allison–Spinner signatures. The face imprint is National Bank Note Co., New York; the reverse, American Bank Note Co., New York. No serial was printed. Violet fibers and the blue end rule out Fr. 1267/1268 (pink fibers); the exact seal diameter versus Fr. 1271 was not measured from this photograph. Unslabbed.',
       },
     },
     {

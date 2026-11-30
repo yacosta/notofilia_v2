@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-25T17:07:56.166Z",
+  "generatedAt": "2026-11-30T20:23:06.023Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -6774,6 +6774,45 @@
       "title": {
         "es": "50 centavos · Fractional Currency · 1875",
         "en": "50¢ · Fractional Currency · 1875"
+      }
+    },
+    {
+      "pieceId": "15-centavos-fraccional-1869",
+      "face": "front",
+      "hash": "89656e1501256514",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/15-centavos-fraccional-1869/",
+      "pick": "P#116c · N#213520",
+      "image": "/images/catalog/united-states/united-states-fractional-15-cents-fourth-issue-columbia-fr1269-composite.jpg",
+      "title": {
+        "es": "15 centavos · Fractional Currency · Cuarta Emisión",
+        "en": "15 cents · Fractional Currency · Fourth Issue"
+      }
+    },
+    {
+      "pieceId": "15-centavos-fraccional-1869",
+      "face": "front",
+      "hash": "026aa4645ae229b2",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/15-centavos-fraccional-1869/",
+      "pick": "P#116c · N#213520",
+      "image": "/images/catalog/united-states/united-states-fractional-15-cents-fourth-issue-columbia-fr1269-front.jpg",
+      "title": {
+        "es": "15 centavos · Fractional Currency · Cuarta Emisión",
+        "en": "15 cents · Fractional Currency · Fourth Issue"
+      }
+    },
+    {
+      "pieceId": "15-centavos-fraccional-1869",
+      "face": "back",
+      "hash": "8423890bae496113",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/15-centavos-fraccional-1869/",
+      "pick": "P#116c · N#213520",
+      "image": "/images/catalog/united-states/united-states-fractional-15-cents-fourth-issue-columbia-fr1269-back.jpg",
+      "title": {
+        "es": "15 centavos · Fractional Currency · Cuarta Emisión",
+        "en": "15 cents · Fractional Currency · Fourth Issue"
       }
     },
     {

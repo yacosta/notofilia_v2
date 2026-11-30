@@ -315,6 +315,10 @@ describe('locale path mapping', () => {
       '/en/collection/united-states/50-cents-fractional-1875/',
     );
     assert.equal(
+      localizePath('/coleccion/estados-unidos/15-centavos-fraccional-1869/', 'en'),
+      '/en/collection/united-states/15-cents-fractional-currency-1869/',
+    );
+    assert.equal(
       localizePath('/coleccion/estados-unidos/10-dolares-hawaii-1934a/', 'en'),
       '/en/collection/united-states/10-dollars-hawaii-1934a/',
     );

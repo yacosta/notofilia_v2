@@ -172,8 +172,8 @@ export const unitedStatesChapters: UnitedStatesChapter[] = [
       en: 'Paper from 3¢ to 50¢ for everyday change when coin vanished from circulation.',
     },
     body: {
-      es: 'Durante la Guerra Civil el atesoramiento de plata y oro dejó el comercio sin cambio. El Tesoro respondió con papel fraccionario: primero Postage Currency, en 1862, y luego cinco emisiones de Fractional Currency hasta 1876. El BEP sitúa en 1863 la primera moneda producida enteramente en el Tesoro, en 5, 10, 25 y 50 centavos; emisiones posteriores añadieron 3 y 15 centavos. No es el scrip conmemorativo de Baraboo ni los fraccionarios de los certificados de pago militar. Friedberg les dedica su propio apartado. Ya tiene ficha el 10 centavos de la Quinta Emisión, serie de 1874, P#122 · N#203351, retrato de William M. Meredith, sello rojo, firmas Allison–Spinner, sin serial impreso. Ya tiene ficha el 50 centavos de la quinta emisión, serie de 1875, Fr. 1381, retrato de William H. Crawford, sello rojo y extremo derecho teñido de azul; el serial no se lee en las fotografías. Un Pick o un año no identifican el objeto: lo identifica el serial, si se lee, o la huella combinada cuando no.',
-      en: 'During the Civil War, hoarding of silver and gold left everyday trade without change. The Treasury answered with fractional paper: first Postage Currency, in 1862, then five issues of Fractional Currency through 1876. The BEP dates to 1863 the first currency produced entirely at the Treasury, in 5¢, 10¢, 25¢, and 50¢; later issues added 3¢ and 15¢. This is not Baraboo commemorative scrip, nor the fractionals of Military Payment Certificates. Friedberg gives the class its own section. The Fifth Issue 10¢, Series of 1874, P#122 · N#203351, portrait of William M. Meredith, red seal, Allison–Spinner signatures, with no printed serial, already has a note page. The Fifth Issue 50¢, Series of 1875, Fr. 1381, with William H. Crawford’s portrait, a red seal, and a blue-tinted right end, already has a note page; the serial is not readable on the photographs. A Pick number or a year does not identify the object: the serial does, when one can be read, or the combined fingerprint when it cannot.',
+      es: 'Durante la Guerra Civil el atesoramiento de plata y oro dejó el comercio sin cambio. El Tesoro respondió con papel fraccionario: primero Postage Currency, en 1862, y luego cinco emisiones de Fractional Currency hasta 1876. El BEP sitúa en 1863 la primera moneda producida enteramente en el Tesoro, en 5, 10, 25 y 50 centavos; emisiones posteriores añadieron 3 y 15 centavos. No es el scrip conmemorativo de Baraboo ni los fraccionarios de los certificados de pago militar. Friedberg les dedica su propio apartado. Ya tiene ficha el 15 centavos de la Cuarta Emisión (1869–1875), Columbia, P#116c · N#213520 · Fr. 1269 (provisional), sello rojo grande, fibras violetas y extremo derecho teñido de azul, firmas Allison–Spinner, sin serial impreso. Ya tiene ficha el 10 centavos de la Quinta Emisión, serie de 1874, P#122 · N#203351, retrato de William M. Meredith, sello rojo, firmas Allison–Spinner, sin serial impreso. Ya tiene ficha el 50 centavos de la quinta emisión, serie de 1875, Fr. 1381, retrato de William H. Crawford, sello rojo y extremo derecho teñido de azul; el serial no se lee en las fotografías. Un Pick o un año no identifican el objeto: lo identifica el serial, si se lee, o la huella combinada cuando no.',
+      en: 'During the Civil War, hoarding of silver and gold left everyday trade without change. The Treasury answered with fractional paper: first Postage Currency, in 1862, then five issues of Fractional Currency through 1876. The BEP dates to 1863 the first currency produced entirely at the Treasury, in 5¢, 10¢, 25¢, and 50¢; later issues added 3¢ and 15¢. This is not Baraboo commemorative scrip, nor the fractionals of Military Payment Certificates. Friedberg gives the class its own section. The Fourth Issue 15¢ (1869–1875), Columbia, P#116c · N#213520 · Fr. 1269 (provisional), large red seal, violet fibers and a blue-tinted right end, Allison–Spinner signatures, with no printed serial, already has a note page. The Fifth Issue 10¢, Series of 1874, P#122 · N#203351, portrait of William M. Meredith, red seal, Allison–Spinner signatures, with no printed serial, already has a note page. The Fifth Issue 50¢, Series of 1875, Fr. 1381, with William H. Crawford’s portrait, a red seal, and a blue-tinted right end, already has a note page; the serial is not readable on the photographs. A Pick number or a year does not identify the object: the serial does, when one can be read, or the combined fingerprint when it cannot.',
     },
   },
   {
@@ -409,7 +409,7 @@ export const seriesCopy = {
       'El papel moneda público nació en América, no en Europa. El 10 de diciembre de 1690, Massachusetts autorizó las «bills of credit» para financiar una guerra; el U.S. Currency Education Program y el Newman Numismatic Portal lo registran como el primer papel moneda público de Occidente. Las trece colonias siguieron el modelo. En 1775, el Congreso Continental emitió los Continentals: sin respaldo metálico y falsificados por el enemigo, su desplome de valor acuñó la expresión «not worth a Continental».',
       'En el siglo XIX el comercio cotidiano corrió sobre billetes de bancos estatales —obsolete notes o broken banknotes en la jerga, catalogadas por Haxby—. La American Numismatic Society sitúa el fin de esa pluralidad en la Guerra Civil: un impuesto del 10 % sobre el papel privado y la National Banking Act de 1863, que introdujo los National Bank Notes (1863–1935). El primer papel federal de circulación general fueron los Demand Notes de 1861 —el origen del apodo «greenback»—; los United States Notes de 1862 los sustituyeron como medio de curso legal. El atesoramiento de metal trajo la Fractional Currency (1862–1876). En el Sur circuló el grayback confederado, sin respaldo metálico, hasta la ley del 17 de febrero de 1864.',
       'Siguieron los Gold Certificates (1865), los Silver Certificates (1878) y los Treasury Notes o Coin Notes de 1890–1891, autorizados por la Sherman Silver Purchase Act. La Educational Series de 1896 —History Instructing Youth— es un certificado de plata, no un Coin Note. La Federal Reserve Act de 1913 creó el banco central y dos tipos de papel: Federal Reserve Notes y, como moneda de emergencia, Federal Reserve Bank Notes. En 1929 el BEP recortó el formato cerca de un 30 % —serie impresa 1928, de ocho a doce billetes por pliego—: esa línea divide el tamaño grande del pequeño. El BEP dejó de entregar United States Notes en 1971; hoy solo se emiten FRN. La Segunda Guerra Mundial marcó certificados de plata y FRN con sobrecarga HAWAII y el 1 dólar 1935-A de sello amarillo para África del Norte.',
-      'Esta vitrina no es un catálogo completo de la notafilia estadounidense: es el inventario de los ejemplares que se documentarán aquí, con referencias a Friedberg, Haxby, Schwan, Criswell o Pick cuando existan. Ya tienen ficha el 5 dólares continental del 14 de enero de 1779 (Fr. CC-91; el serial manuscrito no se lee), el 5 chelines de Pensilvania del 1 de octubre de 1773 (Fr. PA-166, serial 9733), el 2 chelines y 6 peniques de Pensilvania del 1 de octubre de 1773 (Fr. PA-165), serial 21251, el 20 chelines de Rhode Island de mayo de 1786 (Fr. RI-298), serial 6229, el 20 chelines de Connecticut del 1 de junio de 1780 (Fr. CT-231), serial 8495, el 1 dólar remainder del State Bank at New Brunswick (Haxby NJ-350 G16a), el 5 dólares remainder del City Bank of New Haven (Haxby CT-265 G52b, plancha A, sin serial), el 50 dólares remainder del Canal Bank de Nueva Orleans (Haxby LA-105 G46a, plancha D, sin serial), el 100 dólares confederado T-40 de agosto de 1862, serial 36830, el 100 dólares confederado T-41 del 8 de septiembre de 1862, serial 11657, plancha L, el 5 dólares confederado T-69 de 1864, serial 6164, el 10 dólares confederado T-68 de 1864, serial 83148, 9.ª serie, plancha F, el 20 dólares T-67, serial 74523, el 2 dólares United States Note de la serie 1917 (P#188(4); Fr. 60), serial B50400302A, el 5 dólares United States Note de la serie 1907 (P#186(9); Fr. 91), serial M12980830, el 1 dólar United States Note de la serie 1917 (P#187(5); Fr. 39), serial T55297699A, plancha G, el 1 dólar United States Note de la serie 1928 (P#377; Fr. 1500), serial A01772521A, reverso Funnyback, el 5 dólares United States Note de la serie 1963 (P#383; Fr. 1536), serial A26583630A, el 5 dólares United States Note de la serie 1963 con estrella (P#383; Fr. 1536★), serial ★02955091A, el 10 dólares Federal Reserve Note de 1934 del distrito de Chicago, serial G30986728A, el 10 dólares de 1934 A del mismo distrito, serial G74025286A, el 10 dólares de 1934 A del distrito de Cleveland, serial D78652996A, el 10 dólares de 1934 A del distrito de Filadelfia, serial C46924254A, el 10 dólares de 1934 A del distrito de Nueva York, serial B42488184B, el 10 dólares de 1934 C del distrito de Kansas City, serial J55894000A, cara ancha, Fr. 2008-J, el 10 dólares de 1934 D del distrito de Richmond, serial E60822246B, el 500 dólares de 1934 A del distrito de Nueva York, serial B00286799A, el 1.000 dólares de 1934 A del mismo distrito, serial B00411221A, el 1 dólar de 2003 del distrito de Atlanta, reemplazo F05033622★, el 2 dólares de 2003 del distrito de San Luis, reemplazo H00010418★, el 2 dólares de 2003 del distrito de Minneapolis, estrella de coleccionista I00011690★, el 1 dólar certificado de plata Educational Series de 1896 (Fr. 224), serial B3207078, el 2 dólares certificado de plata Educational Series de 1896 (P#336(1); Fr. 247), serial 1712091, plancha C, el 5 dólares certificado de plata Educational Series de 1896 (P#337(3); Fr. 270), serial 31528195, plancha C, el 1 dólar certificado de plata serie 1928 (Funnyback; Fr. 1600), serial H86110669A, el 1 dólar certificado de plata serie 1928 A (Funnyback; Fr. 1601), serial D00508932B, el 1 dólar HAWAII serie 1935 A (Fr. 2300), serial S40499058C, el 1 dólar de sello amarillo serie 1935 A (Fr. 2306), serial B52497547C, el mismo tipo, serial C78095129C, bloque C–C, el 1 dólar certificado de plata serie 1935 A de sello azul (P#416a; Fr. 1608), serial V94411136B, el 1 dólar experimental S serie 1935 A (P#416AS; Fr. 1610), serial S74796042C, el 1 dólar experimental R serie 1935 A (P#416AR; Fr. 1609), serial S71208111C, el 1 dólar certificado de plata serie 1935 C con estrella (P#416c; Fr. 1612★), serial ★25885207B, el 5 dólares HAWAII serie 1934 A (P#38; Fr. 2302), seriales L68013147A y L69086875A, el 10 dólares HAWAII serie 1934 A (P#40; Fr. 2303), serial L45104670B, el 20 dólares HAWAII serie 1934 A (Fr. 2305), seriales L85934593A y L86654132A, el 1 dólar certificado de plata serie 1957 B, serial S35513454A, y, en Misceláneos, el 1 dólar serie 2006 del distrito de Dallas estampado para Where’s George?, serial K46602688C, el billete de prueba Giori uniface del Lincoln Memorial, hacia los años 1970, sin serial, el 5¢ del scrip de Baraboo de 1933, John Ringling, serial A4895, el 10¢ del mismo scrip, Chas. Ringling, serial A2844, el 15¢, Al. T. Ringling, serial A2819, el 50¢, A. C. Ringling, serial A1054, y el 1 dólar, Ringling Bros., serial A2002, y la estampa de Tim Prusmack del anverso del 1 dólar Educational de 1896, número 12 de 250, el 10 centavos Fractional Currency de la Quinta Emisión, serie de 1874 (P#122), Meredith, sin serial, y el 50 centavos Fractional Currency de la quinta emisión, serie de 1875 (P#124; Fr. 1381), extremo azul, serial ilegible en las fotografías. Las demás se publicarán como en Filipinas, a medida que se vayan fotografiando. Caben también el pop art de Rency, certificados de pago militar (MPC), cupones USDA y otros billetes de prueba.',    ],
+      'Esta vitrina no es un catálogo completo de la notafilia estadounidense: es el inventario de los ejemplares que se documentarán aquí, con referencias a Friedberg, Haxby, Schwan, Criswell o Pick cuando existan. Ya tienen ficha el 5 dólares continental del 14 de enero de 1779 (Fr. CC-91; el serial manuscrito no se lee), el 5 chelines de Pensilvania del 1 de octubre de 1773 (Fr. PA-166, serial 9733), el 2 chelines y 6 peniques de Pensilvania del 1 de octubre de 1773 (Fr. PA-165), serial 21251, el 20 chelines de Rhode Island de mayo de 1786 (Fr. RI-298), serial 6229, el 20 chelines de Connecticut del 1 de junio de 1780 (Fr. CT-231), serial 8495, el 1 dólar remainder del State Bank at New Brunswick (Haxby NJ-350 G16a), el 5 dólares remainder del City Bank of New Haven (Haxby CT-265 G52b, plancha A, sin serial), el 50 dólares remainder del Canal Bank de Nueva Orleans (Haxby LA-105 G46a, plancha D, sin serial), el 100 dólares confederado T-40 de agosto de 1862, serial 36830, el 100 dólares confederado T-41 del 8 de septiembre de 1862, serial 11657, plancha L, el 5 dólares confederado T-69 de 1864, serial 6164, el 10 dólares confederado T-68 de 1864, serial 83148, 9.ª serie, plancha F, el 20 dólares T-67, serial 74523, el 2 dólares United States Note de la serie 1917 (P#188(4); Fr. 60), serial B50400302A, el 5 dólares United States Note de la serie 1907 (P#186(9); Fr. 91), serial M12980830, el 1 dólar United States Note de la serie 1917 (P#187(5); Fr. 39), serial T55297699A, plancha G, el 1 dólar United States Note de la serie 1928 (P#377; Fr. 1500), serial A01772521A, reverso Funnyback, el 5 dólares United States Note de la serie 1963 (P#383; Fr. 1536), serial A26583630A, el 5 dólares United States Note de la serie 1963 con estrella (P#383; Fr. 1536★), serial ★02955091A, el 10 dólares Federal Reserve Note de 1934 del distrito de Chicago, serial G30986728A, el 10 dólares de 1934 A del mismo distrito, serial G74025286A, el 10 dólares de 1934 A del distrito de Cleveland, serial D78652996A, el 10 dólares de 1934 A del distrito de Filadelfia, serial C46924254A, el 10 dólares de 1934 A del distrito de Nueva York, serial B42488184B, el 10 dólares de 1934 C del distrito de Kansas City, serial J55894000A, cara ancha, Fr. 2008-J, el 10 dólares de 1934 D del distrito de Richmond, serial E60822246B, el 500 dólares de 1934 A del distrito de Nueva York, serial B00286799A, el 1.000 dólares de 1934 A del mismo distrito, serial B00411221A, el 1 dólar de 2003 del distrito de Atlanta, reemplazo F05033622★, el 2 dólares de 2003 del distrito de San Luis, reemplazo H00010418★, el 2 dólares de 2003 del distrito de Minneapolis, estrella de coleccionista I00011690★, el 1 dólar certificado de plata Educational Series de 1896 (Fr. 224), serial B3207078, el 2 dólares certificado de plata Educational Series de 1896 (P#336(1); Fr. 247), serial 1712091, plancha C, el 5 dólares certificado de plata Educational Series de 1896 (P#337(3); Fr. 270), serial 31528195, plancha C, el 1 dólar certificado de plata serie 1928 (Funnyback; Fr. 1600), serial H86110669A, el 1 dólar certificado de plata serie 1928 A (Funnyback; Fr. 1601), serial D00508932B, el 1 dólar HAWAII serie 1935 A (Fr. 2300), serial S40499058C, el 1 dólar de sello amarillo serie 1935 A (Fr. 2306), serial B52497547C, el mismo tipo, serial C78095129C, bloque C–C, el 1 dólar certificado de plata serie 1935 A de sello azul (P#416a; Fr. 1608), serial V94411136B, el 1 dólar experimental S serie 1935 A (P#416AS; Fr. 1610), serial S74796042C, el 1 dólar experimental R serie 1935 A (P#416AR; Fr. 1609), serial S71208111C, el 1 dólar certificado de plata serie 1935 C con estrella (P#416c; Fr. 1612★), serial ★25885207B, el 5 dólares HAWAII serie 1934 A (P#38; Fr. 2302), seriales L68013147A y L69086875A, el 10 dólares HAWAII serie 1934 A (P#40; Fr. 2303), serial L45104670B, el 20 dólares HAWAII serie 1934 A (Fr. 2305), seriales L85934593A y L86654132A, el 1 dólar certificado de plata serie 1957 B, serial S35513454A, y, en Misceláneos, el 1 dólar serie 2006 del distrito de Dallas estampado para Where’s George?, serial K46602688C, el billete de prueba Giori uniface del Lincoln Memorial, hacia los años 1970, sin serial, el 5¢ del scrip de Baraboo de 1933, John Ringling, serial A4895, el 10¢ del mismo scrip, Chas. Ringling, serial A2844, el 15¢, Al. T. Ringling, serial A2819, el 50¢, A. C. Ringling, serial A1054, y el 1 dólar, Ringling Bros., serial A2002, y la estampa de Tim Prusmack del anverso del 1 dólar Educational de 1896, número 12 de 250, el 15 centavos Fractional Currency de la Cuarta Emisión (1869–1875), Columbia (P#116c; Fr. 1269 provisional), sin serial, el 10 centavos Fractional Currency de la Quinta Emisión, serie de 1874 (P#122), Meredith, sin serial, y el 50 centavos Fractional Currency de la quinta emisión, serie de 1875 (P#124; Fr. 1381), extremo azul, serial ilegible en las fotografías. Las demás se publicarán como en Filipinas, a medida que se vayan fotografiando. Caben también el pop art de Rency, certificados de pago militar (MPC), cupones USDA y otros billetes de prueba.',    ],
     viewNote: 'Ver la ficha',
     viewRencyCase: 'Abrir la vitrina de Rency',
     viewMiscCase: 'Abrir la vitrina de Misceláneos',
@@ -436,7 +436,7 @@ export const seriesCopy = {
       'Public paper money was born in America, not in Europe. On 10 December 1690 Massachusetts authorized “bills of credit” to finance a war; the U.S. Currency Education Program and the Newman Numismatic Portal record it as the first public paper money in the Western world. The thirteen colonies followed the model. In 1775 the Continental Congress issued the Continentals: unbacked and counterfeited by the enemy, their collapse in value coined the expression “not worth a Continental.”',
       'In the nineteenth century everyday trade ran on state-bank notes — obsolete or broken banknotes in the jargon, catalogued by Haxby. The American Numismatic Society places the end of that plurality in the Civil War: a 10 percent tax on private paper and the National Banking Act of 1863, which introduced National Bank Notes (1863–1935). The first federal paper of general circulation was the Demand Notes of 1861 — the origin of the nickname “greenback”; United States Notes of 1862 replaced them as legal tender. Coin hoarding brought Fractional Currency (1862–1876). In the South the unbacked Confederate grayback circulated through the act of 17 February 1864.',
       'Gold Certificates (1865), Silver Certificates (1878), and Treasury or Coin Notes of 1890–1891, authorized by the Sherman Silver Purchase Act, followed. The 1896 Educational Series — History Instructing Youth — is a Silver Certificate issue, not a Coin Note. The Federal Reserve Act of 1913 created the central bank and two kinds of paper: Federal Reserve Notes and, as emergency currency, Federal Reserve Bank Notes. In 1929 the BEP cut the format by about 30 percent — printed Series 1928, eight notes per sheet to twelve — the line that divides large size from small size. The BEP stopped delivering United States Notes in 1971; today only FRNs are issued. The Second World War marked silver certificates and FRNs with the HAWAII overprint and the 1935-A yellow-seal $1 for North Africa.',
-      'This case is not a complete catalog of United States notaphily: it is the inventory of the pieces that will be documented here, with Friedberg, Haxby, Schwan, Criswell, or Pick references when they exist. The Continental $5 of 14 January 1779 (Fr. CC-91; the manuscript serial is unreadable), the Pennsylvania 5 shillings of 1 October 1773 (Fr. PA-166, serial 9733), the Pennsylvania 2 shillings and 6 pence of 1 October 1773 (Fr. PA-165), serial 21251, the Rhode Island 20 shillings of May 1786 (Fr. RI-298), serial 6229, the Connecticut 20 shillings of 1 June 1780 (Fr. CT-231), serial 8495, the State Bank at New Brunswick $1 remainder (Haxby NJ-350 G16a), the City Bank of New Haven $5 remainder (Haxby CT-265 G52b, plate A, no serial), the Canal Bank of New Orleans $50 remainder (Haxby LA-105 G46a, plate D, no serial), the Confederate T-40 $100 of August 1862, serial 36830, the Confederate T-41 $100 of 8 September 1862, serial 11657, plate L, the 1864 Confederate T-69 $5, serial 6164, the 1864 Confederate T-68 $10, serial 83148, 9th series, plate F, the T-67 $20, serial 74523, the Series 1917 United States Note $2 (P#188(4); Fr. 60), serial B50400302A, the Series 1907 United States Note $5 (P#186(9); Fr. 91), serial M12980830, the Series 1917 United States Note $1 (P#187(5); Fr. 39), serial T55297699A, plate G, the Series 1928 United States Note $1 (P#377; Fr. 1500), serial A01772521A, Funnyback reverse, the Series 1963 United States Note $5 (P#383; Fr. 1536), serial A26583630A, the Series 1963 United States Note $5 star (P#383; Fr. 1536★), serial ★02955091A, the Series 1934 Chicago Federal Reserve Note $10, serial G30986728A, the Series 1934A $10 of the same district, serial G74025286A, the Series 1934A Cleveland $10, serial D78652996A, the Series 1934A Philadelphia $10, serial C46924254A, the Series 1934A New York $10, serial B42488184B, the Series 1934C Kansas City $10, serial J55894000A, wide face, Fr. 2008-J, the Series 1934D Richmond $10, serial E60822246B, the Series 1934A New York $500, serial B00286799A, the Series 1934A New York $1,000, serial B00411221A, the Series 2003 Atlanta $1 star replacement F05033622★, the Series 2003 St. Louis $2 star replacement H00010418★, the Series 2003 Minneapolis $2 collector star I00011690★, the 1896 Educational Series $1 Silver Certificate (Fr. 224), serial B3207078, the 1896 Educational Series $2 Silver Certificate (P#336(1); Fr. 247), serial 1712091, plate C, the 1896 Educational Series $5 Silver Certificate (P#337(3); Fr. 270), serial 31528195, plate C, the Series 1928 $1 Silver Certificate (Funnyback; Fr. 1600), serial H86110669A, the Series 1928A $1 Silver Certificate (Funnyback; Fr. 1601), serial D00508932B, the Series 1935A HAWAII $1 (Fr. 2300), serial S40499058C, the Series 1935A yellow-seal $1 (Fr. 2306), serial B52497547C, the same type, serial C78095129C, C–C block, the ordinary blue-seal Series 1935A $1 (P#416a; Fr. 1608), serial V94411136B, the Series 1935A S-experimental $1 (P#416AS; Fr. 1610), serial S74796042C, the Series 1935A R-experimental $1 (P#416AR; Fr. 1609), serial S71208111C, the blue-seal Series 1935C $1 star replacement (P#416c; Fr. 1612★), serial ★25885207B, the Series 1934A HAWAII $5 (P#38; Fr. 2302), serials L68013147A and L69086875A, the Series 1934A HAWAII $10 (P#40; Fr. 2303), serial L45104670B, the Series 1934A HAWAII $20 (Fr. 2305), serials L85934593A and L86654132A, the Series 1957-B $1 Silver Certificate, serial S35513454A, and, under Miscellaneous, the Series 2006 Dallas $1 stamped for Where’s George?, serial K46602688C, the uniface Giori Lincoln Memorial test note, ca. 1970s, with no serial, the 1933 Baraboo 5¢ scrip, John Ringling, serial A4895, the 10¢ of the same scrip, Chas. Ringling, serial A2844, the 15¢, Al. T. Ringling, serial A2819, the 50¢, A. C. Ringling, serial A1054, and the $1, Ringling Bros., serial A2002, the Tim Prusmack print of the 1896 Educational $1 face, number 12 of 250, the Fifth Issue Fractional Currency 10¢, Series of 1874 (P#122), Meredith, with no serial, and the Fifth Issue Fractional Currency 50¢, Series of 1875 (P#124; Fr. 1381), blue end, serial unreadable on the photographs, already have note pages. Further pieces will be published as they are photographed, as in the Philippines case. Rency pop art, Military Payment Certificates, USDA food coupons, and other test notes belong here as well.',    ],
+      'This case is not a complete catalog of United States notaphily: it is the inventory of the pieces that will be documented here, with Friedberg, Haxby, Schwan, Criswell, or Pick references when they exist. The Continental $5 of 14 January 1779 (Fr. CC-91; the manuscript serial is unreadable), the Pennsylvania 5 shillings of 1 October 1773 (Fr. PA-166, serial 9733), the Pennsylvania 2 shillings and 6 pence of 1 October 1773 (Fr. PA-165), serial 21251, the Rhode Island 20 shillings of May 1786 (Fr. RI-298), serial 6229, the Connecticut 20 shillings of 1 June 1780 (Fr. CT-231), serial 8495, the State Bank at New Brunswick $1 remainder (Haxby NJ-350 G16a), the City Bank of New Haven $5 remainder (Haxby CT-265 G52b, plate A, no serial), the Canal Bank of New Orleans $50 remainder (Haxby LA-105 G46a, plate D, no serial), the Confederate T-40 $100 of August 1862, serial 36830, the Confederate T-41 $100 of 8 September 1862, serial 11657, plate L, the 1864 Confederate T-69 $5, serial 6164, the 1864 Confederate T-68 $10, serial 83148, 9th series, plate F, the T-67 $20, serial 74523, the Series 1917 United States Note $2 (P#188(4); Fr. 60), serial B50400302A, the Series 1907 United States Note $5 (P#186(9); Fr. 91), serial M12980830, the Series 1917 United States Note $1 (P#187(5); Fr. 39), serial T55297699A, plate G, the Series 1928 United States Note $1 (P#377; Fr. 1500), serial A01772521A, Funnyback reverse, the Series 1963 United States Note $5 (P#383; Fr. 1536), serial A26583630A, the Series 1963 United States Note $5 star (P#383; Fr. 1536★), serial ★02955091A, the Series 1934 Chicago Federal Reserve Note $10, serial G30986728A, the Series 1934A $10 of the same district, serial G74025286A, the Series 1934A Cleveland $10, serial D78652996A, the Series 1934A Philadelphia $10, serial C46924254A, the Series 1934A New York $10, serial B42488184B, the Series 1934C Kansas City $10, serial J55894000A, wide face, Fr. 2008-J, the Series 1934D Richmond $10, serial E60822246B, the Series 1934A New York $500, serial B00286799A, the Series 1934A New York $1,000, serial B00411221A, the Series 2003 Atlanta $1 star replacement F05033622★, the Series 2003 St. Louis $2 star replacement H00010418★, the Series 2003 Minneapolis $2 collector star I00011690★, the 1896 Educational Series $1 Silver Certificate (Fr. 224), serial B3207078, the 1896 Educational Series $2 Silver Certificate (P#336(1); Fr. 247), serial 1712091, plate C, the 1896 Educational Series $5 Silver Certificate (P#337(3); Fr. 270), serial 31528195, plate C, the Series 1928 $1 Silver Certificate (Funnyback; Fr. 1600), serial H86110669A, the Series 1928A $1 Silver Certificate (Funnyback; Fr. 1601), serial D00508932B, the Series 1935A HAWAII $1 (Fr. 2300), serial S40499058C, the Series 1935A yellow-seal $1 (Fr. 2306), serial B52497547C, the same type, serial C78095129C, C–C block, the ordinary blue-seal Series 1935A $1 (P#416a; Fr. 1608), serial V94411136B, the Series 1935A S-experimental $1 (P#416AS; Fr. 1610), serial S74796042C, the Series 1935A R-experimental $1 (P#416AR; Fr. 1609), serial S71208111C, the blue-seal Series 1935C $1 star replacement (P#416c; Fr. 1612★), serial ★25885207B, the Series 1934A HAWAII $5 (P#38; Fr. 2302), serials L68013147A and L69086875A, the Series 1934A HAWAII $10 (P#40; Fr. 2303), serial L45104670B, the Series 1934A HAWAII $20 (Fr. 2305), serials L85934593A and L86654132A, the Series 1957-B $1 Silver Certificate, serial S35513454A, and, under Miscellaneous, the Series 2006 Dallas $1 stamped for Where’s George?, serial K46602688C, the uniface Giori Lincoln Memorial test note, ca. 1970s, with no serial, the 1933 Baraboo 5¢ scrip, John Ringling, serial A4895, the 10¢ of the same scrip, Chas. Ringling, serial A2844, the 15¢, Al. T. Ringling, serial A2819, the 50¢, A. C. Ringling, serial A1054, and the $1, Ringling Bros., serial A2002, the Tim Prusmack print of the 1896 Educational $1 face, number 12 of 250, the Fourth Issue Fractional Currency 15¢ (1869–1875), Columbia (P#116c; Fr. 1269 provisional), with no serial, the Fifth Issue Fractional Currency 10¢, Series of 1874 (P#122), Meredith, with no serial, and the Fifth Issue Fractional Currency 50¢, Series of 1875 (P#124; Fr. 1381), blue end, serial unreadable on the photographs, already have note pages. Further pieces will be published as they are photographed, as in the Philippines case. Rency pop art, Military Payment Certificates, USDA food coupons, and other test notes belong here as well.',    ],
     viewNote: 'Open the note page',
     viewRencyCase: 'Open the Rency case',
     viewMiscCase: 'Open the Miscellaneous case',
@@ -1448,7 +1448,8 @@ export type UnitedStatesNoteId =
   | 'renci-life-is-beautiful-life-spray'
   | 'prusmack-educational-1-dolar-1896-12-250'
   | '10-centavos-fraccional-1874'
-  | '50-centavos-fraccionarios-1875';
+  | '50-centavos-fraccionarios-1875'
+  | '15-centavos-fraccional-1869';
 
 export type UnitedStatesNoteFact = {
   label: LocalizedText;
@@ -9975,6 +9976,238 @@ export const unitedStatesNotes: UnitedStatesNote[] = [
         note: {
           es: 'Descripción de coleccionista: Allison–New, extremo azul, producción reportada de 13.160.000, julio de 1875–febrero de 1876. No es un libro de producción del Tesoro.',
           en: 'Collector description: Allison–New, blue end, reported production 13,160,000, July 1875–February 1876. It is not a Treasury production book.',
+        },
+      },
+    ],
+  },
+  {
+    id: '15-centavos-fraccional-1869',
+    chapterId: 'us-fractional',
+    path: '/coleccion/estados-unidos/15-centavos-fraccional-1869/',
+    pathEn: '/collection/united-states/15-cents-fractional-currency-1869/',
+    pick: 'P#116c · N#213520',
+    friedberg: 'Fr. 1269',
+    serial: '—',
+    no_serial_reason:
+      'Fourth Issue Fractional Currency of this Columbia 15¢ type was not printed with a serial number. The face has no serial field. Fingerprint: Fr. 1269 (provisional), Allison–Spinner, large red Treasury seal, violet fibers, blue-tinted right end, National Bank Note Co. face and American Bank Note Co. reverse.',
+    signatures: {
+      es: 'John Allison (Register of the Treasury) y Francis E. Spinner (Treasurer of the United States)',
+      en: 'John Allison (Register of the Treasury) and Francis E. Spinner (Treasurer of the United States)',
+    },
+    printed: {
+      es: 'Cuarta Emisión de Fractional Currency: circulación del 14 de julio de 1869 al 16 de febrero de 1875 (tabla de emisiones en fuentes de referencia). El anverso lleva el pie NATIONAL BANK NOTE CO. NEW YORK; el reverso, AMERICAN BANK NOTE CO. N.Y. El BEP estima el valor facial de toda la Fractional Currency en 368.720.079,51 dólares; son totales de valor facial, no un conteo de billetes. Esta ficha no inventa una tirada para el Fr. 1269 ni para este ejemplar.',
+      en: 'Fourth Issue of Fractional Currency: circulated from 14 July 1869 through 16 February 1875 (issue table in reference sources). The face imprint is NATIONAL BANK NOTE CO. NEW YORK; the reverse, AMERICAN BANK NOTE CO. N.Y. The BEP estimates the face value of all Fractional Currency at $368,720,079.51; those are face-value totals, not a note count. This record does not invent a printage for Fr. 1269 or for this piece.',
+    },
+    facts: [
+      {
+        label: { es: 'Emisión', en: 'Issue' },
+        value: {
+          es: 'Cuarta emisión de Fractional Currency (1869–1875)',
+          en: 'Fourth Issue of Fractional Currency (1869–1875)',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Retrato', en: 'Portrait' },
+        value: {
+          es: 'Busto alegórico de Columbia con yelmo patriótico',
+          en: 'Allegorical bust of Columbia in a patriotic helmet',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Sello del Tesoro', en: 'Treasury seal' },
+        value: {
+          es: 'Rojo grande (≈ 40 mm): Fr. 1269; el Fr. 1271 lleva sello más pequeño (≈ 38 mm)',
+          en: 'Large red (≈ 40 mm): Fr. 1269; Fr. 1271 has a smaller seal (≈ 38 mm)',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Variedad Friedberg', en: 'Friedberg variety' },
+        value: {
+          es: 'Fr. 1269 provisional: sello grande, fibras violetas, extremo derecho azul; el diámetro exacto del sello no se midió en esta fotografía',
+          en: 'Fr. 1269 provisional: large seal, violet fibers, blue right end; exact seal diameter was not measured from this photograph',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Impresor del anverso', en: 'Face printer' },
+        value: {
+          es: 'National Bank Note Company, New York',
+          en: 'National Bank Note Company, New York',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Imprenta del reverso', en: 'Reverse imprint' },
+        value: {
+          es: 'American Bank Note Company, New York',
+          en: 'American Bank Note Company, New York',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Autoridad legal', en: 'Legal authority' },
+        value: {
+          es: 'Acta del 3 de marzo de 1863 (impresa en el anverso)',
+          en: 'Act of 3 March 1863 (printed on the face)',
+        },
+        wide: true,
+      },
+      {
+        label: { es: 'Colores', en: 'Colors' },
+        value: {
+          es: 'Anverso negro y rojo, con extremo derecho teñido de azul; reverso verde',
+          en: 'Black and red face with a blue-tinted right end; green reverse',
+        },
+      },
+    ],
+    images: {
+      composite:
+        '/images/catalog/united-states/united-states-fractional-15-cents-fourth-issue-columbia-fr1269-composite.jpg',
+      front:
+        '/images/catalog/united-states/united-states-fractional-15-cents-fourth-issue-columbia-fr1269-front.jpg',
+      back:
+        '/images/catalog/united-states/united-states-fractional-15-cents-fourth-issue-columbia-fr1269-back.jpg',
+      width: 1024,
+      height: 768,
+    },
+    title: {
+      es: '15 centavos · Fractional Currency · Cuarta Emisión',
+      en: '15 cents · Fractional Currency · Fourth Issue',
+    },
+    kicker: {
+      es: 'Estados Unidos · Fractional Currency · Cuarta Emisión',
+      en: 'United States · Fractional Currency · Fourth Issue',
+    },
+    lead: {
+      es: '15 centavos de la Cuarta Emisión (1869–1875): busto de Columbia, sello rojo grande, fibras violetas y extremo derecho azul. Fr. 1269 provisional; sin serial impreso.',
+      en: 'A Fourth Issue 15¢ (1869–1875): bust of Columbia, large red seal, violet fibers, and a blue right end. Fr. 1269 provisional; no printed serial.',
+    },
+    description: {
+      es: 'El 15 centavos P#116c (Numista N#213520; Friedberg 1269 provisional) es el único diseño de 15 centavos de Fractional Currency que entró en circulación regular: el ensayo de Grant y Sherman de la Tercera Emisión no se emitió al público. El anverso, en negro con sello del Tesoro en rojo, muestra a la izquierda el busto alegórico de Columbia con yelmo de águila y estrellas; al pie del medallón, E PLURIBUS UNUM sobre fasces. El centro lee FRACTIONAL CURRENCY, UNITED STATES y Fifteen Cents sobre el sello; arriba, ACT APPROVED MARCH 3rd 1863. Firman John Allison (REGISTER) y F. E. Spinner (TREASURER). El pie de imprenta del anverso es NATIONAL BANK NOTE CO. NEW YORK. El extremo derecho muestra el tinte azul y las fibras violetas de seguridad que, con el sello grande, apuntan al Fr. 1269 frente al Fr. 1267/1268 (fibras rosadas) y al Fr. 1271 (sello más pequeño). El reverso, en verde, lleva medallones 15 a ambos lados, el texto de canje por United States Notes en sumas no menores de tres dólares y de recepción por deudas al gobierno menores de cinco dólares, excepto aduanas, y el pie AMERICAN BANK NOTE CO. N.Y. No hay campo de serial: el tipo no lo imprime. No es el scrip de Baraboo de 15 centavos ni el tiquete estudiantil colombiano de 15 centavos. La pieza, circulada y sin encapsular, se presenta con pliegues de circulación visibles.',
+      en: 'The 15¢ P#116c (Numista N#213520; Friedberg 1269 provisional) is the only 15-cent Fractional Currency design that entered regular circulation: the Third Issue Grant and Sherman essay was never issued to the public. The black face with a red Treasury seal shows at left the allegorical bust of Columbia in an eagle helmet with stars; at the foot of the medallion, E PLURIBUS UNUM over fasces. The center reads FRACTIONAL CURRENCY, UNITED STATES, and Fifteen Cents over the seal; above, ACT APPROVED MARCH 3rd 1863. John Allison (REGISTER) and F. E. Spinner (TREASURER) sign. The face imprint is NATIONAL BANK NOTE CO. NEW YORK. The right end shows the blue tint and violet security fibers that, with the large seal, point to Fr. 1269 against Fr. 1267/1268 (pink fibers) and Fr. 1271 (smaller seal). The green reverse carries 15 medallions at both ends, the exchange text for United States Notes in sums not less than three dollars and for dues to the United States less than five dollars, except customs, and the imprint AMERICAN BANK NOTE CO. N.Y. There is no serial field: the type does not print one. It is not the Baraboo 15¢ scrip, and it is not the Colombian student transport ticket of 15 centavos. The collection note, circulated and unslabbed, shows visible circulation folds.',
+    },
+    historyHeading: {
+      es: 'El único 15 centavos federal en circulación',
+      en: 'The only federal 15¢ in circulation',
+    },
+    history: [
+      {
+        es: 'Al empezar la Guerra Civil, el público atesoró plata y oro y el comercio cotidiano se quedó sin cambio. El Congreso autorizó, el 17 de julio de 1862, el uso de sellos de correo para pagar deudas al gobierno; eso agotó los sellos. Salieron entonces notas de menos de un dólar —Postage Currency— y, con la autorización del 3 de marzo de 1863, las Fractional Currency propiamente dichas. Entre 1862 y 1876 hubo cinco emisiones, de 3 a 50 centavos.',
+        en: 'At the start of the Civil War the public hoarded silver and gold, and everyday trade lost its change. Congress, on 17 July 1862, authorized postage and other stamps for debts to the government; that emptied the stamps. Notes under one dollar followed — Postage Currency — and, under the act of 3 March 1863, Fractional Currency proper. Between 1862 and 1876 there were five issues, from 3¢ to 50¢.',
+      },
+      {
+        es: 'La Cuarta Emisión (14 de julio de 1869–16 de febrero de 1875) incorporó medidas anticopia en el papel: filigrana, fibras de seda y extremos teñidos de azul. El 15 centavos con Columbia es el único valor de 15 centavos emitido al público; el diseño de Grant y Sherman de la Tercera Emisión quedó en ensayo. El BEP estima el valor facial de las cinco emisiones en 368.720.079,51 dólares. Numista da al tipo 89 × 47 mm; no es una medición de esta pieza.',
+        en: 'The Fourth Issue (14 July 1869–16 February 1875) added anti-counterfeiting measures in the paper itself: watermark, silk fibers, and blue-tinted ends. The Columbia 15¢ is the only 15-cent value issued to the public; the Third Issue Grant and Sherman design remained an essay. The BEP estimates the face value of all five issues at $368,720,079.51. Numista gives the type as 89 × 47 mm. That is not a measurement of this piece.',
+      },
+    ],
+    frontCaption: {
+      es: 'Anverso del 15 centavos Fractional Currency, Cuarta Emisión, Fr. 1269 provisional: Columbia a la izquierda, sello rojo grande, extremo derecho azul y firmas Allison–Spinner. Sin serial.',
+      en: 'Face of the Fourth Issue Fractional Currency 15¢, Fr. 1269 provisional: Columbia at left, large red seal, blue right end, and Allison–Spinner signatures. No serial.',
+    },
+    backCaption: {
+      es: 'Reverso verde: medallones 15, texto de canje e imprenta American Bank Note Co., New York.',
+      en: 'Green reverse: 15 medallions, exchange text, and the American Bank Note Co., New York imprint.',
+    },
+    scarcity: {
+      es: 'Numista agrupa Fr. 1267–1271 bajo N#213520 y, entre sus socios, sitúa el Fr. 1269 (sello grande, fibras violetas, extremo azul) en torno al 28 % de las tenencias del tipo, frente a un 34 % del Fr. 1268 y un 16 % del Fr. 1271. Esa frecuencia mide colecciones de socios, no existencias de subasta. Esta ficha no inventa un censo ni una rareza de subasta para este ejemplar, ni una tirada por variedad Friedberg.',
+      en: 'Numista groups Fr. 1267–1271 under N#213520 and, among its members, places Fr. 1269 (large seal, violet fibers, blue end) at about 28 percent of holdings of the type against 34 percent for Fr. 1268 and 16 percent for Fr. 1271. That frequency measures members’ collections, not auction supply. This record does not invent a census or an auction rarity for this piece, nor a printage by Friedberg variety.',
+    },
+    population: {
+      es: 'No se ha verificado de forma independiente un censo PMG o PCGS para este ejemplar sin serial. La pieza se presenta sin encapsular, sin número de certificado.',
+      en: 'A PMG or PCGS census for this unserialed example has not been independently verified. The note is shown unslabbed, with no certificate number.',
+    },
+    grade: {
+      es: 'Circulado, sin encapsular; VF–XF estimado en fotografía (pliegue central vertical, pliegues menores, patina de edad); sin grado numérico ni EPQ a partir de las fotos (colección privada)',
+      en: 'Circulated, unslabbed; VF–XF estimated from photographs (heavy vertical center fold, lighter creases, age toning); no numerical grade or EPQ from the photographs (private collection)',
+    },
+    seoTitle: {
+      es: '15¢ Fractional · Fr. 1269 · Cuarta Emisión',
+      en: '15¢ Fractional · Fr. 1269 · Fourth Issue',
+    },
+    metaDescription: {
+      es: '15 centavos Fractional Currency, Cuarta Emisión, Fr. 1269 provisional: Columbia, sello rojo, fibras violetas. Sin serial. Colección Notofilia.',
+      en: 'Fourth Issue Fractional Currency 15¢, Fr. 1269 provisional: Columbia, red seal, violet fibers. No serial. Notofilia collection.',
+    },
+    physical: {
+      dimensionsMm: '≈ 89 × 46',
+      paper: {
+        es: 'Papel con fibras violetas de seguridad y extremo derecho teñido de azul (apariencia en fotografía).',
+        en: 'Paper with violet security fibers and a blue-tinted right end (as seen in the photograph).',
+      },
+      printingMethod: {
+        es: 'Calcografía: anverso National Bank Note Co.; reverso American Bank Note Co.',
+        en: 'Intaglio: National Bank Note Co. face; American Bank Note Co. reverse.',
+      },
+      inks: {
+        es: 'Anverso negro y rojo; reverso verde.',
+        en: 'Black and red face; green reverse.',
+      },
+    },
+    unclaimed: [
+      {
+        es: 'El Fr. 1269 es provisional: las fibras violetas y el extremo azul se ven en la fotografía, pero el diámetro exacto del sello (grande frente al Fr. 1271) no se midió sobre el papel.',
+        en: 'Fr. 1269 is provisional: violet fibers and the blue end are visible in the photograph, but the exact seal diameter (large versus Fr. 1271) was not measured on the paper.',
+      },
+      {
+        es: 'No se inventa una tirada para el Fr. 1269 ni para este ejemplar; los totales del BEP son valor facial de toda la Fractional Currency.',
+        en: 'No printage is invented for Fr. 1269 or for this piece; the BEP totals are face value for all Fractional Currency.',
+      },
+      {
+        es: 'No se publica un precio ni un censo de certificación. La referencia Rothert R-121 no se verificó contra las planchas de Rothert en esta ficha.',
+        en: 'No price and no grading census are published. The Rothert R-121 reference was not verified against Rothert plates in this record.',
+      },
+      {
+        es: 'Las dimensiones ≈ 89 × 46 mm son del tipo (Wikipedia / Numista ≈ 89 × 47 mm); no se midió esta pieza.',
+        en: 'The ≈ 89 × 46 mm dimensions belong to the type (Wikipedia / Numista ≈ 89 × 47 mm); this piece was not measured.',
+      },
+    ],
+    sources: [
+      {
+        href: 'https://en.numista.com/catalogue/note213520.html',
+        es: 'Numista — N#213520, 15 Cents Fractional Currency, 4th series',
+        en: 'Numista — N#213520, 15 Cents Fractional Currency, 4th series',
+        note: {
+          es: 'P#116; Fr. 1267–1271; firmas Allison–Spinner; 89 × 47 mm; frecuencias por variedad de sello y papel entre socios.',
+          en: 'P#116; Fr. 1267–1271; Allison–Spinner signatures; 89 × 47 mm; member frequencies by seal and paper variety.',
+        },
+      },
+      {
+        href: 'https://en.wikipedia.org/wiki/Fractional_currency',
+        es: 'Wikipedia — Fractional currency',
+        en: 'Wikipedia — Fractional currency',
+        note: {
+          es: 'Cuarta emisión, 14 de julio de 1869–16 de febrero de 1875; Fr. 1267–1271; tamaño de tipo 89 × 46 mm; Fr. 1270 no existe.',
+          en: 'Fourth Issue, 14 July 1869–16 February 1875; Fr. 1267–1271; type size 89 × 46 mm; Fr. 1270 does not exist.',
+        },
+      },
+      {
+        href: 'https://www.bep.gov/system/files/2022-02/factsheet-fractionalcurrency-20130430.pdf',
+        es: 'BEP — History Fact Sheet: Fractional Currency (abril de 2013)',
+        en: 'BEP — History Fact Sheet: Fractional Currency (April 2013)',
+        note: {
+          es: 'Cinco emisiones, 1862–1876; totales de valor facial estimados (total 368.720.079,51 dólares).',
+          en: 'Five issues, 1862–1876; estimated face-value totals (overall $368,720,079.51).',
+        },
+      },
+      {
+        href: 'https://www.bep.gov/system/files/2022-02/currency-notes-508.pdf',
+        es: 'BEP — Currency Notes (PDF)',
+        en: 'BEP — Currency Notes (PDF)',
+        note: {
+          es: 'Contexto de las Fractional Currency y de la producción en el Tesoro.',
+          en: 'Context for Fractional Currency and currency produced at the Treasury.',
+        },
+      },
+      {
+        href: 'https://www.uscurrency.gov/history',
+        es: 'U.S. Currency Education Program — historia',
+        en: 'U.S. Currency Education Program — history',
+        note: {
+          es: 'Contexto del papel federal y del cambio cotidiano cuando desapareció la moneda metálica.',
+          en: 'Context for federal paper and everyday change when coin vanished.',
         },
       },
     ],
