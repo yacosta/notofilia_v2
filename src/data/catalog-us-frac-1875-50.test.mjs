@@ -51,8 +51,8 @@ describe('US Fifth Issue Fractional Currency 50¢ Fr. 1381', () => {
     assert.match(chapter, /already has a note page/);
     assert.match(holdings, /id: 'us-50-centavos-fraccionarios-1875', kind: 'banknote', country: 'US'/);
     assert.match(holdings, /us-50-centavos-fraccionarios-1875/);
-    assert.equal(additions.at(-1)?.id, 'us-50-centavos-fraccionarios-1875');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-50-centavos-fraccionarios-1875');
+    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
   });
 
   it('keeps thin ES and EN piece routes on the United States note layout', () => {
