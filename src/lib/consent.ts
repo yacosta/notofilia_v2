@@ -117,6 +117,23 @@ export function resolveConsent(
   return { choice: null, ui: 'banner' };
 }
 
+/**
+ * Where Back and Escape return. A second click while preferences are already
+ * open must keep the layer that was underneath, so a stored grant is not
+ * replaced by the first-layer Reject button.
+ */
+export function layerBeforePreferences(input: {
+  rootHidden: boolean;
+  prefsHidden: boolean;
+  gpcHidden: boolean;
+  current: ConsentUi;
+}): ConsentUi {
+  if (!input.prefsHidden) return input.current;
+  if (input.rootHidden) return 'quiet';
+  if (!input.gpcHidden) return 'gpc';
+  return 'banner';
+}
+
 export function consentModeState(choice: { analytics: boolean; advertising: boolean }): {
   analytics_storage: 'granted' | 'denied';
   ad_storage: 'granted' | 'denied';

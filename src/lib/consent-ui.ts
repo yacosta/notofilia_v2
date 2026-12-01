@@ -9,6 +9,7 @@ import {
   gpcSignaled,
   makeChoice,
   parseConsent,
+  layerBeforePreferences,
   resolveConsent,
   serializeConsent,
   shouldLoadAdvertisingEmbed,
@@ -198,9 +199,12 @@ export function bootConsent(): void {
 
   function openPreferences(from: HTMLElement | null): void {
     opener = from;
-    if (root.hidden) layerBeforePrefs = 'quiet';
-    else if (gpcNote && !gpcNote.hidden) layerBeforePrefs = 'gpc';
-    else layerBeforePrefs = 'banner';
+    layerBeforePrefs = layerBeforePreferences({
+      rootHidden: root.hidden,
+      prefsHidden: prefs?.hidden !== false,
+      gpcHidden: gpcNote?.hidden !== false,
+      current: layerBeforePrefs,
+    });
     reflectToggles(current);
     show('prefs', true);
   }

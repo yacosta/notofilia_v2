@@ -9,6 +9,7 @@ import {
   gaCookieNames,
   gpcSignaled,
   makeChoice,
+  layerBeforePreferences,
   parseConsent,
   resolveConsent,
   shouldLoadAdvertisingEmbed,
@@ -57,6 +58,25 @@ describe('consent record', () => {
     assert.equal(gpcSignaled(true, null), true);
     assert.equal(gpcSignaled(false, '1'), true);
     assert.equal(gpcSignaled(false, null), false);
+  });
+
+  it('keeps the layer under preferences when settings are opened again', () => {
+    assert.equal(
+      layerBeforePreferences({ rootHidden: true, prefsHidden: true, gpcHidden: true, current: 'banner' }),
+      'quiet',
+    );
+    assert.equal(
+      layerBeforePreferences({ rootHidden: false, prefsHidden: true, gpcHidden: true, current: 'quiet' }),
+      'banner',
+    );
+    assert.equal(
+      layerBeforePreferences({ rootHidden: false, prefsHidden: true, gpcHidden: false, current: 'banner' }),
+      'gpc',
+    );
+    assert.equal(
+      layerBeforePreferences({ rootHidden: false, prefsHidden: false, gpcHidden: true, current: 'quiet' }),
+      'quiet',
+    );
   });
 
   it('shows the banner when nothing is stored and GPC is off', () => {
