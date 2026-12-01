@@ -1149,6 +1149,67 @@ describe('27 November 2026 news', () => {
   });
 });
 
+describe('29 November 2026 Yongcheng banliang deposit', () => {
+  it('publishes the Liu Mai tomb coins without choosing a weight or a price', () => {
+    const article = newsArticles.find((item) => item.slug === 'monedas-banliang-tumba-liu-mai');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'liu-mai-tomb-banliang-coins');
+    assert.equal(article.published, '2026-11-29');
+    assert.equal(article.claim, null);
+    assert.equal(article.sourceName, 'Heritage Daily');
+    assert.equal(article.image, '/uploads/monedas-banliang-museo-shanghai.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 1200);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/monedas-banliang-museo-shanghai.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/monedas-banliang-museo-shanghai-card.jpg', import.meta.url)),
+      true,
+    );
+    const urls = article.primarySources.map((source) => source.url).join(' ');
+    assert.match(urls, /heritagedaily\.com\/2026\/11\/three-tonnes-of-ancient-coins-found/);
+    assert.match(urls, /vietnam\.vn\/en\/phat-hien-3-tan-tien-xu/);
+    assert.match(urls, /chnmus\.net\/en\/collection\/details\.html\?id=7052477044277383168/);
+    assert.match(urls, /mangdangshanlvyouqu\.com\/news_info\.php\?softid=814/);
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /Liu Mai/);
+      assert.match(html, /2[,.]25/);
+      assert.match(html, /5[,.]5/);
+      assert.match(html, /Yongcheng/);
+      assert.match(html, /Hunan/);
+      assert.match(html, /383/);
+      assert.match(html, /16[,.]8/);
+      assert.match(html, /550/);
+      assert.match(html, /\/glosario\/numismatica\//);
+      assert.match(html, /\/coleccion\/china\//);
+      assert.match(html, /colección virtual de Notofilia|Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+      assert.match(html, /no elige el peso|does not choose the weight/);
+      assert.doesNotMatch(html, /\$/);
+      assert.doesNotMatch(html, /500[,.]000/);
+      assert.doesNotMatch(html, /\b113\b/);
+    }
+    assert.match(article.bodyHtml.es, /sobrino/);
+    assert.match(article.bodyHtml.es, /nieto/);
+    assert.match(article.bodyHtml.en, /nephew/);
+    assert.match(article.bodyHtml.en, /grandson/);
+  });
+});
+
 describe('new bilingual demand pages', () => {
   it('keeps editorial policy and counterfeit how-to files', () => {
     assert.equal(existsSync(new URL('./editorial-policy.ts', import.meta.url)), true);
