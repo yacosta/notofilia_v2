@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import { localizePath, SITE_URL, type Locale } from '../lib/site';
+import { PRIVACY_PATH } from '../data/privacy';
 import { breadcrumbList } from '../lib/json-ld';
 import { cfImage, imageSrcset } from '../lib/images';
 import { contactClientCopy } from '../i18n/contact';
@@ -178,6 +179,12 @@ const jsonLd = {
               </button>
             </div>
           </form>
+          <p class="mb-0 mt-4 text-[15px] leading-6 text-muted">
+            {t.privacyNotice}{' '}
+            <a class="text-gold-light underline decoration-gold-light/50 hover:text-cream" href={localizePath(PRIVACY_PATH, locale)}>
+              {t.privacyPolicy}
+            </a>
+          </p>
         </div>
       </div>
     </article>

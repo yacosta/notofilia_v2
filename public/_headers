@@ -27,6 +27,10 @@ https://:version.:name.:account.workers.dev/*
 /api/*
   X-Robots-Tag: noindex
 
+/.well-known/gpc.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=86400
+
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
