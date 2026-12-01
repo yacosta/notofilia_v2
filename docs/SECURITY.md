@@ -47,6 +47,9 @@ HSTS (`max-age=31536000; includeSubDomains; preload`) is set on the Cloudflare z
 - Records a consent event in D1 table `consent_events` (same `comments_db` binding).
 - Stores a SHA-256 of a random visitor id, the category choices, config version, language (`es` or `en`), and source (`banner` or `gpc`). Server time only.
 - Does not read or store the IP, a name, or an email. Same-origin `POST` with JSON only. Body capped at 8 KB.
+- A repeat of the same visitor hash, choices, version, language, and source returns 204 and does not insert.
+- Each isolate allows 8 requests per minute per hashed `CF-Connecting-IP`. That hash lives only in the isolate’s memory and is never written to D1. Above that, the response is 429 and D1 is not touched.
+- The database allows 40 new rows per minute, 20 rows per visitor hash, and stops at id 20,000. Further posts get 429.
 - Optional worker secret `CONSENT_HASH_SALT`. If it is unset, the hash is still one-way but is not salted with a secret.
 
 `/api/identify`
