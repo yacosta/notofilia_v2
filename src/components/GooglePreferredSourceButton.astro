@@ -12,19 +12,17 @@ const deeplink = 'https://www.google.com/preferences/source?q=notofilia.com';
 ---
 
 {/*
-  The official Google button is the control visitors see. publisher.js still
-  loads from this footer (not the document head). The text link stays hidden
-  unless that script fails, and is the no-JS path via noscript.
+  The text link is the default. publisher.js loads only after advertising consent.
+  noscript keeps the same link when JavaScript is off.
 */}
 <div class="google-preferred-source" data-swg-root data-locale={locale}>
-  <div google-add-preferred-source-btn data-theme="dark" data-lang={locale} data-swg-host></div>
+  <div google-add-preferred-source-btn data-theme="dark" data-lang={locale} data-swg-host hidden></div>
   <a
     href={deeplink}
     target="_blank"
     rel="noopener noreferrer"
     class="google-preferred-source-link inline-flex min-h-11 items-center justify-center font-sans text-[13px] text-cream underline decoration-gold-light/50 hover:text-gold-light"
     data-swg-fallback
-    hidden
   >
     {t.preferredSource}
     <NewWindowHint locale={locale} />
@@ -85,6 +83,8 @@ const deeplink = 'https://www.google.com/preferences/source?q=notofilia.com';
 </style>
 
 <script>
+  import { readAdvertisingGranted } from '../lib/consent-ui';
+
   const iframeWidthByLang: Record<string, string> = {
     es: '246px',
     en: '234px',
@@ -130,11 +130,27 @@ const deeplink = 'https://www.google.com/preferences/source?q=notofilia.com';
     new MutationObserver(apply).observe(host, { childList: true, subtree: true, attributes: true });
   }
 
+  function showTextLink(root: HTMLElement) {
+    const fallback = root.querySelector('[data-swg-fallback]');
+    const host = root.querySelector('[data-swg-host]');
+    if (fallback instanceof HTMLElement) fallback.hidden = false;
+    if (host instanceof HTMLElement) host.hidden = true;
+  }
+
   async function upgradePreferredSource(root: HTMLElement) {
+    if (!readAdvertisingGranted()) {
+      showTextLink(root);
+      return;
+    }
     const fallback = root.querySelector('[data-swg-fallback]');
     const host = root.querySelector('[data-swg-host]');
     if (!(fallback instanceof HTMLElement) || !(host instanceof HTMLElement)) return;
-    if (root.dataset.swgLoading === '1' || root.dataset.swgReady === '1') return;
+    if (root.dataset.swgReady === '1') {
+      fallback.hidden = true;
+      host.hidden = false;
+      return;
+    }
+    if (root.dataset.swgLoading === '1') return;
 
     root.dataset.swgLoading = '1';
     fallback.hidden = true;
@@ -151,7 +167,13 @@ const deeplink = 'https://www.google.com/preferences/source?q=notofilia.com';
     }
   }
 
-  document.querySelectorAll<HTMLElement>('[data-swg-root]').forEach((root) => {
-    void upgradePreferredSource(root);
-  });
+  function syncPreferredSource() {
+    document.querySelectorAll<HTMLElement>('[data-swg-root]').forEach((root) => {
+      if (readAdvertisingGranted()) void upgradePreferredSource(root);
+      else showTextLink(root);
+    });
+  }
+
+  syncPreferredSource();
+  document.addEventListener('notofilia-consent', () => syncPreferredSource());
 </script>

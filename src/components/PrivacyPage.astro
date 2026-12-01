@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import { localizePath, SITE_URL, type Locale } from '../lib/site';
+import { ORG_ID, WEBSITE_ID, breadcrumbJsonLd } from '../lib/seo';
+import { PRIVACY_UPDATED, privacyCopy, privacyPath } from '../data/privacy';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = privacyCopy[locale];
+const pathname = privacyPath(locale);
+const pageUrl = new URL(pathname, SITE_URL).href;
+const crumbs = [
+  { href: localizePath('/', locale), label: t.home },
+  { label: t.nav },
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: t.title,
+      description: t.metaDescription,
+      inLanguage: locale,
+      dateModified: PRIVACY_UPDATED,
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORG_ID },
+    },
+    breadcrumbJsonLd([
+      { name: t.home, item: localizePath('/', locale) },
+      { name: t.nav, item: pathname },
+    ]),
+  ],
+};
+
+---
+
+<Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </Fragment>
+  <main id="main-content" tabindex="-1" class="bg-bg outline-none">
+    <article class="mx-auto max-w-content px-[var(--page-gutter)] py-16 md:py-24">
+      <Breadcrumb locale={locale} label={t.breadcrumb} items={crumbs} />
+      <p class="m-0 font-sans text-[14px] font-semibold uppercase tracking-[0.2em] text-gold-light">{t.kicker}</p>
+      <h1 class="mb-4 mt-3 font-display text-[clamp(1.85rem,4vw,2.85rem)] font-normal leading-[1.15] text-cream-dim">
+        {t.title}
+      </h1>
+      <p class="mb-12 mt-0 max-w-[46rem] text-[17px]/7 text-muted">{t.lead}</p>
+
+      {
+        t.sections.map((section) => (
+          <section class="mb-12 max-w-[46rem]" aria-labelledby={section.id}>
+            <h2 id={section.id} class="mb-3 mt-0 font-display text-[1.5rem]/8 font-normal text-cream-dim">
+              {section.title}
+            </h2>
+            {section.paragraphs.map((parts) => (
+              <p class="mb-4 mt-0 text-[17px]/7 text-cream last:mb-0">
+                {parts.map((part, index) =>
+                  part.href ? (
+                    <>
+                      {index > 0 && !parts[index - 1].text.endsWith(' ') ? ' ' : null}
+                      <a
+                        class="text-gold-light underline decoration-gold-light/50 hover:text-cream"
+                        href={localizePath(part.href, locale)}
+                      >
+                        {part.text}
+                      </a>
+                    </>
+                  ) : (
+                    part.text
+                  ),
+                )}
+              </p>
+            ))}
+            {section.table ? (
+              <div class="mt-4 overflow-x-auto">
+                <table class="w-full border-collapse font-sans text-[14px] leading-6 text-cream">
+                  <caption class="mb-3 text-left text-[15px] text-cream-dim">{section.table.caption}</caption>
+                  <thead>
+                    <tr>
+                      {section.table.headers.map((header) => (
+                        <th scope="col" class="border border-line px-3 py-2 text-left font-semibold text-gold-light">
+                          {header}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr>
+                        {row.map((cell) => (
+                          <td class="border border-line px-3 py-2 align-top text-cream-dim">{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : null}
+          </section>
+        ))
+      }
+    </article>
+  </main>
+</Layout>

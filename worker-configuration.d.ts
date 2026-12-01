@@ -4,6 +4,7 @@ interface Env {
   ASSETS: Fetcher;
   COMMENTS_DB: D1Database;
   TURNSTILE_SECRET_KEY?: string;
+  CONSENT_HASH_SALT?: string;
   AI?: unknown;
 }
 declare namespace Cloudflare {
@@ -14,6 +15,7 @@ declare namespace Cloudflare {
     ASSETS: Fetcher;
     COMMENTS_DB: D1Database;
     TURNSTILE_SECRET_KEY?: string;
+    CONSENT_HASH_SALT?: string;
     AI?: unknown;
   }
 }

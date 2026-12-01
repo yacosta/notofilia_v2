@@ -5,6 +5,7 @@ import { cfImageFallbackPath } from './lib/cf-image-path.ts';
 import { planSeoResponse } from './lib/gsc-redirects';
 import { applySecurityHeaders } from './lib/security-headers.ts';
 import { COMMENTS_API_PATTERN, handleCommentsRequest } from './worker/comments';
+import { CONSENT_API_PATH, handleConsentRequest } from './worker/consent';
 import { IDENTIFY_API_PATH, handleIdentifyRequest } from './worker/identify';
 
 function isNonIndexableHost(hostname: string): boolean {
@@ -21,8 +22,21 @@ function isHomePath(pathname: string): boolean {
   return pathname === '/' || pathname === '/en' || pathname === '/en/';
 }
 
-function withSecurity(url: URL, response: Response): Response {
-  return applySecurityHeaders(applyRobots(url, response));
+class GpcHintHandler {
+  element(element: Element) {
+    element.setAttribute('data-gpc', '1');
+  }
+}
+
+function applyGpcHint(request: Request, response: Response): Response {
+  if (request.headers.get('Sec-GPC') !== '1') return response;
+  const type = response.headers.get('content-type') ?? '';
+  if (!type.includes('text/html')) return response;
+  return new HTMLRewriter().on('html', new GpcHintHandler()).transform(response);
+}
+
+function withSecurity(url: URL, response: Response, request: Request): Response {
+  return applySecurityHeaders(applyRobots(url, applyGpcHint(request, response)));
 }
 
 function applyRobots(url: URL, response: Response): Response {
@@ -47,31 +61,35 @@ async function goneResponse(request: Request, env: Env, url: URL): Promise<Respo
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
+    const secure = (response: Response) => withSecurity(url, response, request);
     if (url.pathname === '/sitemap-index.xml' || url.pathname === '/sitemap-index.xml/') {
-      return withSecurity(url, Response.redirect(new URL('/sitemap.xml', url).href, 301));
+      return secure(Response.redirect(new URL('/sitemap.xml', url).href, 301));
     }
     const planned = planSeoResponse(url.pathname);
     if (planned.type === 'gone') {
-      return withSecurity(url, await goneResponse(request, env, url));
+      return secure(await goneResponse(request, env, url));
     }
     if (planned.type === 'redirect') {
-      return withSecurity(url, Response.redirect(new URL(planned.target, url).href, 301));
+      return secure(Response.redirect(new URL(planned.target, url).href, 301));
     }
     const legacy = contactLegacyRedirect(url.pathname);
     if (legacy && !isHomePath(legacy)) {
-      return withSecurity(url, Response.redirect(new URL(legacy, url).href, 301));
+      return secure(Response.redirect(new URL(legacy, url).href, 301));
     }
     if (url.pathname.replace(/\/$/, '') === IDENTIFY_API_PATH) {
-      return withSecurity(url, await handleIdentifyRequest(request));
+      return secure(await handleIdentifyRequest(request));
+    }
+    if (url.pathname.replace(/\/$/, '') === CONSENT_API_PATH) {
+      return secure(await handleConsentRequest(request, env));
     }
     if (url.pathname.startsWith('/api/')) {
-      return withSecurity(url, await handleCommentsRequest(request, env));
+      return secure(await handleCommentsRequest(request, env));
     }
 
     if (planned.type === 'probe-dc') {
       const probe = await env.ASSETS.fetch(new Request(new URL(planned.path, url.origin), request));
       if (probe.status === 200) {
-        return withSecurity(url, Response.redirect(new URL(planned.path, url).href, 301));
+        return secure(Response.redirect(new URL(planned.path, url).href, 301));
       }
     }
 
@@ -79,7 +97,7 @@ export default {
     if (renamedImage) {
       const target = new URL(renamedImage, url);
       target.search = url.search;
-      return withSecurity(url, Response.redirect(target.href, 301));
+      return secure(Response.redirect(target.href, 301));
     }
 
     let asset = await env.ASSETS.fetch(request);
@@ -101,7 +119,7 @@ export default {
         headers: notFound.headers,
       });
     }
-    return withSecurity(url, asset);
+    return secure(asset);
   },
 };
 

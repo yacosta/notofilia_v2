@@ -41,11 +41,14 @@ describe('image resize fallback', () => {
 });
 
 describe('web vitals rum', () => {
-  it('loads a same-origin deferred head script and allows the collector hosts', () => {
+  it('loads the collector only from the consent module and allows the collector hosts', () => {
     const layout = readFileSync(new URL('../layouts/Layout.astro', import.meta.url), 'utf8');
+    const consent = readFileSync(new URL('./consent-ui.ts', import.meta.url), 'utf8');
     const script = readFileSync(new URL('../../public/web-vitals-rum.js', import.meta.url), 'utf8');
     const policy = SECURITY_HEADERS['Content-Security-Policy-Report-Only'];
-    assert.match(layout, /<script is:inline defer src="\/web-vitals-rum.js"><\/script>/);
+    assert.doesNotMatch(layout, /web-vitals-rum\.js/);
+    assert.match(consent, /src = '\/web-vitals-rum\.js'/);
+    assert.match(consent, /shouldLoadRum\(choice\)/);
     assert.match(script, /https:\/\/rum-collector\.leaderint\.workers\.dev/);
     assert.match(script, /https:\/\/web-vitals-script\.leaderint\.workers\.dev/);
     assert.match(script, /site_id: SITE_ID/);

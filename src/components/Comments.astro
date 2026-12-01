@@ -1,6 +1,7 @@
 ---
-import type { Locale } from '../lib/site';
+import { localizePath, type Locale } from '../lib/site';
 import { commentsCopy } from '../i18n/comments';
+import { PRIVACY_PATH } from '../data/privacy';
 
 export interface Props {
   slug: string;
@@ -71,6 +72,12 @@ const clientCopy = {
     </div>
     <p data-comment-status class="mt-0 text-[15px]" role="status" aria-live="polite"></p>
   </form>
+  <p class="mb-0 mt-4 text-[15px] leading-6 text-muted">
+    {t.privacyNotice}{' '}
+    <a class="text-gold-light underline decoration-gold-light/50 hover:text-cream" href={localizePath(PRIVACY_PATH, locale)}>
+      {t.privacyPolicy}
+    </a>
+  </p>
 
   {!siteKey && <p class="text-[15px] text-muted">{t.unavailable}</p>}
 </section>
