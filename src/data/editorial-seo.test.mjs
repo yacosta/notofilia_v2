@@ -1149,6 +1149,69 @@ describe('27 November 2026 news', () => {
   });
 });
 
+describe('30 November 2026 news', () => {
+  it('publishes the Morgan feathers, the Ness Ziona bronze, the Eagle piece, and the Akhuwat rupee without a price', () => {
+    const slugs = [
+      ['plumas-dolar-morgan-1878', '1878-morgan-dollar-tail-feathers', '/uploads/anverso-dolar-morgan-1878-museo.jpg', 1334, 1800],
+      ['bronce-antioco-iv-ness-ziona', 'antiochus-iv-bronze-ness-ziona', '/uploads/bronce-antioco-iv-ake-dentado.jpg', 1759, 1716],
+      ['pieza-cuatro-artistas-eagle-govmint', 'govmint-four-artist-eagle-piece', '/uploads/reverso-aguila-plata-tipo-dos.jpg', 850, 850],
+      ['rupia-100-akhuwat-pakistan-2026', 'pakistan-100-rupee-akhuwat-2026', '/uploads/rupia-pakistan-1948-creciente-estrella.jpg', 1800, 1800],
+    ];
+    for (const [slug, slugEn, image, width, height] of slugs) {
+      const article = newsArticles.find((item) => item.slug === slug);
+      assert.ok(article, slug);
+      assert.equal(article.slugEn, slugEn);
+      assert.equal(article.published, '2026-11-30');
+      assert.equal(article.claim, null);
+      assert.equal(article.image, image);
+      assert.equal(article.imageWidth, width);
+      assert.equal(article.imageHeight, height);
+      assert.equal(article.imageFit, 'contain');
+      assert.equal(article.dek.es, article.description.es);
+      assert.equal(article.dek.en, article.description.en);
+      assert.ok(article.seoTitle.es.length <= 48);
+      assert.ok(article.seoTitle.en.length <= 48);
+      assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+      assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+      assert.equal(existsSync(new URL(`../../public${image}`, import.meta.url)), true);
+      assert.equal(existsSync(new URL(`../../public${image.replace('.jpg', '-card.jpg')}`, import.meta.url)), true);
+      const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+      for (const source of article.primarySources) {
+        assert.ok(body.includes(source.url), source.url);
+      }
+      for (const locale of ['es', 'en']) {
+        const html = article.bodyHtml[locale];
+        assert.match(html, /colección virtual de Notofilia|Notofilia’s virtual collection/);
+        assert.match(html, /No publicamos|do not publish/i);
+        assert.doesNotMatch(html, /\$/);
+      }
+    }
+    const morgan = newsArticles.find((item) => item.slug === 'plumas-dolar-morgan-1878');
+    assert.match(morgan.bodyHtml.es, /750\.000/);
+    assert.match(morgan.bodyHtml.es, /2\.212\.000/);
+    assert.match(morgan.bodyHtml.en, /750,000/);
+    assert.match(morgan.bodyHtml.en, /2,212,000/);
+    assert.match(morgan.bodyHtml.es, /1-dolar-morgan-1878-cc/);
+    assert.doesNotMatch(`${morgan.bodyHtml.es}\n${morgan.bodyHtml.en}`, /20,700|14,400|5,856/);
+    const farm = newsArticles.find((item) => item.slug === 'bronce-antioco-iv-ness-ziona');
+    assert.match(farm.bodyHtml.es, /Yanniv David Levy/);
+    assert.match(farm.bodyHtml.es, /175 y 173/);
+    assert.match(farm.bodyHtml.en, /175 and 173/);
+    assert.match(farm.bodyHtml.es, /16 de diciembre de 2026/);
+    const eagle = newsArticles.find((item) => item.slug === 'pieza-cuatro-artistas-eagle-govmint');
+    assert.match(eagle.bodyHtml.es, /Mesa Grande Sovereign Nation/);
+    assert.match(eagle.bodyHtml.es, /no la adopta/);
+    assert.match(eagle.bodyHtml.en, /does not adopt it/);
+    assert.match(eagle.bodyHtml.es, /1-dolar-aguila-plata-1988/);
+    assert.doesNotMatch(`${eagle.bodyHtml.es}\n${eagle.bodyHtml.en}`, /750/);
+    const rupee = newsArticles.find((item) => item.slug === 'rupia-100-akhuwat-pakistan-2026');
+    assert.match(rupee.bodyHtml.es, /13,50/);
+    assert.match(rupee.bodyHtml.es, /MAWAKHAT/);
+    assert.match(rupee.bodyHtml.en, /13\.50/);
+    assert.match(rupee.bodyHtml.es, /Marka-e-Haq/);
+  });
+});
+
 describe('new bilingual demand pages', () => {
   it('keeps editorial policy and counterfeit how-to files', () => {
     assert.equal(existsSync(new URL('./editorial-policy.ts', import.meta.url)), true);
