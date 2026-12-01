@@ -84,7 +84,7 @@ const esSections: PrivacySection[] = [
       ],
       [
         {
-          text: 'Registro de consentimiento. Al elegir, o al honrar Global Privacy Control, el navegador llama a /api/consent con un id aleatorio, la versión de la configuración, el idioma, el origen (banner o gpc) y la decisión de cada categoría. El servidor guarda el id solo como hash SHA-256, la hora del servidor y esas decisiones, en la tabla consent_events de la misma base D1 comments_db. No guarda IP, nombre ni correo. TODO(yezid): defina el secreto CONSENT_HASH_SALT en el Worker. Si no está, el hash se calcula sin ese secreto. TODO(yezid): diga si quiere una base distinta de comments_db.',
+          text: 'Registro de consentimiento. Al elegir, o al honrar Global Privacy Control, el navegador llama a /api/consent con un id aleatorio, la versión de la configuración, el idioma, el origen (banner o gpc) y la decisión de cada categoría. El servidor guarda el id solo como hash SHA-256, la hora del servidor y esas decisiones, en la tabla consent_events de la misma base D1 comments_db. No guarda IP, nombre ni correo. Si esa misma decisión ya es la última fila de ese id, no guarda otra. Si en un minuto llegan demasiadas escrituras, si ese id ya tiene muchas filas, o si la tabla llega a su tope, no escribe. TODO(yezid): defina el secreto CONSENT_HASH_SALT en el Worker. Si no está, el hash se calcula sin ese secreto. TODO(yezid): diga si quiere una base distinta de comments_db.',
         },
       ],
       [
@@ -419,7 +419,7 @@ const enSections: PrivacySection[] = [
       ],
       [
         {
-          text: 'Consent log. When you choose, or when Global Privacy Control is honored, the browser calls /api/consent with a random id, the configuration version, the language, the source (banner or gpc), and the decision for each category. The server stores the id only as a SHA-256 hash, the server time, and those decisions, in the consent_events table of the same D1 database comments_db. It does not store an IP, a name, or an email. TODO(yezid): set the CONSENT_HASH_SALT secret on the Worker. If it is missing, the hash is computed without that secret. TODO(yezid): say if you want a database other than comments_db.',
+          text: 'Consent log. When you choose, or when Global Privacy Control is honored, the browser calls /api/consent with a random id, the configuration version, the language, the source (banner or gpc), and the decision for each category. The server stores the id only as a SHA-256 hash, the server time, and those decisions, in the consent_events table of the same D1 database comments_db. It does not store an IP, a name, or an email. If that same decision is already the latest row for that id, it does not store another. If too many writes arrive in a minute, if that id already has many rows, or if the table reaches its cap, it does not write. TODO(yezid): set the CONSENT_HASH_SALT secret on the Worker. If it is missing, the hash is computed without that secret. TODO(yezid): say if you want a database other than comments_db.',
         },
       ],
       [
