@@ -1210,6 +1210,65 @@ describe('30 November 2026 news', () => {
     assert.match(rupee.bodyHtml.en, /13\.50/);
     assert.match(rupee.bodyHtml.es, /Marka-e-Haq/);
   });
+
+  it('publishes the 30 November 2026 BanknoteNews date confirmations without a price', () => {
+    const slugs = [
+      ['fecha-2024-diez-mil-pesos-b995i', 'colombia-10000-peso-date-2024-b995i', '/uploads/anverso-diez-mil-embera-1994.jpg', 1536, 1024],
+      ['fecha-2024-veinte-mil-pesos-b996k', 'colombia-20000-peso-date-2024-b996k', '/uploads/anverso-veinte-mil-lopez-michelsen.jpg', 1440, 960],
+      ['fecha-2025-cincuenta-mil-pesos-b997k', 'colombia-50000-peso-date-2025-b997k', '/uploads/anverso-cincuenta-mil-garcia-marquez.jpg', 1440, 960],
+      ['fecha-2025-cien-mil-pesos-b998i', 'colombia-100000-peso-date-2025-b998i', '/uploads/retrato-carlos-lleras-restrepo.jpg', 1800, 2680],
+      ['fecha-2026-quinientos-pesos-filipinas-b1103c', 'philippines-500-peso-date-2026-b1103c', '/uploads/anverso-quinientos-pesos-ninoy-aquino.jpg', 950, 387],
+      ['fecha-2026-mil-pesos-filipinas-b1103-5c', 'philippines-1000-peso-date-2026-b1103-5c', '/uploads/anverso-mil-pesos-tres-heroes.jpg', 700, 291],
+    ];
+    for (const [slug, slugEn, image, width, height] of slugs) {
+      const article = newsArticles.find((item) => item.slug === slug);
+      assert.ok(article, slug);
+      assert.equal(article.slugEn, slugEn);
+      assert.equal(article.published, '2026-11-30');
+      assert.equal(article.claim, null);
+      assert.equal(article.image, image);
+      assert.equal(article.imageWidth, width);
+      assert.equal(article.imageHeight, height);
+      assert.equal(article.imageFit, 'contain');
+      assert.equal(article.dek.es, article.description.es);
+      assert.equal(article.dek.en, article.description.en);
+      assert.ok(article.seoTitle.es.length <= 48);
+      assert.ok(article.seoTitle.en.length <= 48);
+      assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+      assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+      assert.equal(existsSync(new URL(`../../public${image}`, import.meta.url)), true);
+      assert.equal(existsSync(new URL(`../../public${image.replace('.jpg', '-card.jpg')}`, import.meta.url)), true);
+      const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+      for (const source of article.primarySources) {
+        assert.ok(body.includes(source.url), source.url);
+      }
+      for (const locale of ['es', 'en']) {
+        const html = article.bodyHtml[locale];
+        assert.match(html, /colección virtual de Notofilia|Notofilia’s virtual collection/);
+        assert.match(html, /No publicamos|do not publish/i);
+        assert.doesNotMatch(html, /\$/);
+      }
+    }
+    const ten = newsArticles.find((item) => item.slug === 'fecha-2024-diez-mil-pesos-b995i');
+    assert.match(ten.bodyHtml.es, /24 DE OCTUBRE DE 2024/);
+    assert.match(ten.bodyHtml.es, /10000-pesos-1994/);
+    const twenty = newsArticles.find((item) => item.slug === 'fecha-2024-veinte-mil-pesos-b996k');
+    assert.match(twenty.bodyHtml.es, /AF51355141/);
+    assert.match(twenty.bodyHtml.en, /23 July 2024/);
+    const fifty = newsArticles.find((item) => item.slug === 'fecha-2025-cincuenta-mil-pesos-b997k');
+    assert.match(fifty.bodyHtml.es, /AB69350427/);
+    assert.match(fifty.bodyHtml.es, /Villar\/Ocampo/);
+    const hundred = newsArticles.find((item) => item.slug === 'fecha-2025-cien-mil-pesos-b998i');
+    assert.match(hundred.bodyHtml.es, /153 × 66/);
+    assert.doesNotMatch(hundred.bodyHtml.es, /prefijo BA al 25/);
+    const fiveHundred = newsArticles.find((item) => item.slug === 'fecha-2026-quinientos-pesos-filipinas-b1103c');
+    assert.match(fiveHundred.bodyHtml.es, /Sejin Ahn/);
+    assert.match(fiveHundred.bodyHtml.es, /\/coleccion\/filipinas\//);
+    const thousand = newsArticles.find((item) => item.slug === 'fecha-2026-mil-pesos-filipinas-b1103-5c');
+    assert.match(thousand.bodyHtml.es, /160 × 66/);
+    assert.match(thousand.bodyHtml.es, /B1108a/);
+    assert.doesNotMatch(`${thousand.bodyHtml.es}\n${thousand.bodyHtml.en}`, /US\$|19 dólares/);
+  });
 });
 
 describe('new bilingual demand pages', () => {
