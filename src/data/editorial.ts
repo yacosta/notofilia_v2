@@ -413,6 +413,14 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
     es: 'Notafilia',
     en: 'Notaphily',
   },
+  '/glosario/retrato/': {
+    es: 'Retrato',
+    en: 'Portrait',
+  },
+  '/glosario/intaglio/': {
+    es: 'Intaglio',
+    en: 'Intaglio printing',
+  },
   '/glosario/pick/': {
     es: 'Pick',
     en: 'Pick',
@@ -615,6 +623,14 @@ const catalogRelatedDeks: Record<string, LocalizedText> = {
   '/glosario/notafilia/': {
     es: 'El estudio y la colección de papel moneda.',
     en: 'The study and collecting of paper money.',
+  },
+  '/glosario/retrato/': {
+    es: 'El rostro grabado que ocupa el centro de la mayoría de los billetes.',
+    en: 'The engraved face at the center of most banknotes.',
+  },
+  '/glosario/intaglio/': {
+    es: 'La tinta en los surcos de la plancha, con relieve al tacto.',
+    en: 'Ink in the plate’s grooves, raised to the touch.',
   },
   '/glosario/pick/': {
     es: 'El número de catálogo Standard Catalog of World Paper Money.',
