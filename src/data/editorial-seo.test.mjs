@@ -1271,6 +1271,48 @@ describe('30 November 2026 news', () => {
   });
 });
 
+describe('Ghana 50 cedi Okoh portrait', () => {
+  it('publishes the Bank of Ghana revision from named sources and without a price', () => {
+    const article = newsArticles.find((item) => item.slug === 'retrato-okoh-50-cedi-ghana');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'okoh-portrait-50-cedi-ghana');
+    assert.equal(article.published, '2026-12-02');
+    assert.equal(article.sourceName, 'BBC');
+    assert.equal(article.sourceUrl, 'https://www.bbc.com/news/articles/cm62pd9ey59zo');
+    assert.equal(article.claim, null);
+    assert.equal(article.image, '/uploads/bandera-nacional-ghana.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 1200);
+    assert.equal(article.imageFit, 'contain');
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length <= 155);
+    assert.ok(article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/bandera-nacional-ghana.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/bandera-nacional-ghana-card.jpg', import.meta.url)),
+      true,
+    );
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.match(article.bodyHtml.es, /niega haber usado/);
+    assert.match(article.bodyHtml.es, /franjas horizontales/);
+    assert.match(article.bodyHtml.en, /denies using a photograph of Obeng/);
+    assert.match(article.bodyHtml.en, /horizontal bands/);
+    assert.match(body, /Letitia Obeng/);
+    assert.match(body, /Johnson Pandit Asiama/);
+    assert.match(body, /\/glosario\/notafilia\//);
+    assert.match(body, /\/glosario\/retrato\//);
+    assert.doesNotMatch(body, /£|\$|wikipedia\.org/i);
+    assert.equal(newsArticles[0].slug, article.slug);
+  });
+});
+
 describe('new bilingual demand pages', () => {
   it('keeps editorial policy and counterfeit how-to files', () => {
     assert.equal(existsSync(new URL('./editorial-policy.ts', import.meta.url)), true);
