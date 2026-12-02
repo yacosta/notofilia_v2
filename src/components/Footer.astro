@@ -99,6 +99,15 @@ function itemLabel(item: FooterLink) {
         </a>
       </div>
       <GooglePreferredSourceButton locale={locale} />
+      <p class="m-0">
+        <button
+          type="button"
+          data-cookie-settings
+          class="inline-flex min-h-11 cursor-pointer items-center border-0 bg-transparent p-0 font-sans text-[13px] text-cream underline decoration-gold-light/50 hover:text-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
+        >
+          {t.cookieSettings}
+        </button>
+      </p>
       <span class="font-sans text-[13px] tracking-[0.04em] text-cream-soft">{t.copyright}</span>
       <span class="max-w-full font-sans italic text-[15px] text-cream-dim">{t.ownership}</span>
       <p class="m-0 mt-2 max-w-full text-center font-sans text-[14px]/5 text-cream-soft">
