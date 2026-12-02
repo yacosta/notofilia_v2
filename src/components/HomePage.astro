@@ -267,28 +267,47 @@ const featuredNews = news.slice(0, 6);
       <div id="boletin" class="rounded-[6px] border border-line-strong bg-panel p-8 lg:col-span-2">
         <h3 class="mb-3 mt-0 font-display text-[1.5rem]/8 font-normal text-cream-dim">{t.newsletterTitle}</h3>
         <p class="mb-6 mt-0 text-[17px]/7 text-muted">{t.newsletterBody}</p>
-        <form class="flex flex-col gap-3 sm:flex-row sm:items-end" action={localizePath('/contacto/', locale)} method="get">
-          <div class="min-w-0 flex-1">
-            <label class="mb-2 block font-sans text-[13px] font-medium tracking-[0.08em] text-muted" for="newsletter-email">
-              {t.emailLabel}
-            </label>
-            <input
-              id="newsletter-email"
-              name="email"
-              type="email"
-              required
-              autocomplete="email"
-              placeholder={t.emailPlaceholder}
-              class="box-border w-full min-h-12 rounded-[6px] border border-line-input bg-bg px-4 font-sans text-[16px] text-cream placeholder:text-muted"
-            />
+        <form class="flex flex-col gap-3" action={localizePath('/contacto/', locale)} method="get">
+          <div class="flex flex-col gap-3 sm:flex-row sm:items-end">
+            <div class="min-w-0 flex-1">
+              <label class="mb-2 block font-sans text-[13px] font-medium tracking-[0.08em] text-muted" for="newsletter-email">
+                {t.emailLabel}
+              </label>
+              <input
+                id="newsletter-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                placeholder={t.emailPlaceholder}
+                class="box-border w-full min-h-12 rounded-[6px] border border-line-input bg-bg px-4 font-sans text-[16px] text-cream placeholder:text-muted"
+              />
+            </div>
+            <button
+              type="submit"
+              class="min-h-12 cursor-pointer rounded-[2px] border-0 bg-cream px-7 font-sans text-[15px] font-semibold uppercase tracking-[0.1em] text-bg hover:bg-cream-dim"
+            >
+              {t.subscribe}
+            </button>
           </div>
-          <button
-            type="submit"
-            class="min-h-12 cursor-pointer rounded-[2px] border-0 bg-cream px-7 font-sans text-[15px] font-semibold uppercase tracking-[0.1em] text-bg hover:bg-cream-dim"
-          >
-            {t.subscribe}
-          </button>
+          <label class="flex min-h-11 cursor-pointer items-start gap-3 font-sans text-[15px] leading-6 text-cream" for="newsletter-consent">
+            <input
+              id="newsletter-consent"
+              name="boletin"
+              type="checkbox"
+              value="si"
+              required
+              class="mt-1 size-5 shrink-0 accent-cream"
+            />
+            <span>{t.newsletterConsent}</span>
+          </label>
         </form>
+        <p class="mb-0 mt-3 text-[15px] leading-6 text-muted">
+          {t.newsletterNotice}{' '}
+          <a class="text-gold-light underline decoration-gold-light/50 hover:text-cream" href={localizePath('/politica-privacidad-cookies/', locale)}>
+            {t.privacyPolicy}
+          </a>
+        </p>
       </div>
     </div>
   </section>

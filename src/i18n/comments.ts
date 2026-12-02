@@ -13,6 +13,8 @@ export const commentsCopy = {
     loadFail: 'No se pudieron cargar los comentarios.',
     sending: 'Enviando…',
     sendFail: 'No se pudo enviar el comentario.',
+    privacyNotice: 'El nombre y el comentario se guardan para revisarlos y, si se aprueban, publicarlos en esta noticia.',
+    privacyPolicy: 'Política de privacidad y cookies',
   },
   en: {
     heading: 'Comments',
@@ -26,6 +28,8 @@ export const commentsCopy = {
     loadFail: 'Comments could not be loaded.',
     sending: 'Sending…',
     sendFail: 'The comment could not be sent.',
+    privacyNotice: 'The name and the comment are stored so we can review them and, if approved, publish them on this article.',
+    privacyPolicy: 'Privacy and cookie policy',
   },
 } as const;
 

@@ -80,6 +80,7 @@ import { manzanoFarmingDedicatedSlugs } from '../data/manzano-farming';
 import { manzanoFarmingPieceDedicatedSlugs } from '../data/manzano-farming-piece';
 import { cuadraUnaMitadPieceDedicatedSlugs } from '../data/cuadra-una-mitad-piece';
 import { contactDedicatedSlugs } from '../data/contact';
+import { privacyDedicatedSlugs } from '../data/privacy';
 import { addLocalePair, englishContentSlug, localizePath, type Locale } from './locale-paths';
 import { milestones } from './milestones.ts';
 
@@ -441,6 +442,7 @@ const dedicatedEs = [
   ...indianHeadQuarterEagleDedicatedSlugs,
   ...wwiiEmergencyDedicatedSlugs,
   ...contactDedicatedSlugs,
+  ...privacyDedicatedSlugs,
   'coleccion',
   'blog',
   'noticias',

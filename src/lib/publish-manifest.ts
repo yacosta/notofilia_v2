@@ -9,6 +9,7 @@ import { colombiaCoinagePieceSlugs } from '../data/colombia-coinage-pieces';
 import { aboutCopy } from '../data/about';
 import { comparisonCopy } from '../data/comparison';
 import { contactCopy } from '../data/contact';
+import { PRIVACY_PATH, PRIVACY_UPDATED, privacyCopy } from '../data/privacy';
 import { ecuadorNoteSlugs } from '../data/ecuador';
 import { editorialPolicyCopy } from '../data/editorial-policy';
 import { articlePath, blogArticles, editorialCopy, newsArticles, type EditorialArticle } from '../data/editorial';
@@ -247,6 +248,10 @@ function buildIndexes(): Indexes {
   putDesc('/editorial/', editorialPolicyCopy.es.metaDescription, editorialPolicyCopy.en.metaDescription);
   putTitle('/contacto/', contactCopy.es.title, contactCopy.en.title);
   putDesc('/contacto/', contactCopy.es.metaDescription, contactCopy.en.metaDescription);
+  putTitle(PRIVACY_PATH, privacyCopy.es.title, privacyCopy.en.title);
+  putDesc(PRIVACY_PATH, privacyCopy.es.metaDescription, privacyCopy.en.metaDescription);
+  dates.set(PRIVACY_PATH, PRIVACY_UPDATED);
+  dates.set(localizePath(PRIVACY_PATH, 'en'), PRIVACY_UPDATED);
   putTitle('/blog/', editorialCopy.es.blogTitle, editorialCopy.en.blogTitle);
   putDesc('/blog/', editorialCopy.es.blogMetaDescription, editorialCopy.en.blogMetaDescription);
   putTitle('/noticias/', editorialCopy.es.newsTitle, editorialCopy.en.newsTitle);
