@@ -1213,7 +1213,7 @@ describe('30 November 2026 news', () => {
 
   it('publishes the 30 November 2026 BanknoteNews date confirmations without a price', () => {
     const slugs = [
-      ['fecha-2024-diez-mil-pesos-b995i', 'colombia-10000-peso-date-2024-b995i', '/uploads/anverso-diez-mil-embera-1994.jpg', 1536, 1024],
+      ['fecha-2024-diez-mil-pesos-b995i', 'colombia-10000-peso-date-2024-b995i', '/uploads/anverso-diez-mil-virginia-gutierrez.jpg', 1424, 1191],
       ['fecha-2024-veinte-mil-pesos-b996k', 'colombia-20000-peso-date-2024-b996k', '/uploads/anverso-veinte-mil-lopez-michelsen.jpg', 1440, 960],
       ['fecha-2025-cincuenta-mil-pesos-b997k', 'colombia-50000-peso-date-2025-b997k', '/uploads/anverso-cincuenta-mil-garcia-marquez.jpg', 1440, 960],
       ['fecha-2025-cien-mil-pesos-b998i', 'colombia-100000-peso-date-2025-b998i', '/uploads/retrato-carlos-lleras-restrepo.jpg', 1800, 2680],
