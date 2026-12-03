@@ -1309,6 +1309,71 @@ describe('Ghana 50 cedi Okoh portrait', () => {
     assert.match(body, /\/glosario\/notafilia\//);
     assert.match(body, /\/glosario\/retrato\//);
     assert.doesNotMatch(body, /£|\$|wikipedia\.org/i);
+  });
+});
+
+describe('July 4 silver quarters auction', () => {
+  it('publishes the Stack’s Bowers realization for the 250 silver quarters', () => {
+    const article = newsArticles.find((item) => item.slug === 'cuartos-plata-july-4-stacks-4734500');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'july-4-silver-quarters-stacks-4734500');
+    assert.equal(article.published, '2026-12-03');
+    assert.equal(article.sourceName, 'CoinWeek');
+    assert.equal(
+      article.sourceUrl,
+      'https://coinweek.com/62-50-in-u-s-quarters-sells-for-4-73-million-at-auction/',
+    );
+    assert.equal(article.image, '/uploads/campana-libertad-filadelfia.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 1200);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/campana-libertad-filadelfia.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/campana-libertad-filadelfia-card.jpg', import.meta.url)),
+      true,
+    );
+    assert.match(article.claim.noteEs, /4\.734\.500/);
+    assert.match(article.claim.noteEs, /prima/);
+    assert.match(article.claim.noteEn, /4,734,500/);
+    assert.match(article.claim.noteEn, /premium/);
+    assert.equal(article.claim.valueIso, '2026-12-01');
+    const urls = article.primarySources.map((source) => source.url).join(' ');
+    assert.match(urls, /coinweek\.com\/62-50-in-u-s-quarters/);
+    assert.match(urls, /stacksbowers\.com\/silver-privy-quarters/);
+    assert.match(urls, /stacksbowers\.com\/auctions\/catalog-library/);
+    assert.match(urls, /3322793/);
+    assert.match(urls, /3316280/);
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /4[,.]734[,.]500/);
+      assert.match(html, /62[,.]50/);
+      assert.match(html, /18[,.]938/);
+      assert.match(html, /12001/);
+      assert.match(html, /12250/);
+      assert.match(html, /1025525/);
+      assert.match(html, /5112\(u\)/);
+      assert.match(html, /250\.000|250,000/);
+      assert.match(html, /\/glosario\/marca-privy\//);
+      assert.match(html, /\/glosario\/ceca\//);
+      assert.match(html, /\/glosario\/escala-sheldon\//);
+      assert.match(html, /1-dolar-trump-1776-2026/);
+      assert.match(html, /no está(?:n)? en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+      assert.match(html, /William Zhang/);
+    }
     assert.equal(newsArticles[0].slug, article.slug);
   });
 });

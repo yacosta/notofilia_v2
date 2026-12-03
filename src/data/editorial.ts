@@ -429,6 +429,14 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
     es: 'PMG y PCGS',
     en: 'PMG and PCGS',
   },
+  '/glosario/marca-privy/': {
+    es: 'Marca privy',
+    en: 'Privy mark',
+  },
+  '/glosario/escala-sheldon/': {
+    es: 'Escala Sheldon',
+    en: 'Sheldon scale',
+  },
   '/editorial/': {
     es: 'Política editorial y valoración',
     en: 'Editorial policy and valuation',
@@ -631,6 +639,14 @@ const catalogRelatedDeks: Record<string, LocalizedText> = {
   '/glosario/intaglio/': {
     es: 'La tinta en los surcos de la plancha, con relieve al tacto.',
     en: 'Ink in the plate’s grooves, raised to the touch.',
+  },
+  '/glosario/marca-privy/': {
+    es: 'La marca July 4 de estos cuartos. No nombra la ceca.',
+    en: 'The July 4 mark on these quarters. It does not name the mint.',
+  },
+  '/glosario/escala-sheldon/': {
+    es: 'Los 70 puntos en los que se lee un SP-70.',
+    en: 'The 70 points on which an SP-70 is read.',
   },
   '/glosario/pick/': {
     es: 'El número de catálogo Standard Catalog of World Paper Money.',
