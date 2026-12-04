@@ -1374,7 +1374,67 @@ describe('July 4 silver quarters auction', () => {
       assert.match(html, /No publicamos|do not publish/i);
       assert.match(html, /William Zhang/);
     }
+  });
+});
+
+describe('1799 gold eagle Heritage preview', () => {
+  it('publishes the December Signature preview without a price', () => {
+    const article = newsArticles.find((item) => item.slug === 'aguila-oro-1799-heritage-diciembre');
+    assert.ok(article);
     assert.equal(newsArticles[0].slug, article.slug);
+    assert.equal(article.slugEn, '1799-gold-eagle-heritage-december');
+    assert.equal(article.published, '2026-12-04');
+    assert.equal(article.sourceName, 'CoinWeek');
+    assert.equal(
+      article.sourceUrl,
+      'https://coinweek.com/1799-10-gold-eagle-and-rare-morgan-dollar-lead-heritages-december-auction/',
+    );
+    assert.equal(article.claim, null);
+    assert.equal(article.image, '/uploads/aguila-oro-1797-cabeza-turbante.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 914);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/aguila-oro-1797-cabeza-turbante.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/aguila-oro-1797-cabeza-turbante-card.jpg', import.meta.url)),
+      true,
+    );
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.doesNotMatch(body, /US\$|\$\d/);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /BD-10/);
+      assert.match(html, /3470/);
+      assert.match(html, /3432/);
+      assert.match(html, /MS-64/);
+      assert.match(html, /389[.,]000/);
+      assert.match(html, /Harbor Springs/);
+      assert.match(html, /\/glosario\/cuarto-de-aguila\//);
+      assert.match(html, /\/glosario\/escala-sheldon\//);
+      assert.match(html, /\/glosario\/ceca\//);
+      assert.match(html, /1-dolar-morgan-1893/);
+      assert.match(html, /2-50-dolares-1878-liberty-head/);
+      assert.match(html, /no está(?:n)? en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+      assert.match(html, /Jaclyn Nash/);
+      assert.match(html, /1797/);
+    }
+    assert.match(article.bodyHtml.es, /no da un precio/);
+    assert.match(article.bodyHtml.en, /no price/);
+    assert.match(article.caption.es, /No es el ejemplar de 1799/);
+    assert.match(article.caption.en, /Not the 1799 BD-10/);
   });
 });
 

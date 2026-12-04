@@ -437,6 +437,10 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
     es: 'Escala Sheldon',
     en: 'Sheldon scale',
   },
+  '/glosario/cuarto-de-aguila/': {
+    es: 'Cuarto de águila',
+    en: 'Quarter eagle',
+  },
   '/editorial/': {
     es: 'Política editorial y valoración',
     en: 'Editorial policy and valuation',
@@ -647,6 +651,10 @@ const catalogRelatedDeks: Record<string, LocalizedText> = {
   '/glosario/escala-sheldon/': {
     es: 'Los 70 puntos en los que se lee un SP-70.',
     en: 'The 70 points on which an SP-70 is read.',
+  },
+  '/glosario/cuarto-de-aguila/': {
+    es: 'La cuarta parte del águila de 10 dólares, desde la ley de 1792.',
+    en: 'One quarter of the ten-dollar eagle, from the 1792 act.',
   },
   '/glosario/pick/': {
     es: 'El número de catálogo Standard Catalog of World Paper Money.',
