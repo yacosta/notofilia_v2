@@ -1377,11 +1377,64 @@ describe('July 4 silver quarters auction', () => {
   });
 });
 
+describe('Ghana 5 cedi Kwegyir spelling', () => {
+  it('publishes the BanknoteNews B164a typo from named sources and without a price', () => {
+    const article = newsArticles.find((item) => item.slug === 'errata-kwegyir-5-cedi-ghana-b164a');
+    assert.ok(article);
+    assert.equal(newsArticles[0].slug, article.slug);
+    assert.equal(article.slugEn, 'kwegyir-typo-ghana-5-cedi-b164a');
+    assert.equal(article.published, '2026-12-07');
+    assert.equal(article.sourceName, 'BanknoteNews');
+    assert.equal(article.sourceUrl, 'https://banknotenews.com/?p=51892');
+    assert.equal(article.claim, null);
+    assert.equal(article.image, '/uploads/retrato-james-kwegyir-aggrey.jpg');
+    assert.equal(article.imageWidth, 1774);
+    assert.equal(article.imageHeight, 2926);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/retrato-james-kwegyir-aggrey.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/retrato-james-kwegyir-aggrey-card.jpg', import.meta.url)),
+      true,
+    );
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.match(article.bodyHtml.es, /Kwekyir/);
+    assert.match(article.bodyHtml.es, /Kwegyir/);
+    assert.match(article.bodyHtml.es, /B164a/);
+    assert.match(article.bodyHtml.es, /Bankote/);
+    assert.match(article.bodyHtml.es, /Emman/);
+    assert.match(article.bodyHtml.en, /Kwekyir/);
+    assert.match(article.bodyHtml.en, /second quarter of next year/);
+    assert.match(body, /Albert Dennis/);
+    assert.match(body, /Giesecke\+Devrient/);
+    assert.match(body, /\/glosario\/notafilia\//);
+    assert.match(body, /\/glosario\/retrato\//);
+    assert.match(body, /\/glosario\/curso-legal\//);
+    assert.match(body, /retrato-okoh-50-cedi-ghana/);
+    assert.doesNotMatch(body, /£|\$|wikipedia\.org/i);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /no está en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+    }
+  });
+});
+
 describe('1799 gold eagle Heritage preview', () => {
   it('publishes the December Signature preview without a price', () => {
     const article = newsArticles.find((item) => item.slug === 'aguila-oro-1799-heritage-diciembre');
     assert.ok(article);
-    assert.equal(newsArticles[0].slug, article.slug);
     assert.equal(article.slugEn, '1799-gold-eagle-heritage-december');
     assert.equal(article.published, '2026-12-04');
     assert.equal(article.sourceName, 'CoinWeek');
