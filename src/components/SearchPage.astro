@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import { localizePath, SITE_URL, type Locale } from '../lib/site';
 import { searchCopy, searchFilters, searchPath } from '../data/search';
+import { jsonForScript } from '../lib/json-script';
 
 interface Props {
   locale: Locale;
@@ -52,6 +53,7 @@ const ui = {
   },
   kinds: t.kinds,
 };
+const searchJson = jsonForScript({ ui, indexUrl });
 ---
 
 <Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname} robots="noindex, follow, max-image-preview:large">
@@ -146,10 +148,9 @@ const ui = {
   </main>
 </Layout>
 
-<script define:vars={{ ui, indexUrl }}>
-  window.__NOTOFILIA_SEARCH__ = { ui, indexUrl };
-</script>
+<script type="application/json" id="notofilia-search-data" set:html={searchJson}></script>
 <script>
+  import { readJsonScript } from '../lib/json-script';
   import { cardImageSrc } from '../lib/images';
   import { createSearchEngine, parseFilter, parseSort, runSearch, type SearchDocument } from '../lib/search';
 
@@ -160,9 +161,7 @@ const ui = {
     kinds: Record<string, string>;
   };
 
-  const payload = (
-    window as unknown as { __NOTOFILIA_SEARCH__?: { ui: SearchUi; indexUrl: string } }
-  ).__NOTOFILIA_SEARCH__;
+  const payload = readJsonScript<{ ui: SearchUi; indexUrl: string }>('notofilia-search-data');
   const root = document.querySelector('[data-site-search]');
   if (payload && root instanceof HTMLElement) {
     const ui = payload.ui;

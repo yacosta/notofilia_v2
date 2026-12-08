@@ -12,6 +12,7 @@ import {
 } from '../data/reference-tools';
 import { searchDocuments } from '../lib/search-index';
 import type { PublishedSerialHit } from '../lib/fancy-serial';
+import { jsonForScript } from '../lib/json-script';
 
 interface Props {
   locale: Locale;
@@ -118,6 +119,7 @@ const ui = {
   ) as Record<string, string>,
   holdings,
 };
+const fancyJson = jsonForScript({ ui });
 ---
 
 <Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname}>
@@ -267,10 +269,9 @@ const ui = {
   </main>
 </Layout>
 
-<script define:vars={{ ui }}>
-  window.__NOTOFILIA_FANCY_SERIAL__ = { ui };
-</script>
+<script type="application/json" id="notofilia-fancy-serial-data" set:html={fancyJson}></script>
 <script>
+  import { readJsonScript } from '../lib/json-script';
   import {
     CLASS_GLOSSARY,
     classifySerial,
@@ -307,11 +308,7 @@ const ui = {
     holdings: PublishedSerialHit[];
   };
 
-  const payload = (
-    window as unknown as {
-      __NOTOFILIA_FANCY_SERIAL__?: { ui: FancyUi };
-    }
-  ).__NOTOFILIA_FANCY_SERIAL__;
+  const payload = readJsonScript<{ ui: FancyUi }>('notofilia-fancy-serial-data');
 
   const root = document.querySelector('[data-fancy-serial]');
   if (payload && root instanceof HTMLElement) {

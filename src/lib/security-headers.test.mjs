@@ -59,7 +59,12 @@ describe('web vitals rum', () => {
     assert.match(script, /onLCP\(sendToAnalytics\)/);
     assert.match(script, /onTTFB\(sendToAnalytics\)/);
     assert.match(policy, /script-src[^;]*https:\/\/web-vitals-script\.leaderint\.workers\.dev/);
+    assert.match(policy, /script-src[^;]*https:\/\/static\.cloudflareinsights\.com/);
     assert.match(policy, /connect-src[^;]*https:\/\/rum-collector\.leaderint\.workers\.dev/);
+    assert.match(policy, /connect-src[^;]*https:\/\/cloudflareinsights\.com/);
+    assert.match(policy, /report-uri \/csp-report/);
+    assert.match(policy, /report-to csp/);
+    assert.equal(SECURITY_HEADERS['Reporting-Endpoints'], 'csp="/csp-report"');
     const scriptSrc = policy.split('; ').find((part) => part.startsWith('script-src '));
     assert.ok(scriptSrc);
     assert.doesNotMatch(scriptSrc, /unsafe-inline|unsafe-eval/);

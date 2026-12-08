@@ -2,7 +2,7 @@
 
 Notofilia is an Astro static site on the `notofilia-v2` Worker (`run_worker_first`). HTML and assets come from Workers static assets. The Worker also serves `POST /api/identify` and `/api/comments/:slug`.
 
-There is no `/.webmcp/` route in this repository. Do not add allow-lists for a fetch-any-URL RPC unless that route exists in the deployed Worker.
+There is no `/.webmcp/` route in this repository. Cloudflare injects `/.webmcp/bridge.js` on `notofilia.com`. The audit is `docs/security/webmcp-audit-2026-12.md`. Do not add allow-lists for a fetch-any-URL RPC unless that route exists in the deployed Worker.
 
 ## Response headers
 
@@ -13,7 +13,9 @@ Enforcing headers, plus a report-only content security policy, are set in two pl
 
 `public/_headers` also keeps the preview `X-Robots-Tag: noindex` rules and the immutable cache rules for `/_astro/*` and `/fonts/*`.
 
-The content security policy is **report-only**. Inline scripts in `Analytics.astro`, `CookieConsentBanner.astro`, `ContactPage.astro`, and `Comments.astro` would violate an enforcing `script-src` that does not allow `'unsafe-inline'`. Leave it report-only until those scripts are bundled or hashed and a pass of the home page, a collection item, search, contact, identify, and a news article shows no violations. Do not add `'unsafe-inline'` or `'unsafe-eval'` to `script-src`.
+The content security policy is **report-only**. First-party executable scripts are bundled modules. Page data rides in `<script type="application/json">`, which the browser does not execute. Do not add `'unsafe-inline'` or `'unsafe-eval'` to `script-src`. Reports go to `POST /csp-report` (`report-uri` and `report-to csp`, with `Reporting-Endpoints`). The handler caps the body at 10 KB, rate-limits per address inside the isolate, logs the directive and the blocked and document URLs without query strings, and returns 204. Leave the policy report-only until those logs are quiet. Renaming the header to `Content-Security-Policy` is a separate change.
+
+On `notofilia.com`, Cloudflare injects an inline challenge-platform loader whose body changes per request, plus the Web Analytics beacon from `static.cloudflareinsights.com`. `workers.dev` does not inject either. Hashing the loader will not hold. Cloudflare's JavaScript Detections docs say a nonce in the **enforcing** `Content-Security-Policy` header (not a `<meta>` policy) is copied onto the injected script, and that `/cdn-cgi/challenge-platform/` is covered by `script-src 'self'`. The docs do not say the same about `Content-Security-Policy-Report-Only`. Dashboard follow-up is in `docs/security/hardening-2026-12.md`.
 
 `Cross-Origin-Resource-Policy` is intentionally unset so catalogue images can still be embedded elsewhere.
 
@@ -25,8 +27,10 @@ Hosts in the policy:
 | `script-src`, `frame-src`, `connect-src` | `challenges.cloudflare.com` | Turnstile on contact and comments |
 | `script-src`, `frame-src` | `news.google.com` | Preferred-source button, loaded only after advertising consent |
 | `connect-src`, `form-action` | `api.web3forms.com` | Contact form |
-| `script-src` | `web-vitals-script.leaderint.workers.dev` | Web Vitals library loaded by `/web-vitals-rum.js` |
-| `connect-src` | `rum-collector.leaderint.workers.dev` | Web Vitals beacons (path, user agent, metric, pageview id). No cookies. |
+| `script-src` | `static.cloudflareinsights.com` | Cloudflare Web Analytics beacon, injected on the `notofilia.com` zone |
+| `connect-src` | `cloudflareinsights.com` | Web Analytics collection |
+| `script-src` | `web-vitals-script.leaderint.workers.dev` | Web Vitals library loaded by `/web-vitals-rum.js` after analytics consent. The operator is still `TODO(yezid)` in the privacy policy. Left in the policy because the site loads it. |
+| `connect-src` | `rum-collector.leaderint.workers.dev` | Web Vitals beacons (path, user agent, metric, pageview id). No cookies. Same open question as the script host. |
 | `font-src` | `'self'` | Fonts are self-hosted |
 
 `Permissions-Policy` disables camera, microphone, geolocation, payment, and USB. Identify uses a file input with `capture`, which this policy does not block.
@@ -63,8 +67,9 @@ This Worker has no rate-limit binding. Add a Cloudflare rate limiting rule for `
 ## Operator steps (not in git)
 
 - **Web3Forms.** The access key in the contact form is public by design. In the Web3Forms dashboard, restrict the key to `notofilia.com` and require the captcha. The page already includes the honeypot and the Turnstile widget; the browser check does not stop a direct POST.
-- **`dev.notofilia.com`.** The Worker already sends `noindex` for that host. If the DNS record is unused, delete it. If it is still needed, point it at a live origin and put Cloudflare Access in front of it. A proxied name with no origin (HTTP 522) is a takeover risk.
-- **`security.txt`.** Not published. Add `public/.well-known/security.txt` only after a monitored mailbox exists. Do not commit a guessed `security@` address.
+- **`dev.notofilia.com`.** On 7 Dec 2026 it returned HTTP 522. The Worker sends `noindex, nofollow` for every host that is not `notofilia.com` or `www.notofilia.com`, and rewrites the robots meta on HTML. If the DNS record is unused, delete it. If it is still needed, point it at a live origin and put Cloudflare Access in front of it. A proxied name with no origin is a takeover risk.
+- **`security.txt`.** Published at `/.well-known/security.txt`. `Contact` is the public contact form because no monitored security mailbox is in the repo. Replace that line with a `mailto:` when the address exists. Do not guess one.
+- **`workers.dev`.** Same Worker as production. Turn the route off, or put Cloudflare Access in front of it, after confirming the custom domain is what serves `notofilia.com`.
 
 ## Re-check
 

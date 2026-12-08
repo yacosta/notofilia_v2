@@ -99,7 +99,7 @@ const esSections: PrivacySection[] = [
       ],
       [
         {
-          text: 'Cloudflare Web Analytics y Zaraz no aparecen en el repositorio. TODO(yezid): confirme en el panel que Web Analytics, Zaraz y Bot Fight Mode no inyectan cookies ni scripts. Las cookies que ponga la zona, si las hay, no están nombradas en el código. TODO(yezid): liste nombre y duración de esas cookies.',
+          text: 'En notofilia.com la zona de Cloudflare inserta el beacon de Web Analytics desde static.cloudflareinsights.com en cada página HTML. Ese archivo no está en el repositorio, y en el hostname workers.dev no aparece. TODO(yezid): confirme si Zaraz o Bot Fight Mode añaden cookies, y el nombre y la duración de cualquier cookie de la zona.',
         },
       ],
     ],
@@ -434,7 +434,7 @@ const enSections: PrivacySection[] = [
       ],
       [
         {
-          text: 'Cloudflare Web Analytics and Zaraz do not appear in the repository. TODO(yezid): confirm in the dashboard that Web Analytics, Zaraz, and Bot Fight Mode do not inject cookies or scripts. Zone cookies, if any, are not named in the code. TODO(yezid): list the name and duration of those cookies.',
+          text: 'On notofilia.com the Cloudflare zone inserts the Web Analytics beacon from static.cloudflareinsights.com into every HTML page. That file is not in the repository, and it does not appear on the workers.dev hostname. TODO(yezid): confirm whether Zaraz or Bot Fight Mode add cookies, and the name and duration of any zone cookie.',
         },
       ],
     ],

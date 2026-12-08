@@ -6,6 +6,7 @@ import { PRIVACY_PATH } from '../data/privacy';
 import { breadcrumbList } from '../lib/json-ld';
 import { cfImage, imageSrcset } from '../lib/images';
 import { contactClientCopy } from '../i18n/contact';
+import { jsonForScript } from '../lib/json-script';
 import {
   CONTACT_IMAGE,
   CONTACT_TURNSTILE_SITE_KEY,
@@ -19,6 +20,7 @@ interface Props {
 }
 
 const { locale } = Astro.props;
+const contactCopyJson = jsonForScript(contactClientCopy);
 const t = contactCopy[locale];
 const pathname = contactPath(locale);
 const homePath = localizePath('/', locale);
@@ -191,94 +193,10 @@ const jsonLd = {
   </main>
 
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer is:inline></script>
-  <script define:vars={{ contactClientCopy }} is:inline>
-    (function () {
-      const root = document.querySelector('[data-contact-root]');
-      const form = root && root.querySelector('[data-contact-form]');
-      const status = root && root.querySelector('[data-contact-status]');
-      const submit = root && root.querySelector('[data-contact-submit]');
-      if (!form || !status || !submit) return;
+  <script type="application/json" id="notofilia-contact-copy" set:html={contactCopyJson}></script>
+  <script>
+    import { bootContactForm } from '../scripts/contact-form';
 
-      function langCopy() {
-        const lang =
-          document.documentElement.getAttribute('data-page-locale') === 'en' ||
-          document.documentElement.lang === 'en'
-            ? 'en'
-            : 'es';
-        return contactClientCopy[lang];
-      }
-
-      (function prefillFromQuery() {
-        const params = new URLSearchParams(window.location.search);
-        const ficha = params.get('ficha');
-        const pageUrl = params.get('url');
-        const motivo = params.get('motivo');
-        const email = params.get('email');
-        const emailInput = form.querySelector('#cf-email');
-        if (email && emailInput && !emailInput.value) emailInput.value = email;
-        const message = form.querySelector('#cf-message');
-        if (!message || message.value.trim()) return;
-        const current = langCopy();
-        const lines = [];
-        if (motivo === 'error') {
-          lines.push(current.reportLead);
-        }
-        if (ficha) lines.push(current.recordLabel + ficha);
-        if (pageUrl) lines.push('URL: ' + pageUrl);
-        if (lines.length) {
-          lines.push('', current.describe, '');
-          message.value = lines.join('\n');
-        }
-      })();
-
-      function showStatus(kind, message) {
-        status.hidden = false;
-        status.classList.remove('hidden');
-        status.textContent = message;
-        status.className =
-          kind === 'success'
-            ? 'm-0 mb-5 text-center text-[16px] leading-[1.5] text-[#7fbf82]'
-            : kind === 'info'
-              ? 'm-0 mb-5 text-center text-[16px] leading-[1.5] text-muted'
-              : 'm-0 mb-5 text-center text-[16px] leading-[1.5] text-[#e08a8a]';
-      }
-
-      form.addEventListener('submit', async function (event) {
-        event.preventDefault();
-        const data = new FormData(form);
-        if (data.get('botcheck')) return;
-        if (!data.get('cf-turnstile-response')) {
-          showStatus('error', langCopy().turnstile);
-          return;
-        }
-        submit.disabled = true;
-        const idleLabel = submit.textContent;
-        const current = langCopy();
-        submit.textContent = current.sending;
-        showStatus('info', current.sending);
-        try {
-          const res = await fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            headers: { Accept: 'application/json' },
-            body: data,
-          });
-          const json = await res.json();
-          if (json && json.success) {
-            showStatus('success', langCopy().success);
-            form.reset();
-            if (window.turnstile) window.turnstile.reset();
-          } else {
-            showStatus('error', langCopy().error);
-            if (window.turnstile) window.turnstile.reset();
-          }
-        } catch (err) {
-          showStatus('error', langCopy().error);
-          if (window.turnstile) window.turnstile.reset();
-        } finally {
-          submit.disabled = false;
-          submit.textContent = idleLabel;
-        }
-      });
-    })();
+    bootContactForm();
   </script>
 </Layout>

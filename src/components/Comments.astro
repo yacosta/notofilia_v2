@@ -1,5 +1,6 @@
 ---
 import { localizePath, type Locale } from '../lib/site';
+import { jsonForScript } from '../lib/json-script';
 import { commentsCopy } from '../i18n/comments';
 import { PRIVACY_PATH } from '../data/privacy';
 
@@ -19,6 +20,7 @@ const clientCopy = {
   sending: t.sending,
   sendFail: t.sendFail,
 };
+const commentsJson = jsonForScript({ slug, locale, clientCopy });
 ---
 
 <section class="mt-16 border-t border-line pt-10" aria-labelledby="comments-heading" data-comments-root>
@@ -84,101 +86,9 @@ const clientCopy = {
 
 {siteKey && <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer is:inline></script>}
 
-<script define:vars={{ slug, clientCopy, locale }} is:inline>
-  const root = document.querySelector('[data-comments-root]');
-  const list = root?.querySelector('[data-comments-list]');
-  const form = root?.querySelector('[data-comment-form]');
-  const status = root?.querySelector('[data-comment-status]');
-  const endpoint = `/api/comments/${encodeURIComponent(slug)}`;
+<script type="application/json" id="notofilia-comments-data" set:html={commentsJson}></script>
+<script>
+  import { bootComments } from '../scripts/comments';
 
-  function langCopy() {
-    return clientCopy;
-  }
-  function dateLocale() {
-    return locale === 'en' ? 'en' : 'es';
-  }
-
-  const renderComments = (comments) => {
-    if (!list) return;
-    list.replaceChildren();
-    list.setAttribute('aria-busy', 'false');
-
-    if (!comments.length) {
-      const empty = document.createElement('p');
-      empty.className = 'text-[16px] text-muted';
-      empty.textContent = langCopy().empty;
-      list.append(empty);
-      return;
-    }
-
-    const items = document.createElement('ol');
-    items.className = 'm-0 grid list-none gap-6 p-0';
-    comments.forEach((comment) => {
-      const item = document.createElement('li');
-      item.className = 'border-l-2 border-line pl-5';
-
-      const meta = document.createElement('p');
-      meta.className = 'mb-2 mt-0 text-[14px] text-muted';
-      const date = new Intl.DateTimeFormat(dateLocale(), { dateStyle: 'long' }).format(new Date(comment.createdAt));
-      meta.textContent = `${comment.authorName} · ${date}`;
-
-      const body = document.createElement('p');
-      body.className = 'mb-0 mt-0 whitespace-pre-wrap text-[17px] text-cream-dim';
-      body.textContent = comment.body;
-      item.append(meta, body);
-      items.append(item);
-    });
-    list.append(items);
-  };
-
-  const loadComments = async () => {
-    try {
-      const response = await fetch(endpoint, { headers: { accept: 'application/json' } });
-      if (!response.ok) throw new Error('Comments request failed');
-      const data = await response.json();
-      renderComments(data.comments || []);
-    } catch {
-      if (!list) return;
-      list.setAttribute('aria-busy', 'false');
-      list.innerHTML = '<p class="text-[16px] text-muted">' + langCopy().loadFail + '</p>';
-    }
-  };
-
-  form?.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    const submit = form.querySelector('button[type="submit"]');
-    const data = new FormData(form);
-    const turnstileToken = data.get('cf-turnstile-response');
-
-    submit.disabled = true;
-    status.textContent = langCopy().sending;
-    status.className = 'mt-0 text-[15px] text-muted';
-
-    try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json', accept: 'application/json' },
-        body: JSON.stringify({
-          name: data.get('name'),
-          comment: data.get('comment'),
-          turnstileToken,
-        }),
-      });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.error || langCopy().sendFail);
-
-      form.reset();
-      if (window.turnstile) window.turnstile.reset();
-      status.textContent = result.message;
-      status.className = 'mt-0 text-[15px] text-cream';
-    } catch (error) {
-      status.textContent = error.message || langCopy().sendFail;
-      status.className = 'mt-0 text-[15px] text-[#ffb4a8]';
-      if (window.turnstile) window.turnstile.reset();
-    } finally {
-      submit.disabled = false;
-    }
-  });
-
-  loadComments();
+  bootComments();
 </script>

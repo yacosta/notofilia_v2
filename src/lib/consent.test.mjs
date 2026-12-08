@@ -122,7 +122,8 @@ describe('consent record', () => {
 
 describe('consent markup', () => {
   it('does not load Google or Web Vitals before a choice, and keeps the two actions equal', () => {
-    const analytics = readFileSync(new URL('../components/Analytics.astro', import.meta.url), 'utf8');
+    const analytics = readFileSync(new URL('../scripts/gtag-consent-default.ts', import.meta.url), 'utf8');
+    const analyticsComponent = readFileSync(new URL('../components/Analytics.astro', import.meta.url), 'utf8');
     const layout = readFileSync(new URL('../layouts/Layout.astro', import.meta.url), 'utf8');
     const banner = readFileSync(new URL('../components/CookieConsentBanner.astro', import.meta.url), 'utf8');
     const footer = readFileSync(new URL('../components/Footer.astro', import.meta.url), 'utf8');
@@ -131,6 +132,8 @@ describe('consent markup', () => {
     assert.match(analytics, /ad_user_data: 'denied'/);
     assert.match(analytics, /ad_personalization: 'denied'/);
     assert.doesNotMatch(analytics, /googletagmanager\.com/);
+    assert.doesNotMatch(analyticsComponent, /is:inline/);
+    assert.match(analyticsComponent, /gtag-consent-default/);
     assert.doesNotMatch(layout, /web-vitals-rum\.js/);
     assert.doesNotMatch(banner, /data-consent-analytics[^>]*\bchecked\b/);
     assert.doesNotMatch(banner, /data-consent-advertising[^>]*\bchecked\b/);
