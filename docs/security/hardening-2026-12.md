@@ -45,5 +45,5 @@ Source prompt: the December 2026 external scan. This file is the record of what 
 
 ## Pull requests
 
-- Report-only, staging, security.txt, audit, rules: (link after open)
-- Enforcing CSP, draft: (link after open)
+- Report-only, staging, security.txt, audit, rules: https://github.com/yacosta/notofilia_v2/pull/619 (targets `main`; merging it starts the Workers build)
+- Enforcing CSP, draft, not deployed: https://github.com/yacosta/notofilia_v2/pull/620 (based on the report-only branch so it does not ship with 619)
