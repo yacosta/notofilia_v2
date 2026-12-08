@@ -58,6 +58,12 @@ Notofilia is an Astro static site on Cloudflare Workers Assets. Spanish is the d
 - The homepage may show the line in **either** the hero **or** the stats band, not both, and not in addition to a second in-page repeat. Footer still counts as a render — do not also put the line in the hero *and* the band.
 - Do not render the stats line on inner pages.
 
+## Security headers
+
+- The content security policy lives in `src/lib/security-headers.ts` and the same string in `public/_headers`. It stays report-only until a separate change renames the header. A new third-party script or endpoint is added to that policy in the same PR.
+- No `'unsafe-inline'` and no `'unsafe-eval'` in `script-src`. Do not add an executable inline script. Bundle it, or pass data in `<script type="application/json">`. JSON-LD stays `application/ld+json`.
+- Any host other than `notofilia.com` and `www.notofilia.com` gets `X-Robots-Tag: noindex, nofollow` and the same robots meta. Canonicals stay on production. Do not change the production robots or AI-crawler policy.
+
 ## SEO
 
 - Register every public HTML route in `src/pages/sitemap.xml.ts` (via `dedicatedCatalogPaths`, stubs, or an explicit extra). Include both locales and xhtml hreflang.

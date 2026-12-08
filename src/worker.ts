@@ -4,18 +4,14 @@ import { publicImageRedirect } from './lib/public-image-renames.ts';
 import { cfImageFallbackPath } from './lib/cf-image-path.ts';
 import { planSeoResponse } from './lib/gsc-redirects';
 import { applySecurityHeaders } from './lib/security-headers.ts';
+import { isProductionHost, stagingRobotsHeaders } from './lib/staging-headers.ts';
 import { COMMENTS_API_PATTERN, handleCommentsRequest } from './worker/comments';
 import { CONSENT_API_PATH, handleConsentRequest } from './worker/consent';
+import { handleCspReport, isCspReportPath } from './worker/csp-report';
 import { IDENTIFY_API_PATH, handleIdentifyRequest } from './worker/identify';
 
-function isNonIndexableHost(hostname: string): boolean {
-  return hostname.endsWith('.workers.dev') || hostname === 'dev.notofilia.com' || hostname.endsWith('.pages.dev');
-}
-
-function shouldNoindex(url: URL): boolean {
-  if (isNonIndexableHost(url.hostname)) return true;
-  if (url.searchParams.has('motivo') || url.searchParams.has('q') || url.searchParams.has('email')) return true;
-  return false;
+function queryNoindex(url: URL): boolean {
+  return url.searchParams.has('motivo') || url.searchParams.has('q') || url.searchParams.has('email');
 }
 
 function isHomePath(pathname: string): boolean {
@@ -39,13 +35,52 @@ function withSecurity(url: URL, response: Response, request: Request): Response 
   return applySecurityHeaders(applyRobots(url, applyGpcHint(request, response)));
 }
 
+const STAGING_ROBOTS = 'noindex, nofollow';
+
+class StagingRobotsMeta {
+  private saw = false;
+
+  meta(element: Element) {
+    if ((element.getAttribute('name') ?? '').toLowerCase() !== 'robots') return;
+    element.setAttribute('content', STAGING_ROBOTS);
+    this.saw = true;
+  }
+
+  head(element: Element) {
+    element.onEndTag((end) => {
+      if (!this.saw) end.before(`<meta name="robots" content="${STAGING_ROBOTS}">`, { html: true });
+    });
+  }
+}
+
+function rewriteStagingRobotsMeta(response: Response): Response {
+  const type = response.headers.get('content-type') ?? '';
+  if (!type.includes('text/html')) return response;
+  const rewriter = new StagingRobotsMeta();
+  return new HTMLRewriter()
+    .on('meta', {
+      element(element) {
+        rewriter.meta(element);
+      },
+    })
+    .on('head', {
+      element(element) {
+        rewriter.head(element);
+      },
+    })
+    .transform(response);
+}
+
 function applyRobots(url: URL, response: Response): Response {
-  if (!shouldNoindex(url)) return response;
-  const headers = new Headers(response.headers);
-  headers.set('X-Robots-Tag', isNonIndexableHost(url.hostname) ? 'noindex, nofollow' : 'noindex');
-  return new Response(response.body, {
-    status: response.status,
-    statusText: response.statusText,
+  const staging = stagingRobotsHeaders(url.hostname);
+  const stagingHost = !isProductionHost(url.hostname);
+  if (!stagingHost && !queryNoindex(url)) return response;
+  const rewritten = stagingHost ? rewriteStagingRobotsMeta(response) : response;
+  const headers = new Headers(rewritten.headers);
+  headers.set('X-Robots-Tag', stagingHost ? (staging['X-Robots-Tag'] ?? STAGING_ROBOTS) : 'noindex');
+  return new Response(rewritten.body, {
+    status: rewritten.status,
+    statusText: rewritten.statusText,
     headers,
   });
 }
@@ -75,6 +110,9 @@ export default {
     const legacy = contactLegacyRedirect(url.pathname);
     if (legacy && !isHomePath(legacy)) {
       return secure(Response.redirect(new URL(legacy, url).href, 301));
+    }
+    if (isCspReportPath(url.pathname)) {
+      return secure(await handleCspReport(request));
     }
     if (url.pathname.replace(/\/$/, '') === IDENTIFY_API_PATH) {
       return secure(await handleIdentifyRequest(request));

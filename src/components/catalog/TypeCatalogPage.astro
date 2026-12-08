@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Breadcrumb from '../Breadcrumb.astro';
 import CatalogThumb from './CatalogThumb.astro';
 import { CATALOG_TYPE_GRID, CATALOG_TYPE_THUMB_SIZES } from '../../lib/catalog-grid';
+import { jsonForScript } from '../../lib/json-script';
 import SourceList from './SourceList.astro';
 import { collectionPageJsonLd } from '../../lib/json-ld';
 import { copy, localizePath, type Locale } from '../../lib/site';
@@ -161,6 +162,7 @@ const ui = {
     other: t.resultCount(2).replace('2', '{n}'),
   },
 };
+const typeCatalogJson = jsonForScript({ documents, ui, filters });
 
 function crumbItems() {
   if (isAllNotes) {
@@ -374,10 +376,9 @@ function cardMeta(hit: TypeCatalogDocument): string {
   </main>
 </Layout>
 
-<script define:vars={{ documents, ui, filters }}>
-  window.__NOTOFILIA_TYPE_CATALOG__ = { documents, ui, filters };
-</script>
+<script type="application/json" id="notofilia-type-catalog-data" set:html={typeCatalogJson}></script>
 <script>
+  import { readJsonScript } from '../../lib/json-script';
   import { CATALOG_TYPE_THUMB_SIZES } from '../../lib/catalog-grid';
   import { cfImage } from '../../lib/images';
   import {
@@ -401,15 +402,11 @@ function cardMeta(hit: TypeCatalogDocument): string {
     resultCount: { one: string; other: string };
   };
 
-  const payload = (
-    window as unknown as {
-      __NOTOFILIA_TYPE_CATALOG__?: {
-        documents: TypeCatalogDocument[];
-        ui: CatalogUi;
-        filters: TypeCatalogFilter[];
-      };
-    }
-  ).__NOTOFILIA_TYPE_CATALOG__;
+  const payload = readJsonScript<{
+    documents: TypeCatalogDocument[];
+    ui: CatalogUi;
+    filters: TypeCatalogFilter[];
+  }>('notofilia-type-catalog-data');
   const root = document.querySelector('[data-type-catalog]');
   if (payload && root instanceof HTMLElement) {
     const { documents, ui, filters } = payload;

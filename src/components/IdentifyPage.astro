@@ -8,6 +8,7 @@ import { searchPath } from '../data/search';
 import identifyIndex from '../data/identify-index.json';
 import { CATALOG_PIECE_GRID } from '../lib/catalog-grid';
 import type { IdentifyIndex } from '../lib/identify';
+import { jsonForScript } from '../lib/json-script';
 
 interface Props {
   locale: Locale;
@@ -69,6 +70,7 @@ const ui = {
   errorHash: t.errorHash,
   errorNetwork: t.errorNetwork,
 };
+const identifyJson = jsonForScript({ ui, index });
 ---
 
 <Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname}>
@@ -185,10 +187,9 @@ const ui = {
   </main>
 </Layout>
 
-<script define:vars={{ ui, index }}>
-  window.__NOTOFILIA_IDENTIFY__ = { ui, index };
-</script>
+<script type="application/json" id="notofilia-identify-data" set:html={identifyJson}></script>
 <script>
+  import { readJsonScript } from '../lib/json-script';
   import { cardImageSrc } from '../lib/images';
   import { dhashFromRgba } from '../lib/identify-hash';
   import { identifyMatchAlt, rankIdentifyMatches, type IdentifyIndex, type IdentifyMatch } from '../lib/identify';
@@ -212,11 +213,7 @@ const ui = {
     errorNetwork: string;
   };
 
-  const payload = (
-    window as unknown as {
-      __NOTOFILIA_IDENTIFY__?: { ui: IdentifyUi; index: IdentifyIndex };
-    }
-  ).__NOTOFILIA_IDENTIFY__;
+  const payload = readJsonScript<{ ui: IdentifyUi; index: IdentifyIndex }>('notofilia-identify-data');
 
   const root = document.querySelector('[data-identify]');
   if (payload && root instanceof HTMLElement) {

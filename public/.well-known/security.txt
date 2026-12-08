@@ -1,0 +1,6 @@
+# Replace Contact with a mailto once a monitored security mailbox exists.
+# The form below is the public contact page. It is not a dedicated security inbox.
+Contact: https://notofilia.com/contacto/
+Expires: 2027-12-07T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://notofilia.com/.well-known/security.txt
