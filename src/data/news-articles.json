@@ -1,5 +1,179 @@
 [
   {
+    "slug": "ocho-monedas-diciembre-sobre-8000",
+    "href": "/noticias/ocho-monedas-diciembre-sobre-8000/",
+    "title": {
+      "es": "Ocho monedas de diciembre pasaron de US$8.000",
+      "en": "Eight December coins cleared US$8,000"
+    },
+    "seoTitle": {
+      "es": "Ocho monedas raras sobre US$8.000",
+      "en": "Eight rare coins above US$8,000"
+    },
+    "dek": {
+      "es": "Gold Standard y Morphy anotan ocho monedas de diciembre de 2026 por encima de US$8.000. En Morphy la ficha incluye la prima; en Gold Standard, no.",
+      "en": "Gold Standard and Morphy list eight December 2026 coins above US$8,000. On the Morphy page the price includes the premium; at Gold Standard it does not."
+    },
+    "published": "2026-12-12",
+    "updated": null,
+    "dateEs": "12 de diciembre de 2026",
+    "dateEn": "December 12, 2026",
+    "updatedEs": null,
+    "updatedEn": null,
+    "reviewer": "Yezid Acosta",
+    "sourceName": "AL.com",
+    "sourceUrl": "https://www.al.com/news/2026/12/these-8-rare-coins-sold-for-more-than-8000-at-auction.html",
+    "keywords": {
+      "es": [
+        "cuarto Barber 1913-S",
+        "dime Mercury 1916-D",
+        "medio águila 1892",
+        "cuarto de águila 1859-D",
+        "dólar Morgan 1893-S"
+      ],
+      "en": [
+        "1913-S Barber quarter",
+        "1916-D Mercury dime",
+        "1892 half eagle",
+        "1859-D quarter eagle",
+        "1893-S Morgan dollar"
+      ]
+    },
+    "primarySources": [
+      {
+        "label": {
+          "es": "AL.com — ocho monedas raras por encima de US$8.000 (diciembre de 2026)",
+          "en": "AL.com — eight rare coins above US$8,000 (December 2026)"
+        },
+        "url": "https://www.al.com/news/2026/12/these-8-rare-coins-sold-for-more-than-8000-at-auction.html"
+      },
+      {
+        "label": {
+          "es": "Gold Standard Auctions — catálogo cerrado, Detroit Dreamer, 3 al 6 de diciembre de 2026, página 13",
+          "en": "Gold Standard Auctions — closed catalog, Detroit Dreamer, 3–6 December 2026, page 13"
+        },
+        "url": "https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/13/"
+      },
+      {
+        "label": {
+          "es": "Gold Standard Auctions — catálogo cerrado, Detroit Dreamer, 3 al 6 de diciembre de 2026, página 14",
+          "en": "Gold Standard Auctions — closed catalog, Detroit Dreamer, 3–6 December 2026, page 14"
+        },
+        "url": "https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/14/"
+      },
+      {
+        "label": {
+          "es": "Morphy Auctions — comunicado del 10 de diciembre de 2026, Premier Coin & Currency",
+          "en": "Morphy Auctions — release of 10 December 2026, Premier Coin & Currency"
+        },
+        "url": "https://www.prnewswire.com/news-releases/high-denomination-10-000-federal-reserve-note-cashed-out-at-282-900-in-morphys-1-4m-premier-coins--currency-auction-302962894.html"
+      },
+      {
+        "label": {
+          "es": "Morphy Auctions — lote 1024, medio dólar Flowing Hair de 1794, PCGS VF30",
+          "en": "Morphy Auctions — lot 1024, 1794 Flowing Hair half dollar, PCGS VF30"
+        },
+        "url": "https://auctions.morphyauctions.com/1794_flowing_hair_half_dollar___pcgs_vf30-lot677958.aspx"
+      },
+      {
+        "label": {
+          "es": "Morphy Auctions — lote 1091, dólar Morgan 1884-CC, PCGS MS67+ CAC",
+          "en": "Morphy Auctions — lot 1091, 1884-CC Morgan dollar, PCGS MS67+ CAC"
+        },
+        "url": "https://auctions.morphyauctions.com/1884_cc_morgan_dollar___pcgs_ms67__cac-lot681477.aspx"
+      },
+      {
+        "label": {
+          "es": "Morphy Auctions — lote 1127, dólar Morgan 1893-CC, PCGS MS 64 CAC",
+          "en": "Morphy Auctions — lot 1127, 1893-CC Morgan dollar, PCGS MS 64 CAC"
+        },
+        "url": "https://auctions.morphyauctions.com/1893_cc__1_pcgs_ms_64_cac-lot677942.aspx"
+      },
+      {
+        "label": {
+          "es": "Morphy Auctions — lote 1126, dólar Morgan 1893-S, PCGS AU50, certificado 84287210",
+          "en": "Morphy Auctions — lot 1126, 1893-S Morgan dollar, PCGS AU50, certificate 84287210"
+        },
+        "url": "https://auctions.morphyauctions.com/1893_s_morgan_dollar___pcgs_au50-lot678062.aspx"
+      },
+      {
+        "label": {
+          "es": "Wikimedia Commons — dólar Morgan de 1878, ficha titulada 1878-CC (National Numismatic Collection, dominio público)",
+          "en": "Wikimedia Commons — 1878 Morgan dollar, file titled 1878-CC (National Numismatic Collection, public domain)"
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:NNC-US-1878-CC-1%24-Morgan_dollar.jpg"
+      }
+    ],
+    "image": "/uploads/dolar-morgan-1878-libertad-aguila.jpg",
+    "imageWidth": 1800,
+    "imageHeight": 906,
+    "imageFit": "contain",
+    "imageAlt": {
+      "es": "Anverso y reverso de un dólar Morgan de 1878, con la Libertad a la izquierda y el águila en el reverso",
+      "en": "Obverse and reverse of an 1878 Morgan dollar, Liberty facing left and the eagle on the reverse"
+    },
+    "caption": {
+      "es": "Dólar Morgan de 1878, anverso y reverso. La ficha de Commons lo titula 1878-CC. En esta reproducción no se lee la marca. No es ninguno de los ocho lotes, ni el 1878-CC de la vitrina. (Jaclyn Nash / National Numismatic Collection, National Museum of American History, dominio público)",
+      "en": "1878 Morgan dollar, obverse and reverse. The Commons file titles it 1878-CC. The mint mark is not readable in this reproduction. Not any of the eight lots, and not the 1878-CC in the case. (Jaclyn Nash / National Numismatic Collection, National Museum of American History, public domain)"
+    },
+    "bodyHtml": {
+      "es": "<p>En diciembre de 2026, <strong><a href=\"https://www.al.com/news/2026/12/these-8-rare-coins-sold-for-more-than-8000-at-auction.html\">AL.com</a></strong> tiene la nota «These 8 rare coins sold for more than $8,000 at auction». Esta nota no abrió esa página. Las cifras que siguen salen de los catálogos de las casas, leídos el <strong>12 de diciembre de 2026</strong>. Esas ocho monedas no están en la colección virtual de Notofilia. No publicamos las fotografías de las casas ni las de AL.com.</p>\n<h2 id=\"gold-standard\">Gold Standard</h2>\n<p>El <a href=\"https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/14/\">catálogo cerrado</a> de la December 3rd–6th Detroit Dreamer Coin Auction anota <strong>2.800</strong> lotes y <strong>US$1.258.420</strong> en pujas ganadoras, antes de la prima. Dice que cada precio es la puja que HiBid publicó al cerrar, y que la prima del comprador, del <strong>15 %</strong> (mínimo US$15 por lote), se sumó en la factura y no está en esas cifras. La puja más alta de esa venta es el <strong>lote 335850</strong>, un Pan-Pac octogonal de 50 dólares, <strong>1915-S</strong>, GEM BU +, en <strong>US$77.500</strong>. No es una de las ocho. Estas cuatro pasan de US$8.000 en la columna de la puja, sin la prima.</p>\n<p>El <strong>lote 335986</strong>, cuarto Barber <strong>1913-S</strong>, CHOICE BU: <strong>US$8.250</strong>. El <strong>lote 335930</strong>, dime Mercury <strong>1916-D</strong>, CHOICE BU FSB: <strong>US$9.000</strong>. FSB es la sigla que imprime el catálogo. Esta nota no la convierte en un grado de la <a href=\"/glosario/escala-sheldon/\">escala Sheldon</a>. Esos dos lotes están en la <a href=\"https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/14/\">página 14</a>.</p>\n<p>El <strong>lote 335886g</strong>, medio águila de <strong>5 dólares de 1892</strong>, <strong>PCGS MS66</strong>: <strong>US$9.000</strong>. El 66 es un grado de esa escala. El <strong>lote 335833</strong>, <a href=\"/glosario/cuarto-de-aguila/\">cuarto de águila</a> de <strong>2,50 dólares de 1859-D</strong>, UNCIRCULATED: <strong>US$15.000</strong>. La D es la <a href=\"/glosario/ceca/\">marca de ceca</a> de Dahlonega en el oro anterior a la Guerra de Secesión. Esos dos lotes están en la <a href=\"https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/13/\">página 13</a>. El <a href=\"/coleccion/estados-unidos-numismatica/2-50-dolares-1878-liberty-head/\">cuarto de águila Liberty Head de 1878</a> de la vitrina es de Filadelfia, sin marca, y no es el 1859-D.</p>\n<h2 id=\"morphy\">Morphy</h2>\n<p>El <strong>3 de diciembre de 2026</strong> Morphy cerró la Premier Coin &amp; Currency. En cada ficha, la celda «Final prices include buyers premium» es el precio con la prima. El enlace de avisar a un amigo, en la misma página, imprime otra cifra, redonda. El <a href=\"https://www.prnewswire.com/news-releases/high-denomination-10-000-federal-reserve-note-cashed-out-at-282-900-in-morphys-1-4m-premier-coins--currency-auction-302962894.html\">comunicado del 10 de diciembre</a> imprime una tercera para tres de estos dólares. Esta nota no tiene el baremo de la prima. No promedia las cifras. El mismo comunicado pone como lote más alto un billete de <strong>10.000 dólares</strong>, Fr. 2231-B, PMG Choice Uncirculated 63, en <strong>US$282.900</strong>. No es una de las ocho monedas. Esta nota no lo trata.</p>\n<p>El <a href=\"https://auctions.morphyauctions.com/1794_flowing_hair_half_dollar___pcgs_vf30-lot677958.aspx\">lote 1024</a> es un medio dólar Flowing Hair (cabello suelto) de <strong>1794</strong>, <strong>PCGS VF30</strong>. La estimación es de <strong>US$15.000 a US$17.000</strong>. El precio con prima es <strong>US$15.600</strong>. El enlace de avisar a un amigo escribe <strong>US$13.000</strong>. US$15.600 es US$13.000 más un 20 %. El texto del lote, escrito para la puja, dice que el cabello de la Libertad y las alas del águila se leen con claridad. No es un comentario posterior al cierre. El comunicado del 10 de diciembre no lista este medio dólar. El VF30 es un grado de la escala Sheldon.</p>\n<p>El <a href=\"https://auctions.morphyauctions.com/1884_cc_morgan_dollar___pcgs_ms67__cac-lot681477.aspx\">lote 1091</a> es un <a href=\"/glosario/dolar-morgan/\">dólar Morgan</a> <strong>1884-CC</strong>, <strong>PCGS MS67+ CAC</strong>, de la colección Gold River. La estimación es de <strong>US$22.000 a US$28.000</strong>. El precio con prima es <strong>US$25.200</strong>. El enlace de avisar a un amigo escribe <strong>US$21.000</strong>. El comunicado escribe <strong>US$25.830</strong> y dice que quedó dentro de la estimación. US$25.200 es US$21.000 más un 20 %. US$25.830 es US$21.000 más un 23 %. La vitrina no tiene un 1884-CC. El <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1885-cc/\">1885-CC</a> es otro dólar de Carson City.</p>\n<p>El <a href=\"https://auctions.morphyauctions.com/1893_cc__1_pcgs_ms_64_cac-lot677942.aspx\">lote 1127</a> es un <strong>1893-CC</strong>, <strong>PCGS MS 64 CAC</strong>. La estimación es de <strong>US$15.000 a US$20.000</strong>. El precio con prima es <strong>US$27.600</strong>. El enlace de avisar a un amigo escribe <strong>US$23.000</strong>. El comunicado escribe <strong>US$28.290</strong>, cita la frase del catálogo —que no sorprendería que la pieza se lleve la estimación por delante— y no imprime CAC. El título del lote sí lo trae. US$27.600 es US$23.000 más un 20 %. US$28.290 es US$23.000 más un 23 %. El <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-cc/\">1893-CC de la vitrina</a> no es este lote.</p>\n<p>El <a href=\"https://auctions.morphyauctions.com/1893_s_morgan_dollar___pcgs_au50-lot678062.aspx\">lote 1126</a> es un <strong>1893-S</strong>, <strong>PCGS AU50</strong>, certificado <strong>84287210</strong>. La estimación es de <strong>US$25.000 a US$29.000</strong>. El precio con prima es <strong>US$34.800</strong>. El enlace de avisar a un amigo escribe <strong>US$29.000</strong>. El comunicado escribe <strong>US$35.670</strong> y dice que superó la estimación alta de US$29.000. La cifra redonda de la ficha es esa estimación alta. US$34.800 es US$29.000 más un 20 %. US$35.670 es US$29.000 más un 23 %. La ficha escribe que se acuñaron solo <strong>100.000</strong>. Esta nota no abrió una tabla de tirada. El <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-s/\">1893-S de la vitrina</a> se registra por fecha y marca. Las fotos no confirman autenticidad. No es el certificado 84287210. La serie de la vitrina está en <a href=\"/coleccion/estados-unidos-numismatica/dolar-morgan-emision-original-1878-1904/\">los dólares Morgan de 1878 a 1904</a>.</p>\n<h2 id=\"el-otro-1916-d\">El otro 1916-D</h2>\n<p>La <a href=\"/noticias/dime-mercury-1916-d-47045/\">nota del 17 de noviembre</a> trata otro dime Mercury 1916-D: el de GreatCollections, PCGS MS-64 FB CAC, en US$47.045,25 con la comisión. No es el lote 335930, CHOICE BU FSB, en US$9.000 de puja, sin la prima del 15 %.</p>\n<h2 id=\"la-foto\">La foto</h2>\n<p>La imagen es un dólar Morgan de <strong>1878</strong>, anverso y reverso, en la ficha de <a href=\"https://commons.wikimedia.org/wiki/File:NNC-US-1878-CC-1%24-Morgan_dollar.jpg\">Wikimedia Commons</a> titulada 1878-CC. En esta reproducción no se lee la marca. No es ninguno de los ocho lotes, ni el <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1878-cc/\">1878-CC de la vitrina</a>. La fotografía es de Jaclyn Nash, National Numismatic Collection, National Museum of American History, dominio público.</p>",
+      "en": "<p>In December 2026, <strong><a href=\"https://www.al.com/news/2026/12/these-8-rare-coins-sold-for-more-than-8000-at-auction.html\">AL.com</a></strong> carries the story “These 8 rare coins sold for more than $8,000 at auction.” This note did not open that page. The figures below come from the houses’ catalogs, read on <strong>12 December 2026</strong>. These eight coins are not in Notofilia’s virtual collection. We do not publish the houses’ photographs or AL.com’s.</p>\n<h2 id=\"gold-standard\">Gold Standard</h2>\n<p>The <a href=\"https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/14/\">closed catalog</a> of the December 3–6 Detroit Dreamer Coin Auction lists <strong>2,800</strong> lots and <strong>US$1,258,420</strong> in winning bids, before the premium. It says each price is the bid HiBid published at the close, and that the buyer’s premium of <strong>15%</strong> (minimum US$15 a lot) was added on the invoice and is not in those figures. The highest winning bid in that sale is <strong>lot 335850</strong>, a <strong>1915-S</strong> octagonal Pan-Pac fifty-dollar piece, GEM BU +, at <strong>US$77,500</strong>. It is not one of the eight. These four clear US$8,000 in the bid column, without the premium.</p>\n<p><strong>Lot 335986</strong>, a <strong>1913-S</strong> Barber quarter, CHOICE BU: <strong>US$8,250</strong>. <strong>Lot 335930</strong>, a <strong>1916-D</strong> Mercury dime, CHOICE BU FSB: <strong>US$9,000</strong>. FSB is the abbreviation the catalog prints. This note does not turn it into a grade on the <a href=\"/glosario/escala-sheldon/\">Sheldon scale</a>. Those two lots are on <a href=\"https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/14/\">page 14</a>.</p>\n<p><strong>Lot 335886g</strong>, an <strong>1892 five-dollar</strong> half eagle, <strong>PCGS MS66</strong>: <strong>US$9,000</strong>. 66 is a grade on that scale. <strong>Lot 335833</strong>, an <strong>1859-D 2.50-dollar</strong> <a href=\"/glosario/cuarto-de-aguila/\">quarter eagle</a>, UNCIRCULATED: <strong>US$15,000</strong>. The D is the Dahlonega <a href=\"/glosario/ceca/\">mint mark</a> on gold from before the Civil War. Those two lots are on <a href=\"https://bidgoldstandard.com/catalog/december-3-6-detroit-dreamer-coin-auction-2026/13/\">page 13</a>. The case’s <a href=\"/coleccion/estados-unidos-numismatica/2-50-dolares-1878-liberty-head/\">1878 Liberty Head quarter eagle</a> is Philadelphia, with no mint mark, and it is not the 1859-D.</p>\n<h2 id=\"morphy\">Morphy</h2>\n<p>On <strong>3 December 2026</strong> Morphy closed the Premier Coin &amp; Currency sale. On each lot page, the cell “Final prices include buyers premium” is the price with the premium. The tell-a-friend link on the same page prints another, round figure. The <a href=\"https://www.prnewswire.com/news-releases/high-denomination-10-000-federal-reserve-note-cashed-out-at-282-900-in-morphys-1-4m-premier-coins--currency-auction-302962894.html\">10 December release</a> prints a third figure for three of these dollars. This note does not have the premium schedule. It does not average the figures. The same release names, as the top lot, a <strong>10,000-dollar</strong> note, Fr. 2231-B, PMG Choice Uncirculated 63, at <strong>US$282,900</strong>. It is not one of the eight coins. This note does not write it up.</p>\n<p><a href=\"https://auctions.morphyauctions.com/1794_flowing_hair_half_dollar___pcgs_vf30-lot677958.aspx\">Lot 1024</a> is a <strong>1794</strong> Flowing Hair half dollar, <strong>PCGS VF30</strong>. The estimate is <strong>US$15,000 to US$17,000</strong>. The price with the premium is <strong>US$15,600</strong>. The tell-a-friend link reads <strong>US$13,000</strong>. US$15,600 is US$13,000 plus 20 percent. The lot text, written for the bidding, says Liberty’s hair and the eagle’s wings show clear definition. It is not a remark from after the close. The 10 December release does not list this half dollar. VF30 is a grade on the Sheldon scale.</p>\n<p><a href=\"https://auctions.morphyauctions.com/1884_cc_morgan_dollar___pcgs_ms67__cac-lot681477.aspx\">Lot 1091</a> is an <strong>1884-CC</strong> <a href=\"/glosario/dolar-morgan/\">Morgan dollar</a>, <strong>PCGS MS67+ CAC</strong>, from the Gold River Collection. The estimate is <strong>US$22,000 to US$28,000</strong>. The price with the premium is <strong>US$25,200</strong>. The tell-a-friend link reads <strong>US$21,000</strong>. The release prints <strong>US$25,830</strong> and says it sold within the estimate. US$25,200 is US$21,000 plus 20 percent. US$25,830 is US$21,000 plus 23 percent. The case has no 1884-CC. The <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1885-cc/\">1885-CC</a> is another Carson City dollar.</p>\n<p><a href=\"https://auctions.morphyauctions.com/1893_cc__1_pcgs_ms_64_cac-lot677942.aspx\">Lot 1127</a> is an <strong>1893-CC</strong>, <strong>PCGS MS 64 CAC</strong>. The estimate is <strong>US$15,000 to US$20,000</strong>. The price with the premium is <strong>US$27,600</strong>. The tell-a-friend link reads <strong>US$23,000</strong>. The release prints <strong>US$28,290</strong>, quotes the catalog line that it would not be surprising if the coin blew the estimate away, and does not print CAC. The lot title does. US$27,600 is US$23,000 plus 20 percent. US$28,290 is US$23,000 plus 23 percent. The <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-cc/\">1893-CC in the case</a> is not this lot.</p>\n<p><a href=\"https://auctions.morphyauctions.com/1893_s_morgan_dollar___pcgs_au50-lot678062.aspx\">Lot 1126</a> is an <strong>1893-S</strong>, <strong>PCGS AU50</strong>, certificate <strong>84287210</strong>. The estimate is <strong>US$25,000 to US$29,000</strong>. The price with the premium is <strong>US$34,800</strong>. The tell-a-friend link reads <strong>US$29,000</strong>. The release prints <strong>US$35,670</strong> and says it topped the US$29,000 high estimate. The round figure on the lot page is that high estimate. US$34,800 is US$29,000 plus 20 percent. US$35,670 is US$29,000 plus 23 percent. The lot text says only <strong>100,000</strong> were struck. This note did not open a mintage table. The <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-s/\">1893-S in the case</a> is recorded by date and mint mark. The photographs do not confirm authenticity. It is not certificate 84287210. The case series is on <a href=\"/coleccion/estados-unidos-numismatica/dolar-morgan-emision-original-1878-1904/\">the Morgan dollars of 1878 to 1904</a>.</p>\n<h2 id=\"the-other-1916-d\">The other 1916-D</h2>\n<p>The <a href=\"/noticias/dime-mercury-1916-d-47045/\">17 November note</a> is another 1916-D Mercury dime: the GreatCollections coin, PCGS MS-64 FB CAC, at US$47,045.25 with the fee. It is not lot 335930, CHOICE BU FSB, at a US$9,000 bid, without the 15% premium.</p>\n<h2 id=\"the-photograph\">The photograph</h2>\n<p>The picture is an <strong>1878</strong> Morgan dollar, obverse and reverse, on the <a href=\"https://commons.wikimedia.org/wiki/File:NNC-US-1878-CC-1%24-Morgan_dollar.jpg\">Wikimedia Commons</a> file titled 1878-CC. The mint mark is not readable in this reproduction. It is not any of the eight lots, and it is not the <a href=\"/coleccion/estados-unidos-numismatica/1-dolar-morgan-1878-cc/\">1878-CC in the case</a>. The photograph is by Jaclyn Nash, National Numismatic Collection, National Museum of American History, public domain.</p>"
+    },
+    "claim": {
+      "kindEs": "Precio final con prima",
+      "kindEn": "Final price with the premium",
+      "noteEs": "Los US$34.800 son la celda «Final prices include buyers premium» del lote 1126 de Morphy, el dólar Morgan 1893-S, PCGS AU50, certificado 84287210, leída el 12 de diciembre de 2026. El enlace de avisar a un amigo en esa ficha escribe US$29.000. El comunicado de Morphy del 10 de diciembre escribe US$35.670 para ese dólar. US$34.800 es US$29.000 más un 20 %. US$35.670 es US$29.000 más un 23 %. Esta nota no tiene el baremo de la prima. No es una tasación de Notofilia, ni el valor del 1893-S de la vitrina.",
+      "noteEn": "The US$34,800 is the “Final prices include buyers premium” cell on Morphy lot 1126, the 1893-S Morgan dollar, PCGS AU50, certificate 84287210, read on 12 December 2026. The tell-a-friend link on that page reads US$29,000. Morphy’s 10 December release prints US$35,670 for that dollar. US$34,800 is US$29,000 plus 20 percent. US$35,670 is US$29,000 plus 23 percent. This note does not have the premium schedule. It is not a Notofilia appraisal, and not the value of the 1893-S in the case.",
+      "currency": "USD",
+      "valueIso": "2026-12-03",
+      "valueEs": "3 de diciembre de 2026",
+      "valueEn": "December 3, 2026",
+      "evidenceHref": "https://auctions.morphyauctions.com/1893_s_morgan_dollar___pcgs_au50-lot678062.aspx",
+      "evidenceLabelEs": "Morphy Auctions — lote 1126, leído el 12 de diciembre de 2026",
+      "evidenceLabelEn": "Morphy Auctions — lot 1126, read on 12 December 2026"
+    },
+    "related": [
+      {
+        "href": "/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-s/",
+        "title": "1 dólar Morgan · San Francisco · 1893",
+        "dek": "El 1893-S de la vitrina. No es el certificado 84287210."
+      },
+      {
+        "href": "/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-cc/",
+        "title": "1 dólar Morgan · Carson City · 1893",
+        "dek": "El 1893-CC de la vitrina. No es el MS 64 CAC del lote 1127."
+      },
+      {
+        "href": "/noticias/dime-mercury-1916-d-47045/",
+        "title": "El dime Mercury 1916-D a US$47.045",
+        "dek": "Otro 1916-D, de GreatCollections. No es el lote 335930."
+      },
+      {
+        "href": "/glosario/dolar-morgan/",
+        "title": "Dólar Morgan",
+        "dek": "El tipo de los tres dólares de Morphy, y de la serie de la vitrina."
+      }
+    ],
+    "slugEn": "eight-december-coins-above-8000",
+    "entities": [
+      {
+        "name": "Gold Standard Auctions",
+        "type": "Organization",
+        "sameAs": "https://bidgoldstandard.com/"
+      },
+      {
+        "name": "Morphy Auctions",
+        "type": "Organization",
+        "sameAs": "https://www.morphyauctions.com/"
+      }
+    ],
+    "description": {
+      "es": "Gold Standard y Morphy anotan ocho monedas de diciembre de 2026 por encima de US$8.000. En Morphy la ficha incluye la prima; en Gold Standard, no.",
+      "en": "Gold Standard and Morphy list eight December 2026 coins above US$8,000. On the Morphy page the price includes the premium; at Gold Standard it does not."
+    }
+  },
+  {
     "slug": "errata-kwegyir-5-cedi-ghana-b164a",
     "href": "/noticias/errata-kwegyir-5-cedi-ghana-b164a/",
     "title": {

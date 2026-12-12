@@ -389,6 +389,10 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
     es: '1 dólar Morgan · Carson City · 1893',
     en: 'Morgan dollar · Carson City · 1893',
   },
+  '/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-s/': {
+    es: '1 dólar Morgan · San Francisco · 1893',
+    en: 'Morgan dollar · San Francisco · 1893',
+  },
   '/coleccion/estados-unidos-numismatica/1-dolar-morgan-1887-s/': {
     es: '1 dólar Morgan · San Francisco · 1887',
     en: 'Morgan dollar · San Francisco · 1887',
@@ -440,6 +444,10 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
   '/glosario/cuarto-de-aguila/': {
     es: 'Cuarto de águila',
     en: 'Quarter eagle',
+  },
+  '/glosario/dolar-morgan/': {
+    es: 'Dólar Morgan',
+    en: 'Morgan dollar',
   },
   '/editorial/': {
     es: 'Política editorial y valoración',
@@ -600,6 +608,10 @@ const catalogRelatedDeks: Record<string, LocalizedText> = {
     es: 'El dólar Morgan de 1893, Carson City, marca CC, sin cápsula.',
     en: 'The 1893 Morgan dollar, Carson City, CC mint mark, unslabbed.',
   },
+  '/coleccion/estados-unidos-numismatica/1-dolar-morgan-1893-s/': {
+    es: 'El 1893-S de la vitrina. No es el certificado 84287210.',
+    en: 'The 1893-S in the case. It is not certificate 84287210.',
+  },
   '/coleccion/estados-unidos-numismatica/1-dolar-morgan-1887-s/': {
     es: 'El dólar Morgan de 1887, San Francisco, marca S, sin cápsula.',
     en: 'The 1887 Morgan dollar, San Francisco, S mint mark, unslabbed.',
@@ -655,6 +667,10 @@ const catalogRelatedDeks: Record<string, LocalizedText> = {
   '/glosario/cuarto-de-aguila/': {
     es: 'La cuarta parte del águila de 10 dólares, desde la ley de 1792.',
     en: 'One quarter of the ten-dollar eagle, from the 1792 act.',
+  },
+  '/glosario/dolar-morgan/': {
+    es: 'El tipo de los tres dólares de Morphy, y de la serie de la vitrina.',
+    en: 'The type of Morphy’s three dollars, and of the series in the case.',
   },
   '/glosario/pick/': {
     es: 'El número de catálogo Standard Catalog of World Paper Money.',

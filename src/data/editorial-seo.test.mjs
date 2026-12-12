@@ -1381,7 +1381,6 @@ describe('Ghana 5 cedi Kwegyir spelling', () => {
   it('publishes the BanknoteNews B164a typo from named sources and without a price', () => {
     const article = newsArticles.find((item) => item.slug === 'errata-kwegyir-5-cedi-ghana-b164a');
     assert.ok(article);
-    assert.equal(newsArticles[0].slug, article.slug);
     assert.equal(article.slugEn, 'kwegyir-typo-ghana-5-cedi-b164a');
     assert.equal(article.published, '2026-12-07');
     assert.equal(article.sourceName, 'BanknoteNews');
@@ -1488,6 +1487,90 @@ describe('1799 gold eagle Heritage preview', () => {
     assert.match(article.bodyHtml.en, /no price/);
     assert.match(article.caption.es, /No es el ejemplar de 1799/);
     assert.match(article.caption.en, /Not the 1799 BD-10/);
+  });
+});
+
+describe('December 2026 eight-coin note', () => {
+  it('publishes the house figures, with and without the premium, and no new holding', () => {
+    const article = newsArticles.find((item) => item.slug === 'ocho-monedas-diciembre-sobre-8000');
+    assert.ok(article);
+    assert.equal(newsArticles[0].slug, article.slug);
+    assert.equal(article.slugEn, 'eight-december-coins-above-8000');
+    assert.equal(article.published, '2026-12-12');
+    assert.equal(article.sourceName, 'AL.com');
+    assert.equal(article.image, '/uploads/dolar-morgan-1878-libertad-aguila.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 906);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/dolar-morgan-1878-libertad-aguila.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/dolar-morgan-1878-libertad-aguila-card.jpg', import.meta.url)),
+      true,
+    );
+    assert.match(article.claim.noteEs, /34\.800/);
+    assert.match(article.claim.noteEs, /35\.670/);
+    assert.match(article.claim.noteEs, /prima/);
+    assert.match(article.claim.noteEn, /34,800/);
+    assert.match(article.claim.noteEn, /35,670/);
+    assert.match(article.claim.noteEn, /premium/);
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.doesNotMatch(body, /15\.990|15,990|15990/);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /335986/);
+      assert.match(html, /335930/);
+      assert.match(html, /335886g/);
+      assert.match(html, /335833/);
+      assert.match(html, /84287210/);
+      assert.match(html, /FSB/);
+      assert.match(html, /Dahlonega/);
+      assert.match(html, /15\s?%/);
+      assert.match(html, /\/glosario\/escala-sheldon\//);
+      assert.match(html, /\/glosario\/ceca\//);
+      assert.match(html, /\/glosario\/cuarto-de-aguila\//);
+      assert.match(html, /\/glosario\/dolar-morgan\//);
+      assert.match(html, /1-dolar-morgan-1893-s/);
+      assert.match(html, /1-dolar-morgan-1893-cc/);
+      assert.match(html, /dime-mercury-1916-d-47045/);
+      assert.match(html, /no están en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+      assert.match(html, /Jaclyn Nash/);
+    }
+    assert.match(article.bodyHtml.es, /8\.250/);
+    assert.match(article.bodyHtml.es, /15\.600/);
+    assert.match(article.bodyHtml.es, /34\.800/);
+    assert.match(article.bodyHtml.en, /8,250/);
+    assert.match(article.bodyHtml.en, /15,600/);
+    assert.match(article.bodyHtml.en, /34,800/);
+    assert.match(article.caption.es, /No es ninguno de los ocho lotes/);
+    assert.match(article.caption.en, /Not any of the eight lots/);
+    const titleBlock = editorialSource.slice(
+      editorialSource.indexOf('const catalogRelatedTitles'),
+      editorialSource.indexOf('const catalogRelatedDeks'),
+    );
+    const dekBlock = editorialSource.slice(
+      editorialSource.indexOf('const catalogRelatedDeks'),
+      editorialSource.indexOf('export function resolveRelated'),
+    );
+    assert.match(titleBlock, /1-dolar-morgan-1893-s\/': \{[\s\S]*?en: 'Morgan dollar · San Francisco · 1893'/);
+    assert.match(titleBlock, /\/glosario\/dolar-morgan\/': \{[\s\S]*?en: 'Morgan dollar'/);
+    assert.match(dekBlock, /1-dolar-morgan-1893-s\/': \{[\s\S]*?en: 'The 1893-S in the case\. It is not certificate 84287210\.'/);
+    assert.match(
+      dekBlock,
+      /\/glosario\/dolar-morgan\/': \{[\s\S]*?en: 'The type of Morphy’s three dollars, and of the series in the case\.'/,
+    );
   });
 });
 
