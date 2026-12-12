@@ -1556,6 +1556,21 @@ describe('December 2026 eight-coin note', () => {
     assert.match(article.bodyHtml.en, /34,800/);
     assert.match(article.caption.es, /No es ninguno de los ocho lotes/);
     assert.match(article.caption.en, /Not any of the eight lots/);
+    const titleBlock = editorialSource.slice(
+      editorialSource.indexOf('const catalogRelatedTitles'),
+      editorialSource.indexOf('const catalogRelatedDeks'),
+    );
+    const dekBlock = editorialSource.slice(
+      editorialSource.indexOf('const catalogRelatedDeks'),
+      editorialSource.indexOf('export function resolveRelated'),
+    );
+    assert.match(titleBlock, /1-dolar-morgan-1893-s\/': \{[\s\S]*?en: 'Morgan dollar · San Francisco · 1893'/);
+    assert.match(titleBlock, /\/glosario\/dolar-morgan\/': \{[\s\S]*?en: 'Morgan dollar'/);
+    assert.match(dekBlock, /1-dolar-morgan-1893-s\/': \{[\s\S]*?en: 'The 1893-S in the case\. It is not certificate 84287210\.'/);
+    assert.match(
+      dekBlock,
+      /\/glosario\/dolar-morgan\/': \{[\s\S]*?en: 'The type of Morphy’s three dollars, and of the series in the case\.'/,
+    );
   });
 });
 
