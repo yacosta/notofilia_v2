@@ -1,8 +1,8 @@
 /**
  * Response headers for notofilia.com.
- * CSP stays report-only until /csp-report has been quiet.
+ * Enforcing CSP. Reports still go to /csp-report.
  * Do not add 'unsafe-inline' or 'unsafe-eval' to script-src.
- * Renaming this header to Content-Security-Policy is a separate change.
+ * Do not merge this until /csp-report has been quiet for about a week.
  */
 export const CSP_REPORT_PATH = '/csp-report';
 
@@ -24,7 +24,7 @@ export const CONTENT_SECURITY_POLICY_REPORT_ONLY = [
 ].join('; ');
 
 export const SECURITY_HEADERS: Readonly<Record<string, string>> = {
-  'Content-Security-Policy-Report-Only': CONTENT_SECURITY_POLICY_REPORT_ONLY,
+  'Content-Security-Policy': CONTENT_SECURITY_POLICY_REPORT_ONLY,
   'Reporting-Endpoints': `csp="${CSP_REPORT_PATH}"`,
   'Referrer-Policy': 'strict-origin-when-cross-origin',
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',

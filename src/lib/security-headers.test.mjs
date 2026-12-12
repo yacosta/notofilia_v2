@@ -5,12 +5,12 @@ import { SECURITY_HEADERS, applySecurityHeaders } from './security-headers.ts';
 import { cfImageFallbackPath, cfImageFallbackUrl } from './cf-image-path.ts';
 
 describe('security headers', () => {
-  it('sets the report-only policy and does not enforce CSP', () => {
+  it('enforces the policy and keeps the report endpoint', () => {
     const response = applySecurityHeaders(new Response('ok', { status: 200, headers: { 'cache-control': 'no-store' } }));
     for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
       assert.equal(response.headers.get(name), value);
     }
-    assert.equal(response.headers.get('content-security-policy'), null);
+    assert.equal(response.headers.get('content-security-policy-report-only'), null);
     assert.equal(response.headers.get('cache-control'), 'no-store');
     assert.equal(response.headers.get('cross-origin-resource-policy'), null);
   });
@@ -45,7 +45,7 @@ describe('web vitals rum', () => {
     const layout = readFileSync(new URL('../layouts/Layout.astro', import.meta.url), 'utf8');
     const consent = readFileSync(new URL('./consent-ui.ts', import.meta.url), 'utf8');
     const script = readFileSync(new URL('../../public/web-vitals-rum.js', import.meta.url), 'utf8');
-    const policy = SECURITY_HEADERS['Content-Security-Policy-Report-Only'];
+    const policy = SECURITY_HEADERS['Content-Security-Policy'];
     assert.doesNotMatch(layout, /web-vitals-rum\.js/);
     assert.match(consent, /src = '\/web-vitals-rum\.js'/);
     assert.match(consent, /shouldLoadRum\(choice\)/);
