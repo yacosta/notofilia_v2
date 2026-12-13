@@ -76,6 +76,9 @@ export const copy = {
     newsletterNotice:
       'Su correo se usa para escribirle sobre el boletín solo si marca la casilla, que nace vacía. El sitio no tiene un proveedor de envío: el formulario abre Contacto y no manda un correo con enlace de baja.',
     privacyPolicy: 'Política de privacidad y cookies',
+    gradingLogos: 'Servicios de certificación',
+    pmgLogo: 'Paper Money Guaranty (PMG)',
+    ngcLogo: 'Numismatic Guaranty Company (NGC)',
     emailLabel: 'Correo electrónico',
     emailPlaceholder: 'su@correo.com',
     subscribe: 'Suscríbase',
@@ -189,6 +192,9 @@ export const copy = {
     newsletterNotice:
       'We use this address to write to you about the newsletter only if you tick the box, which starts empty. The site has no mailing provider: the form opens Contact and does not send a message with an unsubscribe link.',
     privacyPolicy: 'Privacy and cookie policy',
+    gradingLogos: 'Certification services',
+    pmgLogo: 'Paper Money Guaranty (PMG)',
+    ngcLogo: 'Numismatic Guaranty Company (NGC)',
     emailLabel: 'Email address',
     emailPlaceholder: 'you@email.com',
     subscribe: 'Subscribe',
