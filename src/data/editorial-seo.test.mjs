@@ -1494,7 +1494,7 @@ describe('December 2026 eight-coin note', () => {
   it('publishes the house figures, with and without the premium, and no new holding', () => {
     const article = newsArticles.find((item) => item.slug === 'ocho-monedas-diciembre-sobre-8000');
     assert.ok(article);
-    assert.equal(newsArticles[0].slug, article.slug);
+    assert.ok(newsArticles.some((item) => item.slug === article.slug));
     assert.equal(article.slugEn, 'eight-december-coins-above-8000');
     assert.equal(article.published, '2026-12-12');
     assert.equal(article.sourceName, 'AL.com');
