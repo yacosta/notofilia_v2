@@ -309,6 +309,61 @@ const featuredNews = news.slice(0, 6);
           </a>
         </p>
       </div>
+      <ul
+        class="m-0 mt-10 flex list-none flex-wrap items-center justify-center gap-x-10 gap-y-6 p-0 lg:col-span-2"
+        aria-label={t.gradingLogos}
+      >
+        <li>
+          <a
+            href="https://www.pmgnotes.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-11 items-center justify-center opacity-90 transition-opacity hover:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
+          >
+            <img
+              src="/images/pmg-paper-money-guaranty.svg"
+              alt=""
+              width="147"
+              height="34"
+              class="h-8 w-auto"
+              decoding="async"
+              loading="lazy"
+            />
+            <span class="grading-logo-name">{t.pmgLogo}</span>
+            <NewWindowHint locale={locale} visuallyHidden />
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.ngccoin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-11 items-center justify-center opacity-90 transition-opacity hover:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
+          >
+            <img
+              src="/images/ngc-numismatic-guaranty-company.svg"
+              alt=""
+              width="143"
+              height="34"
+              class="h-8 w-auto"
+              decoding="async"
+              loading="lazy"
+            />
+            <span class="grading-logo-name">{t.ngcLogo}</span>
+            <NewWindowHint locale={locale} visuallyHidden />
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 </main>
+
+<style>
+  .grading-logo-name {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
