@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T03:06:26.650Z",
+  "generatedAt": "2026-12-14T03:07:40.827Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -6813,6 +6813,45 @@
       "title": {
         "es": "15 centavos · Fractional Currency · Cuarta Emisión",
         "en": "15 cents · Fractional Currency · Fourth Issue"
+      }
+    },
+    {
+      "pieceId": "1-dolar-2018-tapa-coca-cola",
+      "face": "front",
+      "hash": "ee92d5947353b2c8",
+      "kind": "coin",
+      "path": "/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/",
+      "pick": "KM# 705",
+      "image": "/images/catalog/fiji/fiji-2018-dollar-coca-cola-bottle-cap-composite.png",
+      "title": {
+        "es": "1 dólar · Tapa Coca-Cola · 2018",
+        "en": "1 dollar · Coca-Cola bottle cap · 2018"
+      }
+    },
+    {
+      "pieceId": "1-dolar-2018-tapa-coca-cola",
+      "face": "front",
+      "hash": "8892c3838fb686c0",
+      "kind": "coin",
+      "path": "/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/",
+      "pick": "KM# 705",
+      "image": "/images/catalog/fiji/fiji-2018-dollar-coca-cola-bottle-cap-front.png",
+      "title": {
+        "es": "1 dólar · Tapa Coca-Cola · 2018",
+        "en": "1 dollar · Coca-Cola bottle cap · 2018"
+      }
+    },
+    {
+      "pieceId": "1-dolar-2018-tapa-coca-cola",
+      "face": "back",
+      "hash": "f4d2b4e88e8eced0",
+      "kind": "coin",
+      "path": "/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/",
+      "pick": "KM# 705",
+      "image": "/images/catalog/fiji/fiji-2018-dollar-coca-cola-bottle-cap-back.png",
+      "title": {
+        "es": "1 dólar · Tapa Coca-Cola · 2018",
+        "en": "1 dollar · Coca-Cola bottle cap · 2018"
       }
     },
     {

@@ -70,8 +70,8 @@ describe('Manzano Farming Co. token of 10, 1901', () => {
     assert.equal(manzanoFarmingPieceIndex.title.es, manzanoFarmingPieceCopy.es.title);
     assert.equal(manzanoFarmingPieceIndex.title.en, manzanoFarmingPieceCopy.en.title);
     assert.equal(additions.find((row) => row.id === MANZANO_FARMING_PIECE_ID)?.kind, 'coin');
-    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
-    assert.equal(additions.at(-1)?.kind, 'banknote');
+    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.equal(additions.at(-1)?.kind, 'coin');
     assert.match(manzanoFarmingPieceNoSerialReason, /No serial is inscribed/);
   });
 

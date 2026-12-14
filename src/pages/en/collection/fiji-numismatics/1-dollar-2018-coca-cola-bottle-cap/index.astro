@@ -1,0 +1,9 @@
+---
+import FijiCoinPage from '../../../../../components/catalog/FijiCoinPage.astro';
+import { coinById } from '../../../../../data/fiji-coinage';
+
+const coin = coinById('1-dolar-2018-tapa-coca-cola');
+if (!coin) throw new Error('Missing Fiji 2018 Coca-Cola dollar catalog coin');
+---
+
+<FijiCoinPage locale="en" coin={coin} />

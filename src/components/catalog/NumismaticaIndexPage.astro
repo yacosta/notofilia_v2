@@ -10,7 +10,6 @@ import {
   numismaticaLazarettos,
   numismaticaGuide,
   numismaticaPath,
-  type NumismaticaCountry,
   type NumismaticaGuidePart,
 } from '../../data/numismatica';
 
@@ -20,18 +19,19 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = numismaticaCopy[locale];
-const catalogGroups: { cases: NumismaticaCountry[]; className: string; label: string }[] = [
-  {
-    cases: numismaticaCountryColumns.flat(),
-    className:
-      'm-0 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-2 lg:grid-rows-[auto_auto_auto] lg:grid-flow-col',
-    label: copy[locale].coinCases,
-  },
-  {
-    cases: [numismaticaLazarettos],
-    className: 'm-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 lg:max-w-[calc((100%-1rem)/2)]',
-    label: numismaticaLazarettos.title[locale],
-  },
+const countryColumns = numismaticaCountryColumns.map((cases) => ({
+  cases,
+  className: 'm-0 grid list-none content-start gap-4 p-0',
+  label: copy[locale].coinCases,
+}));
+const lazarettosGroup = {
+  cases: [numismaticaLazarettos],
+  className: 'm-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 lg:max-w-[calc((100%-1rem)/2)]',
+  label: numismaticaLazarettos.title[locale],
+};
+const catalogBands: { className: string; groups: typeof countryColumns }[] = [
+  { className: 'grid grid-cols-1 gap-4 lg:grid-cols-2', groups: countryColumns },
+  { className: '', groups: [lazarettosGroup] },
 ];
 const guide = numismaticaGuide[locale];
 const pathname = numismaticaPath(locale);
@@ -174,7 +174,9 @@ const sections = guide.sections.map((section) => ({
         <p class="mb-8 mt-0 w-full text-[17px]/7 text-muted">{t.holdingsIntro}</p>
 
         {
-          catalogGroups.map((group) => (
+          catalogBands.map((band) => (
+            <div class={band.className}>
+            {band.groups.map((group) => (
             <ol class={group.className} aria-label={group.label}>
               {group.cases.map((country) => (
                 <li class="min-w-0">
@@ -199,6 +201,8 @@ const sections = guide.sections.map((section) => ({
                 </li>
               ))}
             </ol>
+            ))}
+            </div>
           ))
         }
       </section>

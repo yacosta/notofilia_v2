@@ -54,8 +54,8 @@ describe('US Series 1935A blue-seal $1 Fr. 1608', () => {
     assert.doesNotMatch(printed, /6\.1/);
     assert.doesNotMatch(note, /Stuart/);
     assert.doesNotMatch(note, /\$\d{2,}/);
-    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
+    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
   });
 
   it('keeps thin ES and EN piece routes on the United States note layout', () => {

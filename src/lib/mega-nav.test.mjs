@@ -92,7 +92,7 @@ describe('mega-nav columns', () => {
     );
   });
 
-  it('keeps Numismática to three countries per column', () => {
+  it('keeps Numismática in two columns, with Fiji on the peer side', () => {
     const numismatica = megaNav.find((item) => item.id === 'numismatica-mundial');
     const { main, peer, aside } = navColumns(numismatica?.children ?? []);
     assert.deepEqual(
@@ -101,11 +101,11 @@ describe('mega-nav columns', () => {
     );
     assert.deepEqual(
       peer.map((node) => node.id),
-      ['nl-monedas', 'pr-monedas', 'lr-monedas'],
+      ['nl-monedas', 'pr-monedas', 'lr-monedas', 'fj-monedas'],
     );
     assert.equal(aside.length, 0);
     assert.equal(main.length, 3);
-    assert.equal(peer.length, 3);
+    assert.equal(peer.length, 4);
     assert.ok(peer.every((node) => node.flag));
   });
 

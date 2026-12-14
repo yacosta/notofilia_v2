@@ -4,6 +4,7 @@ import { LAZARETTOS_PATH } from './lazarettos';
 import { NETHERLANDS_COINAGE_PATH } from './netherlands-coinage';
 import { PUERTO_RICO_COINAGE_PATH } from './puerto-rico-coinage';
 import { LIBERIA_COINAGE_PATH } from './liberia-coinage';
+import { FIJI_COINAGE_PATH } from './fiji-coinage';
 import { USA_COINAGE_PATH } from './estados-unidos-coinage';
 import type { LocalizedText } from './catalog';
 import numismaticaGuideJson from './numismatica-guide.json';
@@ -114,10 +115,20 @@ const liberiaNumismatics: NumismaticaCountry = {
   },
 };
 
-/** Two columns of three countries. Lazarettos is a Colombian case, not a seventh country. */
+const fijiNumismatics: NumismaticaCountry = {
+  href: FIJI_COINAGE_PATH,
+  years: { es: '2018', en: '2018' },
+  title: { es: 'Fiyi', en: 'Fiji' },
+  lead: {
+    es: 'Un dólar de 2018 con forma de tapa de Coca-Cola, plata .999, NGC PF 68 Ultra Cameo.',
+    en: 'A 2018 dollar shaped as a Coca-Cola bottle cap, .999 silver, NGC PF 68 Ultra Cameo.',
+  },
+};
+
+/** Left column stays three countries. Fiji is the fourth case on the right. Lazarettos stays its own row. */
 export const numismaticaCountryColumns: NumismaticaCountry[][] = [
   [colombiaNumismatics, spainNumismatics, unitedStatesNumismatics],
-  [netherlandsNumismatics, puertoRicoNumismatics, liberiaNumismatics],
+  [netherlandsNumismatics, puertoRicoNumismatics, liberiaNumismatics, fijiNumismatics],
 ];
 
 export const numismaticaLazarettos: NumismaticaCountry = {
@@ -150,7 +161,7 @@ export const numismaticaCopy = {
     ],
     holdingsTitle: 'El catálogo',
     holdingsIntro:
-      'Dos columnas, tres países en cada una. A la izquierda: Colombia-Numismática, España y Estados Unidos. A la derecha: Países Bajos, Puerto Rico y Liberia. Los lazaretos colombianos tienen vitrina propia, debajo.',
+      'Dos columnas. A la izquierda: Colombia-Numismática, España y Estados Unidos. A la derecha: Países Bajos, Puerto Rico, Liberia y Fiyi. Los lazaretos colombianos tienen vitrina propia, debajo.',
     viewCountry: 'Leer el catálogo',
     eraLabel: 'Época',
   },
@@ -168,7 +179,7 @@ export const numismaticaCopy = {
     ],
     holdingsTitle: 'The catalog',
     holdingsIntro:
-      'Two columns, three countries in each. On the left: Colombia-Numismatics, Spain, and the United States. On the right: the Netherlands, Puerto Rico, and Liberia. The Colombian lazarettos have their own case below.',
+      'Two columns. On the left: Colombia-Numismatics, Spain, and the United States. On the right: the Netherlands, Puerto Rico, Liberia, and Fiji. The Colombian lazarettos have their own case below.',
     viewCountry: 'Read the catalog',
     eraLabel: 'Period',
   },

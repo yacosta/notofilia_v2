@@ -606,6 +606,11 @@ export const PATH_PREFIX_PAIRS: PathPair[] = [
     en: '/collection/liberia-numismatics/20-dollars-1997-dragon-hong-kong/',
   },
   { es: '/coleccion/liberia-numismatica/', en: '/collection/liberia-numismatics/' },
+  {
+    es: '/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/',
+    en: '/collection/fiji-numismatics/1-dollar-2018-coca-cola-bottle-cap/',
+  },
+  { es: '/coleccion/fiyi-numismatica/', en: '/collection/fiji-numismatics/' },
   { es: '/coleccion/paises-bajos/', en: '/collection/netherlands/' },
   {
     es: '/coleccion/numismatica/numismatica-de-los-lazaretos/',
@@ -1051,6 +1056,10 @@ export function englishRedirects(): Record<string, string> {
     '/en/coleccion/liberia-numismatica/',
     '/en/liberia-numismatica/20-dolares-1997-dragon-hong-kong/',
     '/en/liberia-numismatica/',
+    '/en/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/',
+    '/en/coleccion/fiyi-numismatica/',
+    '/en/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/',
+    '/en/fiyi-numismatica/',
     '/en/coleccion/united-states-numismatics/hard-times-tokens/',
     '/en/coleccion/united-states-numismatics/ht-34-1837-donkey-turtle/',
     '/en/coleccion/united-states-numismatics/ht-181-circa-1835-boar-bristles/',

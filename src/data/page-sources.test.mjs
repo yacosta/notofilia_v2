@@ -8,6 +8,7 @@ const piecePages = [
   '../components/catalog/ChinaNotePage.astro',
   '../components/catalog/ColombiaNotePage.astro',
   '../components/catalog/MpcNotePage.astro',
+  '../components/catalog/FijiCoinPage.astro',
   '../components/catalog/NetherlandsCoinPage.astro',
   '../components/catalog/PuertoRicoCoinPage.astro',
   '../components/catalog/PuertoRicoNotePage.astro',

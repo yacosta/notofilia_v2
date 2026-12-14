@@ -24,6 +24,7 @@ import { SPAIN_COINAGE_PATH, coinById as spainCoinById } from '../data/espana-co
 import { PUERTO_RICO_COINAGE_PATH, coinById as puertoRicoCoinById } from '../data/puerto-rico-coinage';
 import { VEGA_REDONDA_PATH, vegaRedondaCopy, vegaRedondaTokens } from '../data/vega-redonda';
 import { LIBERIA_COINAGE_PATH, coinById as liberiaCoinById } from '../data/liberia-coinage';
+import { FIJI_COINAGE_PATH, coinById as fijiCoinById } from '../data/fiji-coinage';
 import {
   USA_COINAGE_PATH,
   USA_HARD_TIMES_PATH,
@@ -196,6 +197,11 @@ if (!puertoRico40Centavos) {
 const liberia20Dollars = liberiaCoinById('20-dolares-1997-dragon-hong-kong');
 if (!liberia20Dollars) {
   throw new Error('Missing Liberia 1997 20 dollars for mega-nav');
+}
+
+const fijiCocaColaDollar = fijiCoinById('1-dolar-2018-tapa-coca-cola');
+if (!fijiCocaColaDollar) {
+  throw new Error('Missing Fiji 2018 Coca-Cola dollar for mega-nav');
 }
 
 const colombia1PesoBanRep = colombiaNoteById('1-peso-oro-1959-1977');
@@ -696,6 +702,23 @@ export const megaNav: NavNode[] = [
             es: liberia20Dollars.title.es,
             en: liberia20Dollars.title.en,
             href: liberia20Dollars.path,
+            holding: true,
+          },
+        ],
+      },
+      {
+        id: 'fj-monedas',
+        es: 'Fiyi',
+        en: 'Fiji',
+        href: FIJI_COINAGE_PATH,
+        flag: 'fj',
+        column: 'peer',
+        children: [
+          {
+            id: 'fj-1-dolar-2018-tapa-coca-cola',
+            es: fijiCocaColaDollar.title.es,
+            en: fijiCocaColaDollar.title.en,
+            href: fijiCocaColaDollar.path,
             holding: true,
           },
         ],
