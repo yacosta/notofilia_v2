@@ -10,6 +10,7 @@ describe('Santa Fe holdings on the Colombia-Numismatics case', () => {
   const santaFeOrder = [
     '1-escudo-bogota-1795-nr-jj',
     '1-escudo-popayan-1795-p-jf',
+    '1-escudo-popayan-1797-p-jf',
     '1-escudo-popayan-1800-p-jf',
     '1-escudo-popayan-1801-p-jf',
     '1-escudo-bogota-1802-nr-jj',
@@ -35,6 +36,7 @@ describe('Santa Fe holdings on the Colombia-Numismatics case', () => {
       { id: '1-escudo-popayan-1801-p-jf', chapterId: 'santa-fe', year: '1801', denomination: { es: '1 escudo' } },
       { id: '1-escudo-bogota-1802-nr-jj', chapterId: 'santa-fe', year: '1802', denomination: { es: '1 escudo' } },
       { id: '1-escudo-popayan-1800-p-jf', chapterId: 'santa-fe', year: '1800', denomination: { es: '1 escudo' } },
+      { id: '1-escudo-popayan-1797-p-jf', chapterId: 'santa-fe', year: '1797', denomination: { es: '1 escudo' } },
       { id: '1-escudo-popayan-1795-p-jf', chapterId: 'santa-fe', year: '1795', denomination: { es: '1 escudo' } },
       { id: '1-escudo-bogota-1795-nr-jj', chapterId: 'santa-fe', year: '1795', denomination: { es: '1 escudo' } },
     ];
@@ -61,6 +63,7 @@ describe('Colombia coin type catalog enrichment', () => {
     assert.match(coinCatalogSource, /holdingId: '2-escudos-popayan-1791-p-sf'/);
     assert.match(coinCatalogSource, /holdingId: '1-escudo-bogota-1795-nr-jj'/);
     assert.match(coinCatalogSource, /holdingId: '1-escudo-popayan-1795-p-jf'/);
+    assert.match(coinCatalogSource, /holdingId: '1-escudo-popayan-1797-p-jf'/);
     assert.match(coinCatalogSource, /holdingId: '1-escudo-popayan-1800-p-jf'/);
     assert.match(coinCatalogSource, /holdingId: '1-escudo-popayan-1801-p-jf'/);
     assert.match(coinCatalogSource, /holdingId: '1-escudo-bogota-1802-nr-jj'/);
@@ -80,7 +83,7 @@ describe('Colombia coin type catalog enrichment', () => {
     assert.match(coinCatalogSource, /holdingId: '20-centavos-santander-1902'/);
     assert.match(coinCatalogSource, /holdingId: '10-centavos-santander-1902'/);
     assert.match(coinCatalogSource, /holdingId: '50-centavos-1916-km193-1'/);
-    assert.equal([...coinCatalogSource.matchAll(/holdingId:/g)].length, 23);
+    assert.equal([...coinCatalogSource.matchAll(/holdingId:/g)].length, 24);
     assert.match(coinagePieceSource, /'2-escudos-bogota-nd-felipe-v'/);
     assert.match(coinagePieceSource, /Restrepo M80 \/ KM 17\.2 \(comparación\)/);
     const bogotaCob = coinagePieceSource.slice(

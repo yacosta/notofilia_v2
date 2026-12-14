@@ -14,6 +14,7 @@ export type ColombiaCoinagePieceId =
   | '1-escudo-bogota-1795-nr-jj'
   | '2-escudos-popayan-1791-p-sf'
   | '1-escudo-popayan-1795-p-jf'
+  | '1-escudo-popayan-1797-p-jf'
   | '1-escudo-popayan-1800-p-jf'
   | '1-escudo-popayan-1801-p-jf'
   | '1-escudo-bogota-1802-nr-jj'
@@ -88,8 +89,8 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
       en: 'An 1795 gold escudo struck at Santa Fe de Nuevo Reino (Bogotá) in the name of Charles IV. The obverse carries the bust and the date; the reverse, the value 1 S and the marks NR · JJ.',
     },
     description: {
-      es: 'En 1795 la Casa de Santa Fe de Nuevo Reino, en Bogotá, labraba oro de cordoncillo a nombre de Carlos IV. Este disco muestra la fecha 1795 bajo el retrato, el valor 1 S y, a ambos lados del vellocino, la marca NR de Nuevo Reino y las iniciales de ensaye JJ. Eso es el tipo KM# 56.1 —Restrepo 84.8, Calicó 1201, Hernández 687, Friedberg 58—, no el KM# 56.2 de Popayán con marcas P–JF, que documentan las fichas de 1795, 1800, 1801, 1806 y 1808. La leyenda del anverso, normalizada, lee CAROL · IIII · D · G · HISP · ET IND · R · 1795 (IIII, no IV); abre Carolus IIII Dei Gratia Hispaniarum et Indiarum Rex: «Carlos IV, por la gracia de Dios, rey de las Españas y de las Indias». La del reverso, IN · UTROQ · FELIX · A · D ·, abrevia In utroque felix, auspice Deo. El 1 a la izquierda y la S a la derecha marcan un escudo, no un 15. Numista reúne bajo N#52837 las dos cecas del tipo (NR como KM# 56.1, P como KM# 56.2) y lista el 1795 NR–JJ como Hernández 687; la 8.ª edición de 2023 de Hernández reúne bajo ese código los NR–JJ de Carlos IV con leyenda y busto propios. El oro .875, unos 3,38 g de tipo y un módulo de 19 mm son cifras de Numista: este ejemplar no se pesó ni se midió. Numista da al tipo el cordoncillo y la alineación de medalla; estas fotografías no muestran el canto ni fijan el eje de este disco. No hay tirada verificada: Numista no publica cifra para ningún año y las tablas BanRep de moneda empiezan en 1987. Sin encapsular; las fotografías no autentican el metal. No es el real de plata de Bogotá de 1810, ni el 1 escudo de Fernando VII de 1820 NR–JF, ni los escudos de Popayán de esta colección.',
-      en: 'In 1795 the Santa Fe de Nuevo Reino mint, at Bogotá, was striking milled gold in the name of Charles IV. This disc shows the date 1795 under the portrait, the value 1 S, and, on either side of the fleece, mintmark NR for Nuevo Reino and the assayer initials JJ. That is type KM# 56.1 — Restrepo 84.8, Calicó 1201, Hernández 687, Friedberg 58 — not Popayán’s KM# 56.2 with marks P–JF, which the 1795, 1800, 1801, 1806, and 1808 records document. Normalized obverse legend: CAROL · IIII · D · G · HISP · ET IND · R · 1795 (IIII, not IV); it expands to Carolus IIII Dei Gratia Hispaniarum et Indiarum Rex: “Charles IV, by the grace of God, king of the Spains and the Indies.” Reverse: IN · UTROQ · FELIX · A · D ·, for In utroque felix, auspice Deo. The 1 at left and S at right mark one escudo, not 15. Numista groups both mints of the type under N#52837 (NR as KM# 56.1, P as KM# 56.2) and lists the 1795 NR–JJ as Hernández 687; the 2023 8th edition of Hernández gathers under that code the NR–JJ pieces with Charles IV’s own legend and bust. Gold .875, a type weight of about 3.38 g, and a module of 19 mm are Numista figures: this disc was not weighed or measured. Numista gives the type a reeded edge and medal alignment; these photographs do not show the edge and do not fix this disc’s axis. No mintage is verified: Numista publishes no figure for any year, and BanRep’s coin tables begin in 1987. Unslabbed; photographs do not authenticate the metal. It is not Bogotá’s 1810 silver real, nor the 1820 NR–JF Ferdinand VII 1 escudo, nor the Popayán escudos in this collection.',
+      es: 'En 1795 la Casa de Santa Fe de Nuevo Reino, en Bogotá, labraba oro de cordoncillo a nombre de Carlos IV. Este disco muestra la fecha 1795 bajo el retrato, el valor 1 S y, a ambos lados del vellocino, la marca NR de Nuevo Reino y las iniciales de ensaye JJ. Eso es el tipo KM# 56.1 —Restrepo 84.8, Calicó 1201, Hernández 687, Friedberg 58—, no el KM# 56.2 de Popayán con marcas P–JF, que documentan las fichas de 1795, 1797, 1800, 1801, 1806 y 1808. La leyenda del anverso, normalizada, lee CAROL · IIII · D · G · HISP · ET IND · R · 1795 (IIII, no IV); abre Carolus IIII Dei Gratia Hispaniarum et Indiarum Rex: «Carlos IV, por la gracia de Dios, rey de las Españas y de las Indias». La del reverso, IN · UTROQ · FELIX · A · D ·, abrevia In utroque felix, auspice Deo. El 1 a la izquierda y la S a la derecha marcan un escudo, no un 15. Numista reúne bajo N#52837 las dos cecas del tipo (NR como KM# 56.1, P como KM# 56.2) y lista el 1795 NR–JJ como Hernández 687; la 8.ª edición de 2023 de Hernández reúne bajo ese código los NR–JJ de Carlos IV con leyenda y busto propios. El oro .875, unos 3,38 g de tipo y un módulo de 19 mm son cifras de Numista: este ejemplar no se pesó ni se midió. Numista da al tipo el cordoncillo y la alineación de medalla; estas fotografías no muestran el canto ni fijan el eje de este disco. No hay tirada verificada: Numista no publica cifra para ningún año y las tablas BanRep de moneda empiezan en 1987. Sin encapsular; las fotografías no autentican el metal. No es el real de plata de Bogotá de 1810, ni el 1 escudo de Fernando VII de 1820 NR–JF, ni los escudos de Popayán de esta colección.',
+      en: 'In 1795 the Santa Fe de Nuevo Reino mint, at Bogotá, was striking milled gold in the name of Charles IV. This disc shows the date 1795 under the portrait, the value 1 S, and, on either side of the fleece, mintmark NR for Nuevo Reino and the assayer initials JJ. That is type KM# 56.1 — Restrepo 84.8, Calicó 1201, Hernández 687, Friedberg 58 — not Popayán’s KM# 56.2 with marks P–JF, which the 1795, 1797, 1800, 1801, 1806, and 1808 records document. Normalized obverse legend: CAROL · IIII · D · G · HISP · ET IND · R · 1795 (IIII, not IV); it expands to Carolus IIII Dei Gratia Hispaniarum et Indiarum Rex: “Charles IV, by the grace of God, king of the Spains and the Indies.” Reverse: IN · UTROQ · FELIX · A · D ·, for In utroque felix, auspice Deo. The 1 at left and S at right mark one escudo, not 15. Numista groups both mints of the type under N#52837 (NR as KM# 56.1, P as KM# 56.2) and lists the 1795 NR–JJ as Hernández 687; the 2023 8th edition of Hernández gathers under that code the NR–JJ pieces with Charles IV’s own legend and bust. Gold .875, a type weight of about 3.38 g, and a module of 19 mm are Numista figures: this disc was not weighed or measured. Numista gives the type a reeded edge and medal alignment; these photographs do not show the edge and do not fix this disc’s axis. No mintage is verified: Numista publishes no figure for any year, and BanRep’s coin tables begin in 1987. Unslabbed; photographs do not authenticate the metal. It is not Bogotá’s 1810 silver real, nor the 1820 NR–JF Ferdinand VII 1 escudo, nor the Popayán escudos in this collection.',
     },
     frontCaption: {
       es: 'Anverso: busto de Carlos IV a la derecha, leyenda con IIII y fecha 1795.',
@@ -295,6 +296,168 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
         label: {
           es: '1 escudo de Bogotá, 1795 NR–JJ',
           en: 'Bogotá 1 escudo, 1795 NR–JJ',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1797-p-jf/`,
+        label: {
+          es: '1 escudo de Popayán, 1797 P–JF',
+          en: 'Popayán 1 escudo, 1797 P–JF',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1800-p-jf/`,
+        label: {
+          es: '1 escudo de Popayán, 1800 P–JF',
+          en: 'Popayán 1 escudo, 1800 P–JF',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1801-p-jf/`,
+        label: {
+          es: '1 escudo de Popayán, 1801 P–JF',
+          en: 'Popayán 1 escudo, 1801 P–JF',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1806-p-jf/`,
+        label: {
+          es: '1 escudo de Popayán, 1806 P–JF',
+          en: 'Popayán 1 escudo, 1806 P–JF',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1808-p-jf/`,
+        label: {
+          es: '1 escudo de Popayán, 1808 P–JF',
+          en: 'Popayán 1 escudo, 1808 P–JF',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}2-escudos-popayan-1791-p-sf/`,
+        label: {
+          es: '2 escudos de Popayán, 1791 P–SF',
+          en: 'Popayán 2 escudos, 1791 P–SF',
+        },
+      },
+    ],
+  },
+  {
+    id: '1-escudo-popayan-1797-p-jf',
+    path: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1797-p-jf/`,
+    chapterId: 'santa-fe',
+    year: '1797',
+    denomination: { es: '1 escudo', en: '1 escudo' },
+    metal: { es: 'Oro .875 (tipo)', en: 'Gold .875 (type specification)' },
+    mint: {
+      es: 'Popayán (P)',
+      en: 'Popayán (P)',
+    },
+    reference: 'KM# 56.2 · Restrepo 85.12 · Calicó 1155 · Hernández 688 · Cayón 14062 · Fr#59 · Numista N#52837',
+    title: {
+      es: '1 escudo · Popayán P–JF · 1797',
+      en: '1 escudo · Popayán P–JF · 1797',
+    },
+    kicker: {
+      es: 'Colombia-Numismática · Popayán colonial',
+      en: 'Colombia-Numismatics · colonial Popayán',
+    },
+    lead: {
+      es: 'Un escudo de oro de 1797, labrado en Popayán a nombre de Carlos IV. Busto y fecha al anverso; 1 S, marca P y ensaye JF gastado al reverso.',
+      en: 'A 1797 gold escudo struck at Popayán in the name of Charles IV. The obverse carries the bust and the date; the reverse, 1 S, mark P, and a worn JF assay.',
+    },
+    description: {
+      es: 'En 1797 la casa de Popayán, en labores desde 1758, labraba oro de cordoncillo a nombre de Carlos IV. Este disco muestra la fecha 1797 bajo el retrato —el último dígito se lee 7— y el valor 1 S. A la izquierda del vellocino se lee la marca P. A la derecha, la primera inicial de ensaye se ve como I, que en esta tipografía es la J, y la segunda letra está gastada: el trazo que queda y el ensaye documentado para esta ceca y esta fecha la leen como F. Eso es el tipo KM# 56.2 —Restrepo 85.12, Calicó 1155, Hernández 688, Cayón 14062, Friedberg 59—, no el KM# 56.1 de Santa Fe con marca NR–JJ. Tampoco es el 1 escudo de 1795 P–JF de esta colección (Restrepo 85.8) ni los de 1800, 1801, 1806 y 1808. La S a la derecha del escudo es la del valor 1 S, no la marca de Santiago. La leyenda del anverso, normalizada, lee CAROL · IIII · D · G · HISP · ET IND · R · 1797 (IIII, no IV); abre Carolus IIII Dei Gratia Hispaniarum et Indiarum Rex: «Carlos IV, por la gracia de Dios, rey de las Españas y de las Indias». La del reverso, IN · UTROQ · FELIX · A · D ·, abrevia In utroque felix, auspice Deo. El oro .875, unos 3,38 g de tipo y un módulo de 19 mm son cifras de Numista; CoinVarieties anota 0,095 oz troy de oro fino sobre ese peso y deja la tirada sin cifra. Este ejemplar no se pesó ni se midió. En estas fotografías el canto se ve estriado e irregular; no hay una toma aparte del canto, y las dos caras no fijan el eje de este disco. Las tablas BanRep de moneda empiezan en 1987 y no cubren este oro colonial. Sin encapsular; las fotografías no autentican el metal.',
+      en: 'In 1797 the Popayán mint, at work since 1758, was striking milled gold in the name of Charles IV. This disc shows the date 1797 under the portrait — the last digit reads 7 — and the value 1 S. The mark P is readable to the left of the fleece. To the right, the first assayer initial appears as I, which is J in this lettering, and the second letter is worn: the stroke that remains, and the assay recorded for this mint and date, read it as F. That is type KM# 56.2 — Restrepo 85.12, Calicó 1155, Hernández 688, Cayón 14062, Friedberg 59 — not Santa Fe’s KM# 56.1 with mintmark NR–JJ. It is not this collection’s 1795 P–JF escudo (Restrepo 85.8), nor the 1800, 1801, 1806, and 1808 pieces. The S to the right of the shield is the S of the value 1 S, not the Santiago mintmark. Normalized obverse legend: CAROL · IIII · D · G · HISP · ET IND · R · 1797 (IIII, not IV); it expands to Carolus IIII Dei Gratia Hispaniarum et Indiarum Rex: “Charles IV, by the grace of God, king of the Spains and the Indies.” Reverse: IN · UTROQ · FELIX · A · D ·, for In utroque felix, auspice Deo. Gold .875, a type weight of about 3.38 g, and a module of 19 mm are Numista figures; CoinVarieties notes 0.095 troy oz of fine gold on that weight and leaves the striking unstated. This disc was not weighed or measured. The edge looks reeded and irregular in these photographs; there is no separate edge view, and the two faces do not fix this disc’s axis. BanRep’s coin tables begin in 1987 and do not cover this colonial gold. Unslabbed; photographs do not authenticate the metal.',
+    },
+    frontCaption: {
+      es: 'Anverso: busto de Carlos IV a la derecha, leyenda con IIII y fecha 1797.',
+      en: 'Obverse: bust of Charles IV facing right, legend with IIII, and the date 1797.',
+    },
+    backCaption: {
+      es: 'Reverso: escudo coronado y Toisón; 1 S; marca P legible y ensaye JF gastado junto al vellocino.',
+      en: 'Reverse: crowned arms and the Golden Fleece; 1 S; a readable P and a worn JF assay beside the fleece.',
+    },
+    scarcity: {
+      es: 'Numista cubre el tipo KM# 56.2 (N#52837). El Cód. 688 nombra la combinación P–JF, no una tirada de 1797. CoinVarieties documenta esa fecha y ensaye como Cayón 14062, KM# 56.2 y Cal. 528 —numeración de Calicó distinta del AC 1155 que usan Áureo y Calicó— y deja la acuñación sin cifra. Esa página llama común al tipo dentro del oro de Carlos IV; eso no es un censo de supervivientes ni una tirada de este año. Áureo y Calicó reúnen AC 1155 y Restrepo 85-12 para un ejemplar ajeno. No se publica aquí un censo de encapsulados ni un martillo. Los 1 escudos de Popayán de 1795, 1800, 1801, 1806 y 1808 P–JF son otras fichas de esta colección.',
+      en: 'Numista covers type KM# 56.2 (N#52837). Cód. 688 names the P–JF combination, not a 1797 mintage. CoinVarieties documents that date and assayer as Cayón 14062, KM# 56.2, and Cal. 528 — a Calicó numbering distinct from the AC 1155 used by Aureo & Calicó — and leaves the striking unstated. That page calls the type common within Charles IV gold; that is neither a survivor census nor a mintage for this year. Aureo & Calicó gather AC 1155 and Restrepo 85-12 for another specimen. No slab census and no hammer are published here. The 1795, 1800, 1801, 1806, and 1808 Popayán P–JF 1 escudos are separate records in this collection.',
+    },
+    grade: {
+      es: 'Sin encapsular; sin grado asignado. Retrato gastado y canto irregular; fecha 1797 y 1 S se leen. La P junto al vellocino se lee. La inicial de ensaye se ve como I —la J de la época— y la segunda letra está gastada; se lee como F por el trazo que queda y por el ensaye JF documentado para esta ceca y esta fecha, no como un punzón nítido. Las fotografías no autentican el disco (colección privada)',
+      en: 'Unslabbed; no grade assigned. Worn portrait and an irregular edge; date 1797 and 1 S readable. The P beside the fleece is readable. The assayer initial appears as I — period J — and the second letter is worn; it is read as F from the remaining stroke and from the JF assay recorded for this mint and date, not as a sharp punch. Photographs do not authenticate the disc (private collection)',
+    },
+    images: {
+      composite: '/images/catalog/colombia/colombia-popayan-1-escudo-1797-charles-iv-p-jf-composite.webp',
+      front: '/images/catalog/colombia/colombia-popayan-1-escudo-1797-charles-iv-p-jf-front.webp',
+      back: '/images/catalog/colombia/colombia-popayan-1-escudo-1797-charles-iv-p-jf-back.webp',
+    },
+    sources: [
+      {
+        href: 'https://en.numista.com/52837',
+        es: 'Numista — 1 escudo, Carlos IV, Colombia (N#52837)',
+        en: 'Numista — 1 escudo, Charles IV, Colombia (N#52837)',
+        note: {
+          es: 'KM# 56.2 para la ceca P. Oro de tipo .875, unos 3,38 g y 19 mm. No se cita aquí una tirada del 1797 ni un valor.',
+          en: 'KM# 56.2 for the P mint. Type gold .875, about 3.38 g, and 19 mm. No 1797 mintage and no value are cited here.',
+        },
+      },
+      {
+        href: 'https://en.numista.com/catalogue/literature.php?id=100183',
+        es: 'Hernández — Monedas y billetes de Colombia, 8.ª ed. 2023 (Numista L100183)',
+        en: 'Hernández — Coins and Banknotes of Colombia, 8th ed. 2023 (Numista L100183)',
+        note: {
+          es: 'El Cód. 688 nombra el tipo P–JF de Carlos IV, no una fila de tirada de 1797. No se copian las columnas de precio.',
+          en: 'Cód. 688 names the Charles IV P–JF type, not a 1797 mintage row. Price columns are not copied.',
+        },
+      },
+      {
+        href: 'https://www.coinvarieties.com/index.php/Colombia_1797-P_JF_escudo',
+        es: 'CoinVarieties — 1 escudo de Popayán, Carlos IV, 1797 P–JF',
+        en: 'CoinVarieties — Popayán 1 escudo, Charles IV, 1797 P–JF',
+        note: {
+          es: 'Cayón 14062, KM# 56.2 y Cal. 528. Deja la tirada sin cifra. El lote de Áureo que ilustra es otro ejemplar; no se publican precios.',
+          en: 'Cayón 14062, KM# 56.2, and Cal. 528. Leaves the mintage unstated. The Aureo lot it illustrates is another specimen; prices are not published.',
+        },
+      },
+      {
+        href: 'https://www.numisbids.com/sale/6514/lot/338',
+        es: 'Áureo y Calicó — 1 escudo de Popayán, Carlos IV, 1797 JF',
+        en: 'Aureo & Calicó — Popayán 1 escudo, Charles IV, 1797 JF',
+        note: {
+          es: 'Reúne AC 1155 y Restrepo 85-12. Comparable; no es esta ficha y no se publican precios.',
+          en: 'Gathers AC 1155 and Restrepo 85-12. A comparable; not this record, and prices are not published.',
+        },
+      },
+      {
+        href: 'https://enciclopedia.banrepcultural.org/Casa_de_acu%C3%B1aci%C3%B3n_de_moneda_de_Popay%C3%A1n',
+        es: 'Enciclopedia Banrepcultural — Casa de acuñación de Popayán',
+        en: 'Banrepcultural Encyclopedia — The Popayán mint',
+        note: {
+          es: 'La casa comenzó a labrar en 1758. Contexto de ceca, no autenticación de este disco.',
+          en: 'The house began striking in 1758. Mint context, not authentication of this disc.',
+        },
+      },
+    ],
+    related: [
+      {
+        href: POPAYAN_1_ESCUDO_CARLOS_IV_PATH,
+        label: {
+          es: 'Casa de Moneda de Popayán',
+          en: 'The Popayán mint',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-bogota-1795-nr-jj/`,
+        label: {
+          es: '1 escudo de Bogotá, 1795 NR–JJ',
+          en: 'Bogotá 1 escudo, 1795 NR–JJ',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}1-escudo-popayan-1795-p-jf/`,
+        label: {
+          es: '1 escudo de Popayán, 1795 P–JF',
+          en: 'Popayán 1 escudo, 1795 P–JF',
         },
       },
       {

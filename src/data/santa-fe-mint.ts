@@ -193,7 +193,7 @@ export const santaFeMintCopy: Record<Locale, SantaFeMintCopy> = {
         id: 'popayan',
         title: 'La casa hermana de Popayán',
         paragraphs: [
-          'Los mineros del Cauca y el Chocó pagaban el viaje hasta Bogotá. Popayán se autorizó por real cédula de 1729; Pedro Agustín de Valencia inició el cordoncillo en 1758. La Enciclopedia Banrepcultural registra el cierre por pleitos y la real cédula de 1766. Esta vitrina no mezcla las dos casas: el tipo KM# 56.2 de Popayán —cinco discos P–JF de Carlos IV— tiene página propia. Tampoco entra el 2 escudos de 1791 P–SF ni el 8 escudos de 1801 P–JF.',
+          'Los mineros del Cauca y el Chocó pagaban el viaje hasta Bogotá. Popayán se autorizó por real cédula de 1729; Pedro Agustín de Valencia inició el cordoncillo en 1758. La Enciclopedia Banrepcultural registra el cierre por pleitos y la real cédula de 1766. Esta vitrina no mezcla las dos casas: el tipo KM# 56.2 de Popayán —seis discos P–JF de Carlos IV— tiene página propia. Tampoco entra el 2 escudos de 1791 P–SF ni el 8 escudos de 1801 P–JF.',
         ],
       },
       {
@@ -360,7 +360,7 @@ export const santaFeMintCopy: Record<Locale, SantaFeMintCopy> = {
         id: 'popayan',
         title: 'The sister house at Popayán',
         paragraphs: [
-          'Miners of Cauca and Chocó paid the journey to Bogotá. Popayán was authorized by a royal cédula of 1729; Pedro Agustín de Valencia began reeded coin there in 1758. Banrepcultural’s encyclopedia records the closure after disputes and the 1766 royal cédula. This case does not mix the two houses: Popayán’s KM# 56.2 — five Charles IV P–JF discs — has its own page. The 1791 P–SF 2 escudos and the 1801 P–JF 8 escudos stay there too.',
+          'Miners of Cauca and Chocó paid the journey to Bogotá. Popayán was authorized by a royal cédula of 1729; Pedro Agustín de Valencia began reeded coin there in 1758. Banrepcultural’s encyclopedia records the closure after disputes and the 1766 royal cédula. This case does not mix the two houses: Popayán’s KM# 56.2 — six Charles IV P–JF discs — has its own page. The 1791 P–SF 2 escudos and the 1801 P–JF 8 escudos stay there too.',
         ],
       },
       {

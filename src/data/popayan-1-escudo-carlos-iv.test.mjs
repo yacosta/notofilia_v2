@@ -50,7 +50,7 @@ describe('Popayán Charles IV 1 escudo type page', () => {
     assert.match(enRoute, /PopayanCharlesIvEscudoPage/);
   });
 
-  it('records the type facts, the 1791 2 escudos, the five 1 escudo holdings, and the 1808 caveat', () => {
+  it('records the type facts, the 1791 2 escudos, the six 1 escudo holdings, and the 1808 caveat', () => {
     assert.equal(popayan1EscudoCarlosIvCopy.es.facts.find((fact) => fact.label === 'Metal')?.value, 'Oro .875 (tipo)');
     assert.equal(
       popayan1EscudoCarlosIvCopy.en.facts.find((fact) => fact.label === 'Metal')?.value,
@@ -78,6 +78,7 @@ describe('Popayán Charles IV 1 escudo type page', () => {
     assert.deepEqual([...POPAYAN_1_ESCUDO_CARLOS_IV_HOLDING_IDS], [
       '2-escudos-popayan-1791-p-sf',
       '1-escudo-popayan-1795-p-jf',
+      '1-escudo-popayan-1797-p-jf',
       '1-escudo-popayan-1800-p-jf',
       '1-escudo-popayan-1801-p-jf',
       '1-escudo-popayan-1806-p-jf',
@@ -88,6 +89,8 @@ describe('Popayán Charles IV 1 escudo type page', () => {
     assert.match(popayan1EscudoCarlosIvCardAlt('2-escudos-popayan-1791-p-sf', 'es'), /1791/);
     assert.match(popayan1EscudoCarlosIvCardAlt('2-escudos-popayan-1791-p-sf', 'en'), /1791/);
     assert.match(popayan1EscudoCarlosIvCardAlt('1-escudo-popayan-1795-p-jf', 'es'), /1795/);
+    assert.match(popayan1EscudoCarlosIvCardAlt('1-escudo-popayan-1797-p-jf', 'es'), /1797/);
+    assert.match(popayan1EscudoCarlosIvCardAlt('1-escudo-popayan-1797-p-jf', 'en'), /1797/);
     assert.match(popayan1EscudoCarlosIvCardAlt('1-escudo-popayan-1800-p-jf', 'es'), /1800/);
     assert.match(popayan1EscudoCarlosIvCardAlt('1-escudo-popayan-1801-p-jf', 'es'), /1801/);
     assert.match(popayan1EscudoCarlosIvCardAlt('1-escudo-popayan-1808-p-jf', 'en'), /1808/);
@@ -109,6 +112,14 @@ describe('Popayán Charles IV 1 escudo type page', () => {
     assert.equal(
       popayan1EscudoCarlosIvCopy.es.holding1795Href,
       '/coleccion/colombia-numismatica/1-escudo-popayan-1795-p-jf/',
+    );
+    assert.equal(
+      popayan1EscudoCarlosIvCopy.es.holding1797Href,
+      '/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf/',
+    );
+    assert.equal(
+      localizePath(popayan1EscudoCarlosIvCopy.es.holding1797Href, 'en'),
+      '/en/collection/colombia-numismatics/1-escudo-popayan-1797-p-jf/',
     );
     assert.equal(
       popayan1EscudoCarlosIvCopy.es.holding1801Href,

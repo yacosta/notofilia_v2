@@ -11,6 +11,7 @@ export type ColombiaCoinTypeId =
   | '2-escudos-bogota-nd-felipe-v'
   | '2-escudos-popayan-1791-p-sf'
   | '1-escudo-popayan-1795-p-jf'
+  | '1-escudo-popayan-1797-p-jf'
   | '1-escudo-popayan-1800-p-jf'
   | '1-escudo-popayan-1801-p-jf'
   | '1-escudo-bogota-1802-nr-jj'
@@ -127,6 +128,21 @@ export const colombiaCoinTypes: ColombiaCoinType[] = [
     },
     flags: ['holding'],
     holdingId: '1-escudo-popayan-1795-p-jf',
+  },
+  {
+    id: '1-escudo-popayan-1797-p-jf',
+    era: 'santa-fe',
+    year: '1797',
+    denomination: { es: '1 escudo', en: '1 escudo' },
+    issuer: { es: 'Popayán (P)', en: 'Popayán (P)' },
+    reference: 'KM# 56.2 · Restrepo 85.12 · Calicó 1155 · Hernández 688 · Cayón 14062 · Fr#59',
+    title: { es: '1 escudo · Popayán P–JF · 1797', en: '1 escudo · Popayán P–JF · 1797' },
+    dek: {
+      es: 'Escudo de oro de Carlos IV, fecha 1797, ceca P y ensaye JF gastado. En la colección.',
+      en: 'Charles IV gold escudo, dated 1797, mint P and a worn JF assay. In the collection.',
+    },
+    flags: ['holding'],
+    holdingId: '1-escudo-popayan-1797-p-jf',
   },
   {
     id: '1-escudo-popayan-1800-p-jf',
