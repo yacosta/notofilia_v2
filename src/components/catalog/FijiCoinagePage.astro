@@ -9,6 +9,7 @@ import {
   coinPageCopy,
   coinagePath,
   coinPath,
+  FIJI_COINAGE_HERO,
   NUMISMATICS_PATH,
   seriesCopy,
   seriesSources,
@@ -26,14 +27,7 @@ const { locale } = Astro.props;
 const t = seriesCopy[locale];
 const pieces = coinPageCopy[locale];
 const pathname = coinagePath(locale);
-const heroCoin = fijiCoins[0];
-const hero = heroCoin?.images
-  ? {
-      src: heroCoin.images.composite,
-      width: heroCoin.images.width,
-      height: heroCoin.images.height,
-    }
-  : null;
+const hero = FIJI_COINAGE_HERO;
 
 const jsonLd = collectionPageJsonLd({
   locale,
@@ -48,26 +42,22 @@ const jsonLd = collectionPageJsonLd({
 });
 ---
 
-<Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname} ogImage={hero?.src} ogImageAlt={hero ? t.heroAlt : undefined}>
+<Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname} ogImage={hero.src} ogImageAlt={t.heroAlt}>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </Fragment>
   <main id="main-content" tabindex="-1" class="relative w-full bg-bg outline-none">
-    {
-      hero ? (
-        <SeriesHero
-          src={hero.src}
-          alt={t.heroAlt}
-          width={hero.width}
-          height={hero.height}
-          headingId="series-heading"
-          eyebrow={copy[locale].virtualCollection}
-          title={t.kicker}
-          subtitle={t.title}
-          imageClass="object-[50%_50%]"
-        />
-      ) : null
-    }
+    <SeriesHero
+      src={hero.src}
+      alt={t.heroAlt}
+      width={hero.width}
+      height={hero.height}
+      headingId="series-heading"
+      eyebrow={copy[locale].virtualCollection}
+      title={t.kicker}
+      subtitle={t.title}
+      imageClass="object-[50%_50%]"
+    />
 
     <article class="mx-auto max-w-content px-[var(--page-gutter)] py-16 md:py-24">
       <Breadcrumb
@@ -78,20 +68,6 @@ const jsonLd = collectionPageJsonLd({
           { label: t.kicker },
         ]}
       />
-
-      {
-        hero ? null : (
-          <header class="mb-8">
-            <p class="m-0 font-sans text-[14px] font-semibold uppercase tracking-[0.2em] text-gold-light">
-              {copy[locale].virtualCollection}
-            </p>
-            <h1 id="series-heading" class="mb-2 mt-3 font-display text-[clamp(1.85rem,4vw,2.85rem)] font-normal leading-[1.15] text-cream-dim">
-              {t.kicker}
-            </h1>
-            <p class="m-0 font-display text-[1.35rem]/8 text-cream">{t.title}</p>
-          </header>
-        )
-      }
 
       <div class="w-full text-[17px]/7 text-cream">
         {t.intro.map((paragraph) => <p class="mb-5 mt-0 last:mb-0">{paragraph}</p>)}

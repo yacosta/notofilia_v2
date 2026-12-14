@@ -4,6 +4,13 @@ export const NUMISMATICS_PATH = '/coleccion/numismatica/';
 export const FIJI_COINAGE_PATH = '/coleccion/fiyi-numismatica/';
 export const FIJI_COINAGE_PATH_EN = '/collection/fiji-numismatics/';
 
+/** Finished poster for the series band. Same file in both locales. Card sibling is 800px wide. */
+export const FIJI_COINAGE_HERO = {
+  src: '/uploads/fiyi-numismatica-dolar-tapa-coca-cola-hero.jpg',
+  width: 1024,
+  height: 438,
+} as const;
+
 export type FijiCoinageChapterId = 'tapa-coca-cola';
 
 export type FijiCoinageChapter = {
@@ -62,7 +69,7 @@ export const seriesCopy = {
     kicker: 'Fiyi · Numismática',
     title: 'Tapa de Coca-Cola, 2018',
     heroAlt:
-      'Anverso y reverso del dólar de Fiyi de 2018 en cápsulas NGC: escudo con FIJI 2018 y tapa roja de Coca-Cola, certificado 4417680-048',
+      'Cartel de Fiyi · Numismática: mapa de las islas, guerrero fijiano, prensa de acuñación y el dólar de 2018 con forma de tapa de Coca-Cola. Es una ilustración, no el escaneo de la pieza de la colección.',
     intro: [
       'La Colección Virtual abre Fiyi con un dólar de 2018 en plata .999, de 6 g, acuñado con forma de tapa de botella. El anverso lleva el escudo. El reverso lleva el logotipo de Coca-Cola en rojo.',
       'El ejemplar está encapsulado por NGC como PF 68 Ultra Cameo, certificado 4417680-048. La ceca y la tirada no quedan fijadas por un parte de fabricación.',
@@ -77,7 +84,7 @@ export const seriesCopy = {
     kicker: 'Fiji · Numismatics',
     title: 'Coca-Cola bottle cap, 2018',
     heroAlt:
-      'Obverse and reverse of the Fiji 2018 dollar in NGC holders: arms with FIJI 2018 and a red Coca-Cola cap, certificate 4417680-048',
+      'Fiji · Numismatics poster: island map, Fijian warrior, coin press, and the 2018 dollar shaped as a Coca-Cola bottle cap. An illustration, not a scan of the collection piece.',
     intro: [
       'The Virtual Collection opens Fiji with a 2018 dollar in .999 silver, 6 g, struck in the shape of a bottle cap. The obverse carries the arms. The reverse carries the Coca-Cola logo in red.',
       'The example is slabbed by NGC as PF 68 Ultra Cameo, certificate 4417680-048. The mint and the mintage are not fixed by a production report.',
