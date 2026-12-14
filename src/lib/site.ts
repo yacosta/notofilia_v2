@@ -52,6 +52,7 @@ import { spainCoinageDedicatedSlugs, spainCoinSlugs } from '../data/espana-coina
 import { puertoRicoCoinageDedicatedSlugs, puertoRicoCoinSlugs } from '../data/puerto-rico-coinage';
 import { vegaRedondaDedicatedSlugs } from '../data/vega-redonda';
 import { liberiaCoinageDedicatedSlugs, liberiaCoinSlugs } from '../data/liberia-coinage';
+import { fijiCoinageDedicatedSlugs, fijiCoinSlugs } from '../data/fiji-coinage';
 import { catalogNoteSlugs as philippinesNoteSlugs, dedicatedCatalogPaths as catalogPaths, SERIES_PATH } from '../data/philippines-victory-66';
 import { catalogNoteSlugs as philippinesPnbNoteSlugs, dedicatedCatalogPaths as philippinesPnbPaths } from '../data/philippines-pnb-1916';
 import { dedicatedCatalogPaths as puertoRicoPaths, puertoRicoNoteSlugs, PUERTO_RICO_PATH } from '../data/puerto-rico';
@@ -118,6 +119,7 @@ function uniqueContentSlugs(): Set<string> {
   for (const slug of spainCoinSlugs) slugs.add(slug);
   for (const slug of puertoRicoCoinSlugs) slugs.add(slug);
   for (const slug of liberiaCoinSlugs) slugs.add(slug);
+  for (const slug of fijiCoinSlugs) slugs.add(slug);
   for (const slug of chinaNoteSlugs) slugs.add(slug);
   for (const slug of englandNoteSlugs) slugs.add(slug);
   for (const slug of canadaNoteSlugs) slugs.add(slug);
@@ -219,8 +221,8 @@ export const collections = [
   },
   {
     href: NUMISMATICS_PATH,
-    es: { title: 'Numismática', description: 'Moneda metálica: Colombia, España, Estados Unidos, Países Bajos, Puerto Rico, Liberia y lazaretos colombianos.' },
-    en: { title: 'Numismatics', description: 'Coinage: Colombia, Spain, the United States, the Netherlands, Puerto Rico, Liberia, and the Colombian lazarettos.' },
+    es: { title: 'Numismática', description: 'Moneda metálica: Colombia, España, Estados Unidos, Países Bajos, Puerto Rico, Liberia, Fiyi y lazaretos colombianos.' },
+    en: { title: 'Numismatics', description: 'Coinage: Colombia, Spain, the United States, the Netherlands, Puerto Rico, Liberia, Fiji, and the Colombian lazarettos.' },
   },
   {
     href: COLOMBIA_PATH,
@@ -352,6 +354,7 @@ export const stubPages = [
   { path: 'coleccion/espana-numismatica', es: 'España-Numismática', en: 'Spain-Numismatics' },
   { path: 'coleccion/puerto-rico-numismatica', es: 'Puerto Rico-Numismática', en: 'Puerto Rico-Numismatics' },
   { path: 'coleccion/liberia-numismatica', es: 'Liberia-Numismática', en: 'Liberia-Numismatics' },
+  { path: 'coleccion/fiyi-numismatica', es: 'Fiyi-Numismática', en: 'Fiji-Numismatics' },
   { path: 'coleccion/puerto-rico', es: 'Puerto Rico', en: 'Puerto Rico' },
   { path: 'coleccion/ecuador', es: 'Ecuador', en: 'Ecuador' },
   { path: 'coleccion/guatemala', es: 'Guatemala', en: 'Guatemala' },
@@ -403,6 +406,7 @@ const dedicatedEs = [
   ...puertoRicoCoinageDedicatedSlugs,
   ...vegaRedondaDedicatedSlugs,
   ...liberiaCoinageDedicatedSlugs,
+  ...fijiCoinageDedicatedSlugs,
   USA_PATH.replace(/^\/|\/$/g, ''),
   USA_PATH_EN.replace(/^\/|\/$/g, ''),
   USA_MPC_PATH.replace(/^\/|\/$/g, ''),

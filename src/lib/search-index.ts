@@ -54,6 +54,7 @@ import { spainCoins } from '../data/espana-coinage';
 import { puertoRicoCoins } from '../data/puerto-rico-coinage';
 import { VEGA_REDONDA_PATH, vegaRedondaCopy, vegaRedondaTokens } from '../data/vega-redonda';
 import { liberiaCoins } from '../data/liberia-coinage';
+import { fijiCoins } from '../data/fiji-coinage';
 import { unitedStatesCoins, USA_MORGAN_PATH, USA_SILVER_EAGLE_PATH } from '../data/estados-unidos-coinage';
 import { morganSeriesCopy } from '../data/estados-unidos-morgan-dollars';
 import { silverEagleSeriesCopy } from '../data/estados-unidos-silver-eagle';
@@ -471,6 +472,22 @@ function pieceSeeds(): PieceSeed[] {
   for (const coin of liberiaCoins) {
     seeds.push({
       id: `lr-coin-${coin.id}`,
+      kind: 'coin',
+      path: coin.path,
+      pick: coin.references,
+      title: coin.title,
+      dek: coin.lead,
+      kicker: coin.kicker,
+      grade: coin.grade,
+      description: coin.description,
+      image: coin.images?.composite,
+      imageAlt: coin.frontCaption,
+    });
+  }
+
+  for (const coin of fijiCoins) {
+    seeds.push({
+      id: `fj-coin-${coin.id}`,
       kind: 'coin',
       path: coin.path,
       pick: coin.references,

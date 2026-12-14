@@ -51,8 +51,8 @@ describe('US Series 1935C star $1 Fr. 1612★', () => {
     assert.doesNotMatch(printed, /36[,.]8/);
     assert.doesNotMatch(note, /12802025/);
     assert.doesNotMatch(note, /\$\d{2,}/);
-    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
+    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
   });
 
   it('keeps thin ES and EN piece routes on the United States note layout', () => {

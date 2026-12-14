@@ -17,6 +17,7 @@ import { spainCoins, coinPath as spainCoinPath } from '../data/espana-coinage.ts
 import { puertoRicoCoins, coinPath as puertoRicoCoinPath } from '../data/puerto-rico-coinage.ts';
 import { vegaRedondaTokens } from '../data/vega-redonda.ts';
 import { liberiaCoins, coinPath as liberiaCoinPath } from '../data/liberia-coinage.ts';
+import { fijiCoins, coinPath as fijiCoinPath } from '../data/fiji-coinage.ts';
 import { unitedStatesCoins, coinPath as unitedStatesCoinPath } from '../data/estados-unidos-coinage.ts';
 import { additions } from '../data/holdings.ts';
 import {
@@ -163,6 +164,21 @@ function catalogPieces(): CatalogPiece[] {
       pick: coin.references,
       serial: '',
       cert: '',
+      image: coin.images?.composite ?? '',
+      imageAlt: coin.frontCaption,
+    });
+  }
+
+  for (const coin of fijiCoins) {
+    pieces.push({
+      id: `fj-${coin.id}`,
+      country: 'FJ',
+      href: fijiCoinPath(coin, 'es'),
+      title: coin.title,
+      dek: coin.lead,
+      pick: coin.references,
+      serial: '',
+      cert: coin.cert_number,
       image: coin.images?.composite ?? '',
       imageAlt: coin.frontCaption,
     });

@@ -268,6 +268,7 @@ export const additions: Holding[] = [
   { id: 'us-10-centavos-fraccional-1874', kind: 'banknote', country: 'US' },
   { id: 'us-50-centavos-fraccionarios-1875', kind: 'banknote', country: 'US' },
   { id: 'us-15-centavos-fraccional-1869', kind: 'banknote', country: 'US' },
+  { id: 'fj-2018-1-dollar-coca-cola-4417680-048', kind: 'coin', country: 'FJ' },
 ];
 
 /** Newly added catalog records (fichas), independent of piece counts. */
@@ -460,6 +461,7 @@ export const catalogAdditions: CatalogEntry[] = [
   { id: 'us-10-centavos-fraccional-1874' },
   { id: 'us-50-centavos-fraccionarios-1875' },
   { id: 'us-15-centavos-fraccional-1869' },
+  { id: 'fj-2018-1-dollar-coca-cola-km705' },
 ];
 
 export type CollectionStats = {

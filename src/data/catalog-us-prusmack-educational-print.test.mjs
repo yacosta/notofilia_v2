@@ -94,19 +94,16 @@ describe('Tim Prusmack Educational $1 print, 12/250', () => {
       note.printed.en,
     ].join('\n');
     assert.doesNotMatch(prose, /USD|euros?|precio|hammer|realized|estimate/i);
-    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
-    assert.equal(additions.at(-1)?.kind, 'banknote');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
+    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.equal(additions.at(-1)?.kind, 'coin');
+    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
     assert.equal(additions.filter((row) => row.id === 'us-prusmack-educational-1-dolar-1896-12-250').length, 1);
     assert.equal(additions.filter((row) => row.id === 'co-1980-10-pesos-oro-00000100').length, 1);
     const { milestones, catalogPieceForHolding } = await import('../lib/milestones.ts');
     const { collectionNoteSeeds } = await import('./collection-note-catalog.ts');
-    assert.equal(milestones[0]?.holdingId, 'us-15-centavos-fraccional-1869');
-    assert.match(milestones[0]?.href ?? '', /15-centavos-fraccional-1869/);
-    assert.match(
-      milestones[0]?.image ?? '',
-      /united-states-fractional-15-cents-fourth-issue-columbia-fr1269/,
-    );
+    assert.equal(milestones[0]?.holdingId, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.match(milestones[0]?.href ?? '', /1-dolar-2018-tapa-coca-cola/);
+    assert.match(milestones[0]?.image ?? '', /fiji-2018-dollar-coca-cola-bottle-cap/);
     assert.equal(
       milestones.some((row) => row.holdingId === 'us-prusmack-educational-1-dolar-1896-12-250'),
       false,

@@ -9,6 +9,7 @@ import { USA_COINAGE_PATH } from '../data/estados-unidos-coinage';
 import { SPAIN_COINAGE_PATH } from '../data/espana-coinage';
 import { PUERTO_RICO_COINAGE_PATH } from '../data/puerto-rico-coinage';
 import { LIBERIA_COINAGE_PATH } from '../data/liberia-coinage';
+import { FIJI_COINAGE_PATH } from '../data/fiji-coinage';
 import { GLOSSARY_PATH, glossaryTermPath, glossaryTerms, isStandaloneGlossaryTerm } from '../data/glossary';
 import { GUATEMALA_PATH } from '../data/guatemala';
 import { LAZARETTOS_PATH } from '../data/lazarettos';
@@ -181,6 +182,7 @@ export const llmsCountryCatalogues = [
   { href: PUERTO_RICO_PATH, es: 'Puerto Rico', en: 'Puerto Rico' },
   { href: PUERTO_RICO_COINAGE_PATH, es: 'Puerto Rico (numismática)', en: 'Puerto Rico (numismatics)' },
   { href: LIBERIA_COINAGE_PATH, es: 'Liberia (numismática)', en: 'Liberia (numismatics)' },
+  { href: FIJI_COINAGE_PATH, es: 'Fiyi (numismática)', en: 'Fiji (numismatics)' },
   { href: ECUADOR_PATH, es: 'Ecuador', en: 'Ecuador' },
   { href: GUATEMALA_PATH, es: 'Guatemala', en: 'Guatemala' },
   { href: NETHERLANDS_PATH, es: 'Países Bajos (papel moneda)', en: 'Netherlands (paper money)' },

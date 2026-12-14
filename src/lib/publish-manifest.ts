@@ -29,6 +29,7 @@ import {
 } from '../data/identify-counterfeit';
 import { fallbackLastmod, sourceLastmod } from './sitemap-dates';
 import { liberiaCoinSlugs } from '../data/liberia-coinage';
+import { fijiCoinSlugs } from '../data/fiji-coinage';
 import { cuadraUnaMitadPieceDedicatedSlugs } from '../data/cuadra-una-mitad-piece';
 import { manzanoFarmingPieceDedicatedSlugs } from '../data/manzano-farming-piece';
 import { mpcProgramNoteSlugs } from '../data/mpc';
@@ -121,6 +122,7 @@ function pieceSlugSet(): Set<string> {
     spainCoinSlugs,
     puertoRicoCoinSlugs,
     liberiaCoinSlugs,
+    fijiCoinSlugs,
     unitedStatesNoteSlugs,
     mpcVietnamNoteSlugs,
     mpcProgramNoteSlugs,

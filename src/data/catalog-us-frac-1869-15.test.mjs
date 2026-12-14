@@ -67,10 +67,10 @@ describe('US Fourth Issue Fractional Currency 15¢ Fr. 1269', () => {
     assert.match(faq, /¿Qué es el 15 centavos Fractional Currency Fr\. 1269\?/);
     assert.match(faq, /What is the Fractional Currency 15¢ Fr\. 1269\?/);
     assert.equal(additions.filter((row) => row.id === 'us-15-centavos-fraccional-1869').length, 1);
-    assert.equal(additions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
-    assert.equal(additions.at(-1)?.kind, 'banknote');
+    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.equal(additions.at(-1)?.kind, 'coin');
     assert.equal(catalogAdditions.filter((row) => row.id === 'us-15-centavos-fraccional-1869').length, 1);
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-15-centavos-fraccional-1869');
+    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
   });
 
   it('names the scans for search and keeps the supplied frame', () => {
