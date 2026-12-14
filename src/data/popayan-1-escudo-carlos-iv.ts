@@ -15,6 +15,7 @@ export const POPAYAN_1_ESCUDO_CARLOS_IV_COMPOSITE = {
 export const POPAYAN_1_ESCUDO_CARLOS_IV_HOLDING_IDS = [
   '2-escudos-popayan-1791-p-sf',
   '1-escudo-popayan-1795-p-jf',
+  '1-escudo-popayan-1797-p-jf',
   '1-escudo-popayan-1800-p-jf',
   '1-escudo-popayan-1801-p-jf',
   '1-escudo-popayan-1806-p-jf',
@@ -66,6 +67,8 @@ export type PopayanEscudoCopy = {
   holding1791Href: string;
   holding1795Label: string;
   holding1795Href: string;
+  holding1797Label: string;
+  holding1797Href: string;
   holding1800Label: string;
   holding1800Href: string;
   holding1801Label: string;
@@ -96,7 +99,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
     breadcrumb: 'Migas de pan',
     metaTitle: 'Casa de Moneda de Popayán',
     metaDescription:
-      'El 1 escudo de oro de Carlos IV, ceca de Popayán (P), 1792–1808: KM# 56.2, Hernández 688 y Fr# 59. Esta vitrina guarda el 2 escudos de 1791 P–SF y los discos de 1 escudo P–JF de 1795, 1800, 1801, 1806 y 1808. Sin precios.',
+      'El 1 escudo de oro de Carlos IV, ceca de Popayán (P), 1792–1808: KM# 56.2, Hernández 688 y Fr# 59. Esta vitrina guarda el 2 escudos de 1791 P–SF y los discos de 1 escudo P–JF de 1795, 1797, 1800, 1801, 1806 y 1808. Sin precios.',
     kicker: 'Colombia-Numismática · oro colonial',
     title: 'Casa de Moneda de Popayán',
     lead:
@@ -115,7 +118,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
       { label: 'Ensaye ordinario', value: 'JF' },
       { label: 'Catálogo', value: 'KM# 56.2 · Hernández 688 · Fr# 59', wide: true },
     ],
-    imagesNote: 'El 2 escudos de 1791 P–SF y cinco discos de 1 escudo P–JF están en la colección.',
+    imagesNote: 'El 2 escudos de 1791 P–SF y seis discos de 1 escudo P–JF están en la colección.',
     holdingsHeading: 'En la colección',
     holdingsAria: 'Fichas de oro de Popayán a nombre de Carlos IV',
     viewCoin: 'Abrir la ficha',
@@ -123,6 +126,8 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
     holding1791Href: '/coleccion/colombia-numismatica/2-escudos-popayan-1791-p-sf/',
     holding1795Label: '1 escudo · Popayán P–JF · 1795',
     holding1795Href: '/coleccion/colombia-numismatica/1-escudo-popayan-1795-p-jf/',
+    holding1797Label: '1 escudo · Popayán P–JF · 1797',
+    holding1797Href: '/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf/',
     holding1800Label: '1 escudo · Popayán P–JF · 1800',
     holding1800Href: '/coleccion/colombia-numismatica/1-escudo-popayan-1800-p-jf/',
     holding1801Label: '1 escudo · Popayán P–JF · 1801',
@@ -168,14 +173,14 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
         title: 'El tipo de Popayán',
         paragraphs: [
           'El 1 escudo de oro labrado en la Ceca de Popayán —marca P— bajo Carlos IV marca un tramo claro de la moneda colonial del Nuevo Reino. Se acuñó con regularidad entre 1792 y 1808, y sucede a las emisiones de transición que aún portaban el busto de Carlos III. La casa estaba en labores desde 1758.',
-          'Eso es el tipo KM# 56.2: leyenda y busto propios de Carlos IV, oro de cordoncillo. No es el KM# 56.1 de Santa Fe, con marca NR–JJ. Tampoco es el tipo de transición con leyenda de Carlos IV y busto de Carlos III —Hernández Cód. 686, fechas 1789 y 1790, ensaye P–SF—. El 2 escudos de 1791 P–SF de esta colección pertenece a esa generación anterior (KM# 51.2), no a este módulo de un escudo. Esta vitrina lo muestra junto con cinco discos de 1 escudo P–JF: 1795, 1800, 1801, 1806 y 1808.',
+          'Eso es el tipo KM# 56.2: leyenda y busto propios de Carlos IV, oro de cordoncillo. No es el KM# 56.1 de Santa Fe, con marca NR–JJ. Tampoco es el tipo de transición con leyenda de Carlos IV y busto de Carlos III —Hernández Cód. 686, fechas 1789 y 1790, ensaye P–SF—. El 2 escudos de 1791 P–SF de esta colección pertenece a esa generación anterior (KM# 51.2), no a este módulo de un escudo. Esta vitrina lo muestra junto con seis discos de 1 escudo P–JF: 1795, 1797, 1800, 1801, 1806 y 1808.',
         ],
       },
       {
         id: 'composicion',
         title: 'Composición y módulo',
         paragraphs: [
-          'El tipo se labra en oro de ley .875. El peso teórico es de unos 3,38 g —Hernández anota 3,389 g— y el diámetro, de 18 a 19 mm; Numista da 19 mm. Son cifras de catálogo: los cinco discos de 1 escudo de esta vitrina no se pesaron ni se midieron. Numista da al tipo el cordoncillo y la alineación de medalla. No hay una tirada verificada; las tablas BanRep de moneda empiezan en 1987.',
+          'El tipo se labra en oro de ley .875. El peso teórico es de unos 3,38 g —Hernández anota 3,389 g— y el diámetro, de 18 a 19 mm; Numista da 19 mm. Son cifras de catálogo: los seis discos de 1 escudo de esta vitrina no se pesaron ni se midieron. Numista da al tipo el cordoncillo y la alineación de medalla. No hay una tirada verificada; las tablas BanRep de moneda empiezan en 1987.',
         ],
       },
       {
@@ -203,7 +208,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
         id: 'referencias',
         title: 'Referencias de catálogo',
         paragraphs: [
-          'El tipo se clasifica como KM# 56.2 y, en la numismática colombiana, como Hernández 688. Friedberg lo cataloga Fr# 59. Numista reúne esas cifras en N#52837. Restrepo, Calicó y Cayón numeran por fecha: el 1795 P–JF es Restrepo 85.8 y Cayón 14047; el 1801 P–JF, Restrepo 85.20 y Calicó 1160; el 1806 P–JF, Restrepo 85.34, Calicó 1168 y Cayón 14127; el 1808 P–JF, Restrepo 85.40 y Cayón 14140. Esos números nombran el tipo o la fecha. El ejemplar es el disco fotografiado en cada ficha.',
+          'El tipo se clasifica como KM# 56.2 y, en la numismática colombiana, como Hernández 688. Friedberg lo cataloga Fr# 59. Numista reúne esas cifras en N#52837. Restrepo, Calicó y Cayón numeran por fecha: el 1795 P–JF es Restrepo 85.8 y Cayón 14047; el 1797 P–JF, Restrepo 85.12, Calicó 1155 y Cayón 14062; el 1801 P–JF, Restrepo 85.20 y Calicó 1160; el 1806 P–JF, Restrepo 85.34, Calicó 1168 y Cayón 14127; el 1808 P–JF, Restrepo 85.40 y Cayón 14140. Esos números nombran el tipo o la fecha. El ejemplar es el disco fotografiado en cada ficha.',
         ],
       },
       {
@@ -211,7 +216,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
         title: 'Notas de archivo',
         paragraphs: [
           'La existencia de un 1808 de Carlos IV en Popayán sigue en discusión. Numista anota que el catálogo nacional de P. P. Hernández no confirma ese año ni en Nuevo Reino ni en Popayán, aunque figura en registros foráneos. El Cód. 688 nombra el tipo P–JF, no una fila fechada 1808 ya verificada. CoinVarieties recoge el 1808 P–JF como Restrepo 85.40 y señala la sobrefecha 1808/7; en el disco de esta colección el último dígito se lee 8 y no se afirma el 7 subyacente. El 1 escudo de Fernando VII de la misma ceca y el mismo año (KM# 64.2, Hernández 691, Fr# 66) conserva el busto de Carlos IV y cambia la leyenda a FERDND VII; no es este tipo.',
-          'No se publica aquí un censo de encapsulados ni un martillo. Los cinco ejemplares de 1 escudo de esta vitrina circulan gastados, con el retrato a menudo aplanado —un rasgo frecuente de los troqueles de la época, no un grado. Las fotografías no autentican el metal.',
+          'No se publica aquí un censo de encapsulados ni un martillo. Los seis ejemplares de 1 escudo de esta vitrina circulan gastados, con el retrato a menudo aplanado —un rasgo frecuente de los troqueles de la época, no un grado. Las fotografías no autentican el metal.',
         ],
       },
     ],
@@ -231,7 +236,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
     breadcrumb: 'Breadcrumb',
     metaTitle: 'The Popayán mint',
     metaDescription:
-      'Charles IV’s gold 1 escudo, Popayán mint (P), 1792–1808: KM# 56.2, Hernández 688, and Fr# 59. This case holds the 1791 P–SF 2 escudos and the 1795, 1800, 1801, 1806, and 1808 P–JF 1 escudo discs. No prices.',
+      'Charles IV’s gold 1 escudo, Popayán mint (P), 1792–1808: KM# 56.2, Hernández 688, and Fr# 59. This case holds the 1791 P–SF 2 escudos and the 1795, 1797, 1800, 1801, 1806, and 1808 P–JF 1 escudo discs. No prices.',
     kicker: 'Colombia-Numismatics · colonial gold',
     title: 'The Popayán mint',
     lead:
@@ -250,7 +255,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
       { label: 'Ordinary assayer', value: 'JF' },
       { label: 'Catalogue', value: 'KM# 56.2 · Hernández 688 · Fr# 59', wide: true },
     ],
-    imagesNote: 'The 1791 P–SF 2 escudos and five 1-escudo P–JF discs are in the collection.',
+    imagesNote: 'The 1791 P–SF 2 escudos and six 1-escudo P–JF discs are in the collection.',
     holdingsHeading: 'In the collection',
     holdingsAria: 'Records of Popayán gold struck in the name of Charles IV',
     viewCoin: 'Open the record',
@@ -258,6 +263,8 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
     holding1791Href: '/coleccion/colombia-numismatica/2-escudos-popayan-1791-p-sf/',
     holding1795Label: '1 escudo · Popayán P–JF · 1795',
     holding1795Href: '/coleccion/colombia-numismatica/1-escudo-popayan-1795-p-jf/',
+    holding1797Label: '1 escudo · Popayán P–JF · 1797',
+    holding1797Href: '/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf/',
     holding1800Label: '1 escudo · Popayán P–JF · 1800',
     holding1800Href: '/coleccion/colombia-numismatica/1-escudo-popayan-1800-p-jf/',
     holding1801Label: '1 escudo · Popayán P–JF · 1801',
@@ -303,14 +310,14 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
         title: 'The Popayán type',
         paragraphs: [
           'The gold 1 escudo struck at the Popayán Mint — mint mark P — under Charles IV marks a clear stretch of colonial coinage in the New Kingdom. It was struck regularly between 1792 and 1808, and it succeeds the transitional issues that still carried the bust of Charles III. The house had been at work since 1758.',
-          'That is type KM# 56.2: Charles IV’s own legend and bust, milled gold. It is not Santa Fe’s KM# 56.1, with mintmark NR–JJ. It is not the transitional type with Charles IV’s legend and Charles III’s bust — Hernández Cód. 686, dates 1789 and 1790, assayer P–SF. This collection’s 1791 P–SF 2 escudos belongs to that earlier generation (KM# 51.2), not to this one-escudo module. This case shows that disc together with five 1-escudo P–JF discs: 1795, 1800, 1801, 1806, and 1808.',
+          'That is type KM# 56.2: Charles IV’s own legend and bust, milled gold. It is not Santa Fe’s KM# 56.1, with mintmark NR–JJ. It is not the transitional type with Charles IV’s legend and Charles III’s bust — Hernández Cód. 686, dates 1789 and 1790, assayer P–SF. This collection’s 1791 P–SF 2 escudos belongs to that earlier generation (KM# 51.2), not to this one-escudo module. This case shows that disc together with six 1-escudo P–JF discs: 1795, 1797, 1800, 1801, 1806, and 1808.',
         ],
       },
       {
         id: 'composicion',
         title: 'Composition and module',
         paragraphs: [
-          'The type is struck in .875 fine gold. The theoretical weight is about 3.38 g — Hernández records 3.389 g — and the diameter spans 18 to 19 mm; Numista gives 19 mm. Those are catalogue figures: the five 1-escudo discs in this case were not weighed or measured. Numista gives the type a reeded edge and medal alignment. No mintage is verified; BanRep’s coin tables begin in 1987.',
+          'The type is struck in .875 fine gold. The theoretical weight is about 3.38 g — Hernández records 3.389 g — and the diameter spans 18 to 19 mm; Numista gives 19 mm. Those are catalogue figures: the six 1-escudo discs in this case were not weighed or measured. Numista gives the type a reeded edge and medal alignment. No mintage is verified; BanRep’s coin tables begin in 1987.',
         ],
       },
       {
@@ -338,7 +345,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
         id: 'referencias',
         title: 'Catalog references',
         paragraphs: [
-          'The type is classified as KM# 56.2 and, in Colombian numismatics, as Hernández 688. Friedberg lists it as Fr# 59. Numista gathers those figures at N#52837. Restrepo, Calicó, and Cayón number by date: the 1795 P–JF is Restrepo 85.8 and Cayón 14047; the 1801 P–JF, Restrepo 85.20 and Calicó 1160; the 1806 P–JF, Restrepo 85.34, Calicó 1168, and Cayón 14127; the 1808 P–JF, Restrepo 85.40 and Cayón 14140. Those numbers name the type or the date. The specimen is the disc photographed on each record.',
+          'The type is classified as KM# 56.2 and, in Colombian numismatics, as Hernández 688. Friedberg lists it as Fr# 59. Numista gathers those figures at N#52837. Restrepo, Calicó, and Cayón number by date: the 1795 P–JF is Restrepo 85.8 and Cayón 14047; the 1797 P–JF, Restrepo 85.12, Calicó 1155, and Cayón 14062; the 1801 P–JF, Restrepo 85.20 and Calicó 1160; the 1806 P–JF, Restrepo 85.34, Calicó 1168, and Cayón 14127; the 1808 P–JF, Restrepo 85.40 and Cayón 14140. Those numbers name the type or the date. The specimen is the disc photographed on each record.',
         ],
       },
       {
@@ -346,7 +353,7 @@ export const popayan1EscudoCarlosIvCopy: Record<Locale, PopayanEscudoCopy> = {
         title: 'Archival notes',
         paragraphs: [
           'The existence of an 1808 Charles IV strike at Popayán remains under discussion. Numista notes that P. P. Hernández’s Colombian national catalogue does not confirm that year at either Nuevo Reino or Popayán, though it appears in some foreign listings. Cód. 688 names the P–JF type, not a verified 1808 row. CoinVarieties records the 1808 P–JF as Restrepo 85.40 and notes Restrepo’s 1808/7 overdate; on this collection’s disc the last digit reads 8, and an underlying 7 is not asserted. The Ferdinand VII 1 escudo of the same mint and year (KM# 64.2, Hernández 691, Fr# 66) keeps the Charles IV bust and changes the legend to FERDND VII; that is not this type.',
-          'No slab census and no hammer are published here. The five 1-escudo specimens in this case circulated worn, often with a flattened portrait — a frequent trait of the period’s dies, not a grade. Photographs do not authenticate the metal.',
+          'No slab census and no hammer are published here. The six 1-escudo specimens in this case circulated worn, often with a flattened portrait — a frequent trait of the period’s dies, not a grade. Photographs do not authenticate the metal.',
         ],
       },
     ],
@@ -477,6 +484,8 @@ const popayan1EscudoCarlosIvCardAlts = {
       'Anverso y reverso del 2 escudos de Popayán de 1791 P–SF: busto a la derecha, leyenda con IV y fecha 1791; escudo coronado, 2 S y marcas P · SF.',
     '1-escudo-popayan-1795-p-jf':
       'Anverso y reverso del 1 escudo de Popayán de 1795 P–JF: busto de Carlos IV y fecha 1795; escudo coronado, 1 S y marcas P · JF.',
+    '1-escudo-popayan-1797-p-jf':
+      'Anverso y reverso del 1 escudo de Popayán de 1797 P–JF: busto de Carlos IV y fecha 1797; escudo coronado, 1 S, marca P y ensaye JF gastado.',
     '1-escudo-popayan-1800-p-jf':
       'Anverso y reverso del 1 escudo de Popayán de 1800 P–JF: busto de Carlos IV y fecha 1800; escudo coronado, 1 S y marcas P · JF.',
     '1-escudo-popayan-1801-p-jf':
@@ -491,6 +500,8 @@ const popayan1EscudoCarlosIvCardAlts = {
       'Obverse and reverse of the 1791 Popayán 2 escudos P–SF: bust facing right, legend with IV, and the date 1791; crowned arms, 2 S, and marks P · SF.',
     '1-escudo-popayan-1795-p-jf':
       'Obverse and reverse of the 1795 Popayán 1 escudo P–JF: bust of Charles IV and the date 1795; crowned arms, 1 S, and marks P · JF.',
+    '1-escudo-popayan-1797-p-jf':
+      'Obverse and reverse of the 1797 Popayán 1 escudo P–JF: bust of Charles IV and the date 1797; crowned arms, 1 S, mark P, and a worn JF assay.',
     '1-escudo-popayan-1800-p-jf':
       'Obverse and reverse of the 1800 Popayán 1 escudo P–JF: bust of Charles IV and the date 1800; crowned arms, 1 S, and marks P · JF.',
     '1-escudo-popayan-1801-p-jf':

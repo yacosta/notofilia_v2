@@ -753,6 +753,10 @@ describe('locale path mapping', () => {
       '/en/collection/colombia-numismatics/1-escudo-popayan-1795-p-jf/',
     );
     assert.equal(
+      localizePath('/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf/', 'en'),
+      '/en/collection/colombia-numismatics/1-escudo-popayan-1797-p-jf/',
+    );
+    assert.equal(
       localizePath('/coleccion/colombia-numismatica/1-escudo-popayan-1800-p-jf/', 'en'),
       '/en/collection/colombia-numismatics/1-escudo-popayan-1800-p-jf/',
     );
@@ -1003,6 +1007,10 @@ describe('locale path mapping', () => {
     assert.equal(
       redirects['/en/coleccion/colombia-numismatica/1-escudo-popayan-1795-p-jf/'],
       '/en/collection/colombia-numismatics/1-escudo-popayan-1795-p-jf/',
+    );
+    assert.equal(
+      redirects['/en/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf/'],
+      '/en/collection/colombia-numismatics/1-escudo-popayan-1797-p-jf/',
     );
     assert.equal(
       redirects['/en/coleccion/colombia-numismatica/1-escudo-popayan-1800-p-jf/'],
