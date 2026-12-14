@@ -4,9 +4,11 @@ import { describe, it } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { localizePath } from '../lib/locale-paths.ts';
+import { FIJI_COINAGE_HERO } from './fiji-coinage.ts';
 
 const data = readFileSync(new URL('./fiji-coinage.ts', import.meta.url), 'utf8');
 const holdings = readFileSync(new URL('./holdings.ts', import.meta.url), 'utf8');
+const seriesPage = readFileSync(new URL('../components/catalog/FijiCoinagePage.astro', import.meta.url), 'utf8');
 const esSeries = readFileSync(new URL('../pages/coleccion/fiyi-numismatica/index.astro', import.meta.url), 'utf8');
 const enSeries = readFileSync(
   new URL('../pages/en/collection/fiji-numismatics/index.astro', import.meta.url),
@@ -25,6 +27,19 @@ const enCoin = readFileSync(
 );
 
 describe('Fiji 2018 Coca-Cola bottle-cap dollar', () => {
+  it('ships a finished series hero under uploads with an SEO filename', () => {
+    assert.equal(FIJI_COINAGE_HERO.src, '/uploads/fiyi-numismatica-dolar-tapa-coca-cola-hero.jpg');
+    assert.equal(FIJI_COINAGE_HERO.width, 1024);
+    assert.equal(FIJI_COINAGE_HERO.height, 438);
+    assert.match(seriesPage, /FIJI_COINAGE_HERO/);
+    assert.ok(existsSync(new URL('../../public/uploads/fiyi-numismatica-dolar-tapa-coca-cola-hero.jpg', import.meta.url)));
+    assert.ok(
+      existsSync(new URL('../../public/uploads/fiyi-numismatica-dolar-tapa-coca-cola-hero-card.jpg', import.meta.url)),
+    );
+    assert.match(data, /Es una ilustración, no el escaneo/);
+    assert.match(data, /An illustration, not a scan/);
+  });
+
   it('registers one bilingual coin and one NGC certificate', () => {
     assert.match(data, /FIJI_COINAGE_PATH = '\/coleccion\/fiyi-numismatica\/'/);
     assert.equal(localizePath('/coleccion/fiyi-numismatica/', 'en'), '/en/collection/fiji-numismatics/');
