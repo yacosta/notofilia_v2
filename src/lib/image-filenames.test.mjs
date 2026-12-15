@@ -62,9 +62,18 @@ describe('image filenames', () => {
     const duplicates = [];
     for (const article of articles) {
       if (!article.image) continue;
-      const previous = seen.get(article.image);
-      if (previous) duplicates.push(`${article.slug} and ${previous} share ${article.image}`);
-      else seen.set(article.image, article.slug);
+      const paths =
+        typeof article.image === 'string'
+          ? [article.image]
+          : [...new Set([article.image.es, article.image.en].filter(Boolean))];
+      for (const path of paths) {
+        const previous = seen.get(path);
+        if (previous && previous !== article.slug) {
+          duplicates.push(`${article.slug} and ${previous} share ${path}`);
+        } else {
+          seen.set(path, article.slug);
+        }
+      }
     }
     assert.deepEqual(duplicates, []);
   });

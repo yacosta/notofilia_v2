@@ -12,6 +12,7 @@ import { guideFaqs, localizeFaq } from '../../data/page-faq';
 import { distinctFigureAlt } from '../../lib/catalog-media';
 import { cardImageSrc, editorialUploadSrcset } from '../../lib/images';
 import {
+  articleImage,
   articlePath,
   blogPath,
   editorialCopy,
@@ -52,9 +53,10 @@ const imageHeight = article.imageHeight ?? 675;
 const keywords = article.keywords?.[locale] ?? [];
 
 const pageUrl = new URL(pathname, SITE_URL).href;
-const hasImage = Boolean(article.image);
+const imageSrc = articleImage(article, locale);
+const hasImage = Boolean(imageSrc);
 const figureAlt = distinctFigureAlt(article.imageAlt[locale], article.caption[locale] ?? '');
-const imageUrl = hasImage ? new URL(article.image, SITE_URL).href : '';
+const imageUrl = hasImage ? new URL(imageSrc, SITE_URL).href : '';
 const faqItems = kind === 'blog' ? localizeFaq(guideFaqs[article.slug] ?? [], locale) : [];
 const reviewerName = article.reviewer || SITE_AUTHOR;
 const citations = (article.primarySources ?? []).map((source) => ({
@@ -127,7 +129,7 @@ const jsonLd = {
   description={description}
   locale={locale}
   pathname={pathname}
-  ogImage={hasImage ? article.image : undefined}
+  ogImage={hasImage ? imageSrc : undefined}
   ogImageAlt={hasImage ? article.imageAlt[locale] : undefined}
   ogType="article"
   publishedTime={article.published}
@@ -211,8 +213,8 @@ const jsonLd = {
         hasImage ? (
           <figure class="mb-10 mt-0">
             <img
-              src={containImage ? article.image : cardImageSrc(article.image)}
-              srcset={editorialUploadSrcset(article.image, imageWidth)}
+              src={containImage ? imageSrc : cardImageSrc(imageSrc)}
+              srcset={editorialUploadSrcset(imageSrc, imageWidth)}
               sizes={wide ? '(max-width: 768px) 100vw, 75rem' : '(max-width: 768px) 100vw, 46rem'}
               alt={figureAlt}
               width={imageWidth}

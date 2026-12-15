@@ -4,12 +4,14 @@ import CardImage from './CardImage.astro';
 import {
   articles,
   copy,
+  editorialCardImageClass,
   localizePath,
   milestones,
   news,
   NOTAFILIA_NOTES_CATALOG_PATH,
   type Locale,
 } from '../lib/site';
+import { articleImage } from '../data/editorial';
 import { COLOMBIA_PATH } from '../data/colombia';
 import { CHINA_PATH } from '../data/china';
 import { heroBandClass, heroSizes, heroSrc, heroSrcset } from '../lib/hero';
@@ -151,9 +153,13 @@ const featuredNews = news.slice(0, 6);
           featuredArticles.map((item) => (
             <li>
               <article class="h-full overflow-hidden rounded-[6px] border border-line-strong bg-panel">
-                {item.image ? (
+                {articleImage(item, locale) ? (
                   <a href={localizePath(item.href, locale)} class="block no-underline">
-                    <CardImage src={item.image} alt={item.imageAlt?.[locale] ?? ''} />
+                    <CardImage
+                      src={articleImage(item, locale)}
+                      alt={item.imageAlt?.[locale] ?? ''}
+                      class={editorialCardImageClass(item.imageFit)}
+                    />
                   </a>
                 ) : null}
                 <div class="p-5">
@@ -197,9 +203,13 @@ const featuredNews = news.slice(0, 6);
           featuredNews.map((item) => (
             <li>
               <article class="h-full overflow-hidden rounded-[6px] border border-line-strong bg-bg">
-                {item.image ? (
+                {articleImage(item, locale) ? (
                   <a href={localizePath(item.href, locale)} class="block no-underline">
-                    <CardImage src={item.image} alt={item.imageAlt?.[locale] ?? ''} />
+                    <CardImage
+                      src={articleImage(item, locale)}
+                      alt={item.imageAlt?.[locale] ?? ''}
+                      class={editorialCardImageClass(item.imageFit)}
+                    />
                   </a>
                 ) : null}
                 <div class="p-5">

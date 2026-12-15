@@ -852,6 +852,14 @@ describe('locale path mapping', () => {
       '/blog/fidel-castro-en-billete-colombiano/',
     );
     assert.equal(
+      localizePath('/blog/grados-deterioro-billete-colombiano/', 'en'),
+      '/en/blog/colombian-banknote-degradation-grades/',
+    );
+    assert.equal(
+      otherLocalePath('/en/blog/colombian-banknote-degradation-grades/', 'en'),
+      '/blog/grados-deterioro-billete-colombiano/',
+    );
+    assert.equal(
       localizePath('/blog/mejores-empresas-certificacion-monedas-billetes/', 'en'),
       '/en/blog/best-coin-and-banknote-grading-companies/',
     );
@@ -971,6 +979,10 @@ describe('locale path mapping', () => {
     assert.equal(
       redirects['/en/blog/como-se-valora-un-billete-colombiano/'],
       '/en/blog/how-colombian-banknotes-are-valued/',
+    );
+    assert.equal(
+      redirects['/en/blog/grados-deterioro-billete-colombiano/'],
+      '/en/blog/colombian-banknote-degradation-grades/',
     );
     assert.equal(
       redirects['/en/blog/cacique-calarca-trascendencia-numismatica/'],

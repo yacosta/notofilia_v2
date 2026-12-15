@@ -1,4 +1,4 @@
-import { articlePath, blogArticles, newsArticles } from '../data/editorial';
+import { articleImage, articlePath, blogArticles, newsArticles } from '../data/editorial';
 import { chinaNotes } from '../data/china';
 import { canadaNotes } from '../data/canada-polymer';
 import { englandNotes } from '../data/england-polymer';
@@ -874,7 +874,7 @@ export function searchDocuments(locale: Locale): SearchDocument[] {
       href: articlePath('blog', article.slug, locale),
       title: article.title[locale],
       dek: article.dek[locale],
-      image: article.image,
+      image: articleImage(article, locale),
       imageAlt: article.imageAlt[locale],
       pick: '',
       serial: '',
@@ -894,7 +894,7 @@ export function searchDocuments(locale: Locale): SearchDocument[] {
       href: articlePath('news', article.slug, locale),
       title: article.title[locale],
       dek: article.dek[locale],
-      image: article.image,
+      image: articleImage(article, locale),
       imageAlt: article.imageAlt[locale],
       pick: '',
       serial: '',
