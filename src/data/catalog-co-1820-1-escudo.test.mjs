@@ -27,8 +27,8 @@ describe('Bogotá 1820 NR–JF 1 escudo', () => {
     assert.doesNotMatch(piece, /tirada de \d/);
     assert.doesNotMatch(piece, /\$\s*\d/);
     assert.doesNotMatch(piece, /US\s*\$/);
-    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
-    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
+    assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
     for (const side of ['composite', 'front', 'back']) {
       readFileSync(
         new URL(

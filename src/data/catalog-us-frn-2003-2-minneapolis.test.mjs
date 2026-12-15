@@ -56,9 +56,9 @@ describe('Series 2003 Minneapolis $2 collector star', () => {
     assert.doesNotMatch(prose, /precio|hammer|realized|estimate|9,95|9\.95/i);
     assert.equal(note.metaDescription.es.length <= META_DESCRIPTION_MAX, true);
     assert.equal(note.metaDescription.en.length <= META_DESCRIPTION_MAX, true);
-    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
-    assert.equal(additions.at(-1)?.kind, 'coin');
-    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
+    assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
+    assert.equal(additions.at(-1)?.kind, 'banknote');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
   });
 
   it('names the scans for search and keeps the supplied frame', () => {

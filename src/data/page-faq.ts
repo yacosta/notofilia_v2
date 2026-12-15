@@ -359,6 +359,16 @@ export const seriesFaqs: Record<string, FaqItem[]> = {
     },
     {
       question: {
+        es: '¿Qué es el 10 dólares de sello amarillo serie 1934 A con estrella?',
+        en: 'What is the Series 1934A yellow-seal $10 star note?',
+      },
+      answer: {
+        es: 'Es un certificado de plata de emergencia, P#415Y (Fr. 2309★), firmas Julian–Morgenthau, sello amarillo del Tesoro y seriales azules de reposición. La serie 1934 A nombra el tipo, no el año de numeración: este ejemplar, serial ★01160539A, bloque ★–A, cae en el tramo ★01008001A–★01284000A, plancha de anverso 164 y reverso 807. Circulada, sin encapsular. No es el Fr. 2308 de 1934, ni el 1 dólar Fr. 2306, ni el 10 dólares HAWAII Fr. 2303.',
+        en: 'It is an emergency Silver Certificate, P#415Y (Fr. 2309★), Julian–Morgenthau signatures, a yellow Treasury seal, and blue replacement serials. Series 1934A names the type, not the numbering year: this piece, serial ★01160539A, ★–A block, falls in the run ★01008001A–★01284000A, face plate 164 and back plate 807. Circulated, unslabbed. It is not the 1934 Fr. 2308, the $1 Fr. 2306, or the HAWAII $10 Fr. 2303.',
+      },
+    },
+    {
+      question: {
         es: '¿Qué es el 2 dólares United States Note de 1917?',
         en: 'What is the Series 1917 United States Note $2?',
       },
@@ -659,8 +669,18 @@ export const seriesFaqs: Record<string, FaqItem[]> = {
         en: 'What were the yellow-seal silver certificates?',
       },
       answer: {
-        es: 'Certificados de plata de 1, 5 y 10 dólares (Fr. 2306 a 2309) con sello del Tesoro amarillo, usados en el norte de África y en las primeras semanas de Italia. Si el Eje capturaba un depósito, Washington podía desmonetizar solo ese sello. El 10 dólares 1934 (Fr. 2308) es el tipo más escaso. Esta vitrina ficha el 1 dólar Fr. 2306, serial B52497547C, bloque B–C, y el serial C78095129C, bloque C–C, ambos circulados y sin encapsular.',
-        en: 'Silver certificates of $1, $5, and $10 (Fr. 2306–2309) with a yellow Treasury seal, used in North Africa and in the first weeks in Italy. If the Axis captured a depot, Washington could demonetize that seal alone. The 1934 $10 (Fr. 2308) is the scarcest type. This case records the $1 Fr. 2306, serial B52497547C, B–C block, and serial C78095129C, C–C block, both circulated and unslabbed.',
+        es: 'Certificados de plata de 1, 5 y 10 dólares (Fr. 2306 a 2309) con sello del Tesoro amarillo, usados en el norte de África y en las primeras semanas de Italia. Si el Eje capturaba un depósito, Washington podía desmonetizar solo ese sello. El 10 dólares 1934 (Fr. 2308) es el tipo más escaso. Esta vitrina ficha el 1 dólar Fr. 2306, serial B52497547C, bloque B–C; el serial C78095129C, bloque C–C; y el 10 dólares Fr. 2309★, serial ★01160539A, bloque ★–A, todos circulados y sin encapsular.',
+        en: 'Silver certificates of $1, $5, and $10 (Fr. 2306–2309) with a yellow Treasury seal, used in North Africa and in the first weeks in Italy. If the Axis captured a depot, Washington could demonetize that seal alone. The 1934 $10 (Fr. 2308) is the scarcest type. This case records the $1 Fr. 2306, serial B52497547C, B–C block; serial C78095129C, C–C block; and the $10 Fr. 2309★, serial ★01160539A, ★–A block, all circulated and unslabbed.',
+      },
+    },
+    {
+      question: {
+        es: '¿Qué es el 10 dólares de sello amarillo serie 1934 A con estrella?',
+        en: 'What is the Series 1934A yellow-seal $10 star note?',
+      },
+      answer: {
+        es: 'Es un certificado de plata de emergencia, P#415Y (Fr. 2309★), firmas Julian–Morgenthau, sello amarillo del Tesoro y seriales azules de reposición. La serie 1934 A nombra el tipo, no el año de numeración: este ejemplar, serial ★01160539A, bloque ★–A, cae en el tramo ★01008001A–★01284000A, plancha de anverso 164 y reverso 807. Circulada, sin encapsular. No es el Fr. 2308 de 1934, ni el 1 dólar Fr. 2306, ni el 10 dólares HAWAII Fr. 2303.',
+        en: 'It is an emergency Silver Certificate, P#415Y (Fr. 2309★), Julian–Morgenthau signatures, a yellow Treasury seal, and blue replacement serials. Series 1934A names the type, not the numbering year: this piece, serial ★01160539A, ★–A block, falls in the run ★01008001A–★01284000A, face plate 164 and back plate 807. Circulated, unslabbed. It is not the 1934 Fr. 2308, the $1 Fr. 2306, or the HAWAII $10 Fr. 2303.',
       },
     },
     {

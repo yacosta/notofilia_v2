@@ -53,11 +53,11 @@ describe('Hacienda Vega Redonda tokens', () => {
     assert.equal(additions.at(-13)?.id, 'pr-nd-dos-almudes-vega-redonda');
     assert.equal(additions.at(-12)?.id, 'pr-40-centavos-1896-pgv');
     assert.equal(additions.at(-12)?.kind, 'coin');
-    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
-    assert.equal(additions.at(-1)?.kind, 'coin');
+    assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
+    assert.equal(additions.at(-1)?.kind, 'banknote');
     assert.equal(catalogAdditions.at(-12)?.id, 'pr-nd-dos-almudes-vega-redonda');
     assert.equal(catalogAdditions.at(-11)?.id, 'pr-40-centavos-1896-pgv');
-    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
     assert.match(esPage, /PuertoRicoVegaRedondaPage locale="es"/);
     assert.match(enPage, /PuertoRicoVegaRedondaPage locale="en"/);
     assert.match(tokenPage, /id="main-content"/);

@@ -273,6 +273,7 @@ export const additions: Holding[] = [
   { id: 'ec-1983-10-sucres-specimen-063', kind: 'banknote', country: 'EC' },
   { id: 'mx-1970-1-peso-k000825', kind: 'banknote', country: 'MX' },
   { id: 'us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US' },
+  { id: 'us-sc-1934a-yellow-seal-star-01160539a', kind: 'banknote', country: 'US' },
 ];
 
 /** Newly added catalog records (fichas), independent of piece counts. */
@@ -470,6 +471,7 @@ export const catalogAdditions: CatalogEntry[] = [
   { id: 'ec-1983-10-sucres-p114bs' },
   { id: 'mx-1970-1-peso-p59l' },
   { id: 'us-nj-178-1776-6s' },
+  { id: 'us-sc-1934a-yellow-seal-fr2309-star' },
 ];
 
 export type CollectionStats = {
