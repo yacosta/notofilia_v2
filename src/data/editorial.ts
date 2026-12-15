@@ -66,7 +66,8 @@ export type EditorialArticle = {
   sourceUrl?: string | null;
   keywords?: { es: string[]; en: string[] };
   primarySources?: PrimarySource[];
-  image: string;
+  /** Single path, or ES/EN pair when the figure is locale-specific. */
+  image: string | LocalizedText;
   imageWidth?: number;
   imageHeight?: number;
   imageAlt: LocalizedText;
@@ -79,6 +80,24 @@ export type EditorialArticle = {
   claim?: ClaimCallout | null;
   related: RelatedLink[];
 };
+
+/** Resolve the figure path for a locale (falls back to Spanish when only one exists). */
+export function articleImage(
+  article: { image?: string | LocalizedText | null },
+  locale: Locale,
+): string {
+  const image = article.image;
+  if (!image) return '';
+  if (typeof image === 'string') return image;
+  return image[locale] || image.es;
+}
+
+/** Every upload path attached to an article (for existence / uniqueness checks). */
+export function articleImagePaths(image: EditorialArticle['image'] | undefined): string[] {
+  if (!image) return [];
+  if (typeof image === 'string') return [image];
+  return [...new Set([image.es, image.en].filter(Boolean))];
+}
 
 export const BLOG_PATH = '/blog/';
 export const NEWS_PATH = '/noticias/';

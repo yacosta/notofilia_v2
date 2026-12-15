@@ -274,7 +274,7 @@ export type ArticleItem = {
   dateEn: string;
   es: string;
   en: string;
-  image?: string;
+  image?: string | { es: string; en: string };
   imageAlt?: { es: string; en: string };
   dek?: { es: string; en: string };
 };

@@ -19,6 +19,52 @@ describe('editorial SEO helpers', () => {
     assert.match(editorialSource, /href: '\/glosario\/notafilia\/'/);
   });
 
+  it('publishes the degradation-grades guide with locale-specific figures', () => {
+    const article = blogArticles.find((item) => item.slug === 'grados-deterioro-billete-colombiano');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'colombian-banknote-degradation-grades');
+    assert.deepEqual(article.image, {
+      es: '/uploads/grados-deterioro-billete-colombiano.jpg',
+      en: '/uploads/degradation-grades-colombian-banknote.jpg',
+    });
+    assert.equal(article.imageWidth, 576);
+    assert.equal(article.imageHeight, 1024);
+    assert.equal(article.imageFit, 'contain');
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length <= 155);
+    assert.ok(article.description.en.length <= 155);
+    assert.ok(article.directAnswer?.es);
+    assert.ok(article.directAnswer?.en);
+    assert.equal(existsSync(new URL('../../public/uploads/grados-deterioro-billete-colombiano.jpg', import.meta.url)), true);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/grados-deterioro-billete-colombiano-card.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/degradation-grades-colombian-banknote.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/degradation-grades-colombian-banknote-card.jpg', import.meta.url)),
+      true,
+    );
+    assert.match(editorialSource, /export function articleImage/);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /UNC/);
+      assert.match(html, /Poor/);
+      assert.match(html, /banrep\.gov\.co/);
+      assert.match(html, /numista\.com\/205124/);
+      assert.match(html, /\/blog\/como-se-valora-un-billete-colombiano\//);
+      assert.match(html, /\/glosario\/pmg-pcgs\//);
+    }
+    assert.match(article.bodyHtml.es, /estimaciones de orientación/);
+    assert.match(article.bodyHtml.en, /orientation estimates/);
+    assert.match(article.caption.es, /no son fichas de la colección/);
+    assert.match(article.caption.en, /not collection records/);
+  });
+
   it('publishes the Calarcá 1952 essay from checked sources and without a price', () => {
     const article = blogArticles.find((item) => item.slug === 'cacique-calarca-trascendencia-numismatica');
     assert.ok(article);
@@ -182,9 +228,15 @@ describe('editorial upload images', () => {
   it('ships a -card sibling for every blog and news upload the index requests', () => {
     for (const article of [...blogArticles, ...newsArticles]) {
       if (!article.image) continue;
-      assertPublicFile(article.image, article.slug);
-      const card = cardSibling(article.image);
-      if (card) assertPublicFile(card, `${article.slug} card`);
+      const paths =
+        typeof article.image === 'string'
+          ? [article.image]
+          : [...new Set([article.image.es, article.image.en].filter(Boolean))];
+      for (const path of paths) {
+        assertPublicFile(path, article.slug);
+        const card = cardSibling(path);
+        if (card) assertPublicFile(card, `${article.slug} card`);
+      }
     }
   });
 
