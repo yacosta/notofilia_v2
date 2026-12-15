@@ -509,6 +509,14 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
     es: 'Curso legal',
     en: 'Legal tender',
   },
+  '/glosario/banknote-book/': {
+    es: 'The Banknote Book (TBB)',
+    en: 'The Banknote Book (TBB)',
+  },
+  '/glosario/banco-emisor/': {
+    es: 'Banco emisor',
+    en: 'Issuing bank',
+  },
   '/coleccion/china/': {
     es: 'China',
     en: 'China',
@@ -699,6 +707,14 @@ const catalogRelatedDeks: Record<string, LocalizedText> = {
   '/glosario/curso-legal/': {
     es: 'El facial que obliga a aceptar la pieza como pago.',
     en: 'The face value that makes the piece acceptable as payment.',
+  },
+  '/glosario/banknote-book/': {
+    es: 'El catálogo de Linzmayer que numera cada tipo con una letra B.',
+    en: 'Linzmayer’s catalog, which numbers each type with a B letter.',
+  },
+  '/glosario/banco-emisor/': {
+    es: 'La autoridad que pone el billete en circulación.',
+    en: 'The authority that puts the note into circulation.',
   },
   '/coleccion/china/': {
     es: 'Del jiaozi al renminbi. No hay un Panda de oro en la vitrina.',
