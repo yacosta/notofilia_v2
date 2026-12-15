@@ -48,6 +48,7 @@ import {
 } from '../data/polimero-mundial';
 import { PUERTO_RICO_PATH } from '../data/puerto-rico';
 import { ECUADOR_PATH } from '../data/ecuador';
+import { MEXICO_PATH } from '../data/mexico';
 import { GUATEMALA_PATH } from '../data/guatemala';
 import { NOTAFILIA_PATH } from '../data/notafilia';
 import { GIORI_TEST_NOTES_PATH } from '../data/giori-test-notes';
@@ -378,6 +379,13 @@ export const megaNav: NavNode[] = [
         en: 'Ecuador',
         href: ECUADOR_PATH,
         flag: 'ec',
+      },
+      {
+        id: 'mexico',
+        es: 'México',
+        en: 'Mexico',
+        href: MEXICO_PATH,
+        flag: 'mx',
       },
       {
         id: 'moneda-prueba-giori',

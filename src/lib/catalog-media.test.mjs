@@ -133,6 +133,7 @@ describe('piece scan alt', () => {
     const catalogOf = (piece) => piece.pick || piece.reference || piece.references || '';
     const { colombiaNotes, notePieces: colombiaNotePieces } = await import('../data/colombia-notes.ts');
     const { ecuadorNotes, notePieces: ecuadorNotePieces } = await import('../data/ecuador.ts');
+    const { mexicoNotes, notePieces: mexicoNotePieces } = await import('../data/mexico.ts');
     const { unitedStatesNotes } = await import('../data/estados-unidos.ts');
     const { chinaNotes } = await import('../data/china.ts');
     const { victoryNotes } = await import('../data/philippines-victory-66.ts');
@@ -150,6 +151,7 @@ describe('piece scan alt', () => {
     const notes = [
       ...colombiaNotes.flatMap((note) => colombiaNotePieces(note)),
       ...ecuadorNotes.flatMap((note) => ecuadorNotePieces(note)),
+      ...mexicoNotes.flatMap((note) => mexicoNotePieces(note)),
       ...unitedStatesNotes.flatMap((note) => [
         note,
         ...(note.examples ?? []).map((example) => ({ ...example, pick: note.pick })),

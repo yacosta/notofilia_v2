@@ -26,6 +26,7 @@ import { pnbNotes } from '../data/philippines-pnb-1916.ts';
 import { puertoRicoNotes } from '../data/puerto-rico.ts';
 import { vegaRedondaTokens } from '../data/vega-redonda.ts';
 import { ecuadorNotes, notePieces as ecuadorNotePieces } from '../data/ecuador.ts';
+import { mexicoNotes, notePieces as mexicoNotePieces } from '../data/mexico.ts';
 
 export type IdentifyKind = 'banknote' | 'coin';
 export type IdentifyFace = 'front' | 'back';
@@ -173,6 +174,22 @@ export function identifyPieceSeeds(): IdentifyPieceSeed[] {
       const hash = piece.id !== note.id ? `#${piece.id}` : '';
       pushSeed(seeds, {
         id: `ec-${piece.id}`,
+        kind: 'banknote',
+        path: `${note.path}${hash}`,
+        pick: piece.pick,
+        title: piece.title,
+        imageFront: piece.images.front,
+        imageBack: piece.images.back,
+        imageComposite: piece.images.composite,
+      });
+    }
+  }
+
+  for (const note of mexicoNotes) {
+    for (const piece of mexicoNotePieces(note)) {
+      const hash = piece.id !== note.id ? `#${piece.id}` : '';
+      pushSeed(seeds, {
+        id: `mx-${piece.id}`,
         kind: 'banknote',
         path: `${note.path}${hash}`,
         pick: piece.pick,

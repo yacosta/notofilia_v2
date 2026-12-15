@@ -1,0 +1,9 @@
+---
+import MexicoNotePage from '../../../../components/catalog/MexicoNotePage.astro';
+import { noteById } from '../../../../data/mexico';
+
+const note = noteById('1-peso-1970-calendario-azteca');
+if (!note) throw new Error('Missing Mexico 1970 1-peso catalog note');
+---
+
+<MexicoNotePage locale="es" note={note} />

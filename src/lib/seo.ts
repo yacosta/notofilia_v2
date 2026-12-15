@@ -2,6 +2,7 @@ import { CHINA_PATH } from '../data/china';
 import { COLOMBIA_PATH } from '../data/colombia';
 import { COLOMBIA_COINAGE_PATH } from '../data/colombia-coinage';
 import { ECUADOR_PATH } from '../data/ecuador';
+import { MEXICO_PATH } from '../data/mexico';
 import { articlePath, blogArticles } from '../data/editorial';
 import { llmsTxt } from './publish-manifest';
 import { USA_PATH } from '../data/estados-unidos';
@@ -184,6 +185,7 @@ export const llmsCountryCatalogues = [
   { href: LIBERIA_COINAGE_PATH, es: 'Liberia (numismática)', en: 'Liberia (numismatics)' },
   { href: FIJI_COINAGE_PATH, es: 'Fiyi (numismática)', en: 'Fiji (numismatics)' },
   { href: ECUADOR_PATH, es: 'Ecuador', en: 'Ecuador' },
+  { href: MEXICO_PATH, es: 'México', en: 'Mexico' },
   { href: GUATEMALA_PATH, es: 'Guatemala', en: 'Guatemala' },
   { href: NETHERLANDS_PATH, es: 'Países Bajos (papel moneda)', en: 'Netherlands (paper money)' },
   { href: NETHERLANDS_COINAGE_PATH, es: 'Países Bajos (numismática)', en: 'Netherlands (numismatics)' },

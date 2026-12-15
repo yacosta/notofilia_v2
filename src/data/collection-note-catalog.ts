@@ -12,6 +12,7 @@ import { victoryNotes, notePath as victoryNotePath } from './philippines-victory
 import { pnbNotes, pnbNotePath } from './philippines-pnb-1916';
 import { puertoRicoNotes, notePath as puertoRicoNotePath } from './puerto-rico';
 import { ecuadorNotes, notePath as ecuadorNotePath, notePieces as ecuadorNotePieces } from './ecuador';
+import { mexicoNotes, notePath as mexicoNotePath, notePieces as mexicoNotePieces } from './mexico';
 import { localizePath, type Locale } from '../lib/locale-paths';
 import {
   type TypeCatalogCountry,
@@ -33,6 +34,7 @@ export const COUNTRY_LABELS: Record<TypeCatalogCountry, LocalizedText> = {
   CA: { es: 'Canadá', en: 'Canada' },
   PR: { es: 'Puerto Rico', en: 'Puerto Rico' },
   EC: { es: 'Ecuador', en: 'Ecuador' },
+  MX: { es: 'México', en: 'Mexico' },
 };
 
 type CollectionSeed = {
@@ -319,6 +321,27 @@ function collectionSeeds(): CollectionSeed[] {
     }
   }
 
+  for (const note of mexicoNotes) {
+    for (const piece of mexicoNotePieces(note)) {
+      const hash = piece.id !== note.id ? `#${piece.id}` : '';
+      seeds.push({
+        id: `mx-${piece.id}`,
+        country: 'MX',
+        href: `${mexicoNotePath(note, 'es')}${hash}`,
+        title: piece.title,
+        dek: piece.lead,
+        pick: piece.pick,
+        serial: piece.serial,
+        issuer: note.kicker,
+        year: yearFromText(piece.printed.es, piece.title.es, note.kicker.es) || '1970',
+        era: 'banco-central',
+        flags: flagsFrom(piece.title.es, note.kicker.es, piece.pick, piece.lead.es),
+        image: piece.images.front,
+        imageAlt: piece.frontCaption,
+      });
+    }
+  }
+
   return seeds;
 }
 
@@ -375,6 +398,7 @@ export const collectionNoteFilters: TypeCatalogFilter[] = [
   'ca',
   'pr',
   'ec',
+  'mx',
   'pending',
   'specimen',
   'remainder',
@@ -430,6 +454,7 @@ export const collectionNoteCatalogCopy = {
       ca: 'Canadá',
       pr: 'Puerto Rico',
       ec: 'Ecuador',
+      mx: 'México',
       pending: 'Sin imagen',
       specimen: 'Especímenes',
       remainder: 'Remainders',
@@ -484,6 +509,7 @@ export const collectionNoteCatalogCopy = {
       ca: 'Canada',
       pr: 'Puerto Rico',
       ec: 'Ecuador',
+      mx: 'Mexico',
       pending: 'No image',
       specimen: 'Specimens',
       remainder: 'Remainders',
