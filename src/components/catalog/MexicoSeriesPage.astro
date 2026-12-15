@@ -1,0 +1,178 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Breadcrumb from '../Breadcrumb.astro';
+import CatalogThumb from './CatalogThumb.astro';
+import { CATALOG_PIECE_GRID } from '../../lib/catalog-grid';
+import { collectionPageJsonLd } from '../../lib/json-ld';
+import { copy, localizePath, type Locale } from '../../lib/site';
+import {
+  chapterHref,
+  mexicoChapters,
+  mexicoNotes,
+  notePath,
+  noteSerialLine,
+  seriesCopy,
+  seriesPath,
+  seriesSources,
+} from '../../data/mexico';
+import { NOTAFILIA_PATH } from '../../data/notafilia';
+import SourceList from './SourceList.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = seriesCopy[locale];
+const pathname = seriesPath(locale);
+const cover = mexicoNotes[0];
+const ogImage = cover?.images.front ?? '';
+const ogImageAlt = cover?.frontCaption[locale] ?? t.title;
+
+const jsonLd = collectionPageJsonLd({
+  locale,
+  pathname,
+  name: t.title,
+  description: t.metaDescription,
+  crumbs: [
+    { name: copy[locale].home, path: '/' },
+    { name: t.parentLink, path: NOTAFILIA_PATH },
+    { name: t.kicker, path: pathname },
+  ],
+});
+---
+
+<Layout title={t.metaTitle} description={t.metaDescription} locale={locale} pathname={pathname} ogImage={ogImage} ogImageAlt={ogImageAlt}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </Fragment>
+  <main id="main-content" tabindex="-1" class="relative w-full bg-bg outline-none">
+    <article class="mx-auto max-w-content px-[var(--page-gutter)] py-16 md:py-24">
+      <Breadcrumb
+        locale={locale}
+        items={[
+          { href: localizePath('/', locale), label: copy[locale].home },
+          { href: localizePath(NOTAFILIA_PATH, locale), label: t.parentLink },
+          { label: t.kicker },
+        ]}
+      />
+
+      <p class="m-0 font-sans text-[14px] font-semibold uppercase tracking-[0.2em] text-gold-light">{t.kicker}</p>
+      <h1
+        id="series-heading"
+        class="mb-0 mt-3 font-display text-[clamp(1.75rem,4.2vw,2.85rem)] font-normal leading-[1.12] text-cream-dim"
+      >
+        {t.title}
+      </h1>
+      <p class="mb-10 mt-6 max-w-[46rem] text-[clamp(19px,2.4vw,23px)] italic leading-[1.5] text-cream-dim">
+        {t.lead}
+      </p>
+
+      <div class="w-full text-[17px]/7 text-cream">
+        {t.intro.map((paragraph) => <p class="mb-5 mt-0 last:mb-0">{paragraph}</p>)}
+      </div>
+
+      <section class="mt-16" aria-labelledby="holdings-heading">
+        <h2 id="holdings-heading" class="mb-3 mt-0 font-display text-[2rem]/10 font-normal text-cream-dim">
+          {t.holdingsTitle}
+        </h2>
+        <p class="mb-8 mt-0 w-full text-[17px]/7 text-muted">{t.holdingsIntro}</p>
+
+        <ol class:list={['m-0', CATALOG_PIECE_GRID]} aria-label={t.holdingsAria}>
+          {
+            mexicoNotes.map((note) => (
+              <li class="min-w-0">
+                <a
+                  href={notePath(note, locale)}
+                  class="group flex h-full min-h-11 flex-col rounded-[6px] border border-line-strong bg-panel p-2 text-inherit no-underline hover:border-gold-light sm:p-4"
+                >
+                  <CatalogThumb
+                    src={note.images.front}
+                    alt={note.frontCaption[locale]}
+                    width={note.images.frontWidth}
+                    height={note.images.frontHeight}
+                    class="mb-3 aspect-[2/1] w-full rounded-[2px] bg-bg object-contain sm:mb-4"
+                  />
+                  <h3 class="mb-2 mt-0 font-display text-[clamp(0.85rem,2.2vw,1.35rem)] leading-tight font-normal text-cream-dim group-hover:text-cream">
+                    {note.title[locale]}
+                  </h3>
+                  <p class="mb-3 mt-0 font-sans text-[12px]/5 text-muted sm:text-[14px]">
+                    {t.pickLabel} {note.pick} · {t.serialLabel} {noteSerialLine(note)}
+                  </p>
+                  <span class="font-sans text-[13px] text-gold-light sm:text-[15px]">{t.viewNote} →</span>
+                </a>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section class="mt-16" aria-labelledby="chapters-heading">
+        <h2 id="chapters-heading" class="mb-8 mt-0 font-display text-[2rem]/10 font-normal text-cream-dim">
+          {copy[locale].investigation}
+        </h2>
+        <ol
+          class="m-0 mb-12 grid list-none grid-cols-2 gap-2 p-0 sm:grid-cols-4 sm:gap-4"
+          aria-label={copy[locale].chaptersByPeriod}
+        >
+          {
+            mexicoChapters.map((chapter) => (
+              <li class="min-w-0">
+                <a
+                  href={chapterHref(chapter.id)}
+                  class="group flex h-full min-h-11 flex-col rounded-[6px] border border-line-strong bg-panel p-2 text-inherit no-underline hover:border-gold-light sm:p-4"
+                >
+                  <div class="mb-3 flex aspect-[3/1] w-full items-center justify-center rounded-[2px] bg-bg sm:mb-4">
+                    <span class="px-1 text-center font-display text-[clamp(0.7rem,1.6vw,1.15rem)] leading-tight text-gold-light">
+                      {chapter.years[locale]}
+                    </span>
+                  </div>
+                  <h3 class="mb-2 mt-0 font-display text-[clamp(0.85rem,2.2vw,1.35rem)] leading-tight font-normal text-cream-dim group-hover:text-cream">
+                    {chapter.title[locale]}
+                  </h3>
+                  <p class="mb-3 mt-0 font-sans text-[12px]/5 text-muted sm:text-[14px]">
+                    {t.eraLabel} · {chapter.years[locale]}
+                  </p>
+                  <span class="font-sans text-[13px] text-gold-light sm:text-[15px]">{t.viewChapter} →</span>
+                </a>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <div class="mt-4 space-y-12">
+        {
+          mexicoChapters.map((chapter) => (
+            <section id={chapter.id} class="scroll-mt-28" aria-labelledby={`${chapter.id}-heading`}>
+              <p class="m-0 font-sans text-[14px] font-semibold uppercase tracking-[0.2em] text-gold-light">
+                {chapter.years[locale]}
+              </p>
+              <h2
+                id={`${chapter.id}-heading`}
+                class="mb-3 mt-2 font-display text-[1.75rem]/9 font-normal text-cream-dim"
+              >
+                {chapter.title[locale]}
+              </h2>
+              <p class="mb-4 mt-0 text-[17px]/7 text-muted">{chapter.lead[locale]}</p>
+              <p class="m-0 text-[17px]/7 text-cream">{chapter.body[locale]}</p>
+            </section>
+          ))
+        }
+      </div>
+
+      <div class="mt-16">
+        <SourceList locale={locale} sources={seriesSources} heading={t.sourcesTitle} />
+      </div>
+
+      <p class="mt-12">
+        <a
+          href={localizePath('/', locale)}
+          class="inline-flex min-h-11 items-center font-sans text-[15px] text-gold-light hover:text-cream"
+        >
+          {copy[locale].backHome}
+        </a>
+      </p>
+    </article>
+  </main>
+</Layout>

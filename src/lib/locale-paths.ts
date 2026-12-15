@@ -464,6 +464,10 @@ export const PATH_PREFIX_PAIRS: PathPair[] = [
     es: '/coleccion/ecuador/100-sucres-1993/',
     en: '/collection/ecuador/100-sucres-1993/',
   },
+  {
+    es: '/coleccion/mexico/1-peso-1970-calendario-azteca/',
+    en: '/collection/mexico/1-peso-1970-calendario-azteca/',
+  },
   { es: '/coleccion/notafilia/catalogo/', en: '/collection/notaphily/catalog/' },
   {
     es: '/coleccion/notafilia/moneda-prueba-giori/',
@@ -981,6 +985,8 @@ export function englishRedirects(): Record<string, string> {
     '/en/coleccion/ecuador/1-sucre-1901/',
     '/en/coleccion/ecuador/100-sucres-1993/',
     '/en/coleccion/ecuador/',
+    '/en/coleccion/mexico/1-peso-1970-calendario-azteca/',
+    '/en/coleccion/mexico/',
     '/en/coleccion/guatemala/',
     '/en/coleccion/lazarettos/',
     '/en/coleccion/numismatica/numismatica-de-los-lazaretos/',

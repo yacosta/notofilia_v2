@@ -62,6 +62,7 @@ import { victoryNotes } from '../data/philippines-victory-66';
 import { pnbNotes } from '../data/philippines-pnb-1916';
 import { puertoRicoNotes } from '../data/puerto-rico';
 import { ecuadorNotes, notePieces as ecuadorNotePieces } from '../data/ecuador';
+import { mexicoNotes, notePieces as mexicoNotePieces } from '../data/mexico';
 import { collections } from './site';
 import { localizePath, type Locale } from './locale-paths';
 import { extractCert, inferPieceFlags, normalizeIdentity, stripHtml } from './search';
@@ -315,6 +316,27 @@ function pieceSeeds(): PieceSeed[] {
       const hash = piece.id !== note.id ? `#${piece.id}` : '';
       seeds.push({
         id: `ec-${piece.id}`,
+        kind: 'banknote',
+        path: `${note.path}${hash}`,
+        pick: piece.pick,
+        serial: piece.serial_display,
+        title: piece.title,
+        dek: piece.lead,
+        kicker: note.kicker,
+        signatures: piece.signatures,
+        grade: piece.grade,
+        description: piece.description,
+        image: piece.images.composite,
+        imageAlt: piece.frontCaption,
+      });
+    }
+  }
+
+  for (const note of mexicoNotes) {
+    for (const piece of mexicoNotePieces(note)) {
+      const hash = piece.id !== note.id ? `#${piece.id}` : '';
+      seeds.push({
+        id: `mx-${piece.id}`,
         kind: 'banknote',
         path: `${note.path}${hash}`,
         pick: piece.pick,
@@ -596,6 +618,7 @@ function countryFromPath(path: string): string {
   if (path.includes('/canada/') || path.includes('/canadá/')) return 'CA';
   if (path.includes('/puerto-rico/')) return 'PR';
   if (path.includes('/ecuador/')) return 'EC';
+  if (path.includes('/mexico/')) return 'MX';
   if (path.includes('/espana/') || path.includes('/spain/')) return 'ES';
   if (path.includes('/paises-bajos') || path.includes('/netherlands/')) return 'NL';
   if (path.includes('/liberia/')) return 'LR';

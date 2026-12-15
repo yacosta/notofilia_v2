@@ -29,6 +29,7 @@ const canadaNotesSource = readFileSync(new URL('../data/canada-polymer.ts', impo
 const malaysiaNotesSource = readFileSync(new URL('../data/malaysia-polymer.ts', import.meta.url), 'utf8');
 const puertoRicoNotesSource = readFileSync(new URL('../data/puerto-rico.ts', import.meta.url), 'utf8');
 const ecuadorNotesSource = readFileSync(new URL('../data/ecuador.ts', import.meta.url), 'utf8');
+const mexicoNotesSource = readFileSync(new URL('../data/mexico.ts', import.meta.url), 'utf8');
 const allNotesCatalogHtml = new URL(
   '../../dist/coleccion/notafilia/catalogo/index.html',
   import.meta.url,
@@ -219,6 +220,7 @@ describe('Collection-wide banknote catalog', () => {
     assert.match(collectionCatalogSource, /malaysiaNotes/);
     assert.match(collectionCatalogSource, /puertoRicoNotes/);
     assert.match(collectionCatalogSource, /ecuadorNotes/);
+    assert.match(collectionCatalogSource, /mexicoNotes/);
     assert.match(collectionCatalogSource, /inCollection: true/);
     assert.doesNotMatch(collectionCatalogSource, /parseHeritageLots/);
     assert.doesNotMatch(collectionCatalogSource, /\b(price|precio|realized):/i);
@@ -239,9 +241,10 @@ describe('Collection-wide banknote catalog', () => {
     const malaysiaNotes = (extractExportArrayBlock(malaysiaNotesSource, 'malaysiaNotes').match(/^    serial: '/gm) || []).length;
     const puertoRicoNotes = (extractExportArrayBlock(puertoRicoNotesSource, 'puertoRicoNotes').match(/^    serial: '/gm) || []).length;
     const ecuadorNotes = (extractExportArrayBlock(ecuadorNotesSource, 'ecuadorNotes').match(/^    serial: '/gm) || []).length;
+    const mexicoNotes = (extractExportArrayBlock(mexicoNotesSource, 'mexicoNotes').match(/^    serial: '/gm) || []).length;
 
     assert.equal(colombiaPieces.length, 52);
-    assert.equal(usaNotes, 63);
+    assert.equal(usaNotes, 64);
     assert.equal(usaExamples, 2);
     assert.equal(mpcNotes, 4);
     assert.equal(mpcProgramNotes, 1);
@@ -263,6 +266,9 @@ describe('Collection-wide banknote catalog', () => {
     assert.match(ecuadorNotesSource, /serial: 'K117574'/);
     assert.match(ecuadorNotesSource, /serial: 'WF00000002'/);
     assert.match(ecuadorNotesSource, /serial: 'WF00000003'/);
+    const mexicoHoldings = 1;
+    assert.equal(mexicoNotes, 1);
+    assert.match(mexicoNotesSource, /serial: 'K000825'/);
 
     if (!existsSync(allNotesCatalogHtml)) return;
 
@@ -293,6 +299,9 @@ describe('Collection-wide banknote catalog', () => {
     if (byCountry.EC) {
       assert.equal(byCountry.EC, ecuadorHoldings);
     }
+    if (byCountry.MX) {
+      assert.equal(byCountry.MX, mexicoHoldings);
+    }
     assert.equal(
       documents.length,
       colombiaPieces.length +
@@ -305,8 +314,9 @@ describe('Collection-wide banknote catalog', () => {
         (byCountry.MY || 0) +
         (byCountry.PR || 0) +
         (byCountry.EC || 0) +
+        (byCountry.MX || 0) +
         5,
-      'includes Philippines PNB and victory notes, Puerto Rico, and polymer holdings',
+      'includes Philippines PNB and victory notes, Puerto Rico, Mexico, and polymer holdings',
     );
   });
 });
