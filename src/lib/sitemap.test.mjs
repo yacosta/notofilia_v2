@@ -17,7 +17,7 @@ describe('plain-text sitemap', () => {
     assert.match(textSitemap, /sitemapTxt/);
     assert.match(textSitemap, /text\/plain; charset=utf-8/);
     assert.match(robots, /Sitemap: https:\/\/notofilia\.com\/sitemap\.txt/);
-    assert.match(robots, /Spanish \(x-default\) is first/);
+    assert.match(robots, /\/buscar\/ and \/en\/search\/ stay crawlable/);
   });
 });
 

@@ -49,10 +49,10 @@ import { copy } from '../i18n/copy';
 import { localizePath } from './locale-paths';
 import { footerLinksFromNav, megaNav } from './mega-nav';
 import { SITE_URL } from './site-url';
-import { collections, dedicatedCatalogPaths, statsLine, stubPages } from './site';
+import { collections, collectionStats, dedicatedCatalogPaths, stubPages } from './site';
 
-/** Newest articles listed under Recent news. The rest stay in the sitemap only. */
-export const RECENT_NEWS_LIMIT = 15;
+/** Newest articles listed under Optional. The rest stay in the sitemap and llms-full only. */
+export const RECENT_NEWS_LIMIT = 5;
 
 const MACHINE_READABLE = new Set(['/sitemap.xml', '/sitemap.txt', '/api/catalogue-summary.json', '/llms.txt', '/llms-full.txt']);
 
@@ -296,7 +296,9 @@ function sectionOf(esPath: string): LlmsSection | 'piece' | 'skip' {
   if (esPath === '/') return 'about';
   if (esPath === '/noticias/') return 'news-index';
   if (esPath === '/blog/' || esPath.startsWith('/blog/')) return 'guides';
-  if (esPath === '/glosario/' || esPath.startsWith('/glosario/')) return 'glossary';
+  // Individual glossary terms live in llms-full.txt only.
+  if (esPath === '/glosario/') return 'glossary';
+  if (esPath.startsWith('/glosario/')) return 'skip';
   if (esPath === '/herramientas/numeracion-especial/' || esPath === '/identificar/billetes-falsos/') return 'tools';
   if (
     esPath === '/acerca-de/' ||
@@ -401,50 +403,62 @@ export function llmsRequiredPaths(): string[] {
   return [...paths];
 }
 
-function entryLine(entry: LlmsEntry): string {
-  const esUrl = `${SITE_URL}${entry.esPath}`;
-  const enUrl = `${SITE_URL}${entry.enPath}`;
-  const when = entry.published ? ` ${entry.published}.` : '';
-  return `- [${mdLabel(entry.esTitle)}](${esUrl}): [${mdLabel(entry.enTitle)}](${enUrl})${when} ${oneLine(entry.esDesc)} English: ${oneLine(entry.enDesc)}`;
+function sameDescAsTitle(entry: LlmsEntry): boolean {
+  const desc = oneLine(entry.enDesc).toLowerCase();
+  if (!desc) return true;
+  return desc === entry.enTitle.toLowerCase() || desc === entry.esTitle.toLowerCase();
 }
 
-function sectionBlock(heading: string, entries: LlmsEntry[], lead?: string): string {
-  const lines = entries.map(entryLine);
+/** English title first; Spanish twin in parentheses. Drop desc when it only repeats the title. */
+function entryLine(entry: LlmsEntry, linksOnly = false): string {
+  const esUrl = `${SITE_URL}${entry.esPath}`;
+  const enUrl = `${SITE_URL}${entry.enPath}`;
+  const pair = `- [${mdLabel(entry.enTitle)}](${enUrl}) ([ES: ${mdLabel(entry.esTitle)}](${esUrl}))`;
+  if (linksOnly || sameDescAsTitle(entry)) return pair;
+  return `${pair}: ${oneLine(entry.enDesc)}`;
+}
+
+function sectionBlock(heading: string, entries: LlmsEntry[], lead?: string, linksOnly = false): string {
+  const lines = entries.map((entry) => entryLine(entry, linksOnly));
   const intro = lead ? `${lead}\n\n` : '';
   return `## ${heading}\n\n${intro}${lines.join('\n')}`;
 }
 
 /**
- * Curated llms.txt. The news block is the newest 15 articles from news-articles.json.
- * Individual catalogue items, search, and 404 stay out. Full URL list: /sitemap.txt.
+ * Curated llms.txt (llmstxt.org). Individual catalogue items, glossary terms,
+ * search, and 404 stay out. Full glossary and guide answers: /llms-full.txt.
+ * Full URL list: /sitemap.txt.
  */
 export function llmsTxt(): string {
   const entries = llmsEntries();
   const of = (section: LlmsSection) => entries.filter((entry) => entry.section === section);
-  const stats = [
-    `- Colección Virtual: ${statsLine('es')}`,
-    `- Virtual Collection: ${statsLine('en')}`,
-  ];
-  const about = [stats.join('\n'), of('about').map(entryLine).join('\n')].filter(Boolean).join('\n');
+  const stats = collectionStats();
+  const editorial = [...of('about'), ...of('editorial')];
+  const optionalNews = [...of('news-index'), ...of('news')];
   const sections = [
-    `## About\n\n${about}`,
-    sectionBlock('Collection hubs', of('hubs')),
+    sectionBlock('Collection', of('hubs')),
     sectionBlock('Guides', of('guides')),
-    sectionBlock('Glossary', of('glossary')),
-    sectionBlock('Tools', of('tools')),
-    sectionBlock('Editorial/About/Contact', of('editorial')),
-    `## Machine-readable data\n\n- [Sitemap XML](${SITE_URL}/sitemap.xml): [Sitemap TXT](${SITE_URL}/sitemap.txt) Lista completa de URLs públicas, con hreflang es, en y x-default. English: Full public URL list, with es, en, and x-default hreflang.\n- [Resumen del catálogo](${SITE_URL}/api/catalogue-summary.json): [Catalogue summary](${SITE_URL}/api/catalogue-summary.json) Fichas: título, país, año y códigos de catálogo. Sin seriales privados ni precios. English: Records: title, country, year, and catalogue codes. No private serials and no prices.`,
+    sectionBlock('Tools and identification', of('tools')),
+    sectionBlock('Editorial and about', editorial),
     sectionBlock(
-      'Recent news',
-      [...of('news-index'), ...of('news')],
-      `The latest ${RECENT_NEWS_LIMIT} articles, newest first. Each summary is that article's description field. Spanish URLs are canonical.`,
+      'Glossary',
+      of('glossary'),
+      'Individual glossary terms are listed in llms-full.txt.',
     ),
+    `## Optional\n\n${optionalNews.map((entry) => entryLine(entry, true)).join('\n')}\n- [Catalogue summary](${SITE_URL}/api/catalogue-summary.json): Records with title, country, year and catalogue codes. No serials, no prices.`,
   ];
 
   return `# Notofilia
 
-> Colección privada y catálogo bilingüe de billetes y monedas históricos, fundado por Yezid Acosta. Nada está a la venta. Spanish is the default locale; English lives under /en/. The full URL list is https://notofilia.com/sitemap.txt.
-> English: A private bilingual catalogue of historic banknotes and coins, founded by Yezid Acosta. Nothing is for sale. Spanish URLs are canonical (x-default). English pages live under /en/.
+> Private bilingual catalogue of historic banknotes and coins founded by Yezid Acosta: ${stats.banknotes} banknotes, ${stats.coins} coins, ${stats.countries} countries, ${stats.catalog} entries. Nothing for sale. No market prices or authentication opinions. Strong focus on Colombia and Latin America.
+
+Spanish is the default and canonical (x-default) locale. Every page has an English twin under /en/. Each entry below lists the English URL first, with the Spanish URL in parentheses. When citing, use the page's own URL and name Notofilia as the source.
+
+- [Full catalogue for LLMs](${SITE_URL}/llms-full.txt): Guide answers, glossary definitions, and the curated index below.
+- [Sitemap XML](${SITE_URL}/sitemap.xml): Public HTML URLs with hreflang es, en, and x-default.
+- [Sitemap TXT](${SITE_URL}/sitemap.txt): Plain-text URL list for crawlers that do not parse XML.
+- [Spanish RSS feed](${SITE_URL}/feed.xml): Latest Spanish guides and news.
+- [English RSS feed](${SITE_URL}/en/feed.xml): Latest English guides and news.
 
 ${sections.join('\n\n')}
 `;

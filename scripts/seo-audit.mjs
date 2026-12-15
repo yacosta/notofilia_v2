@@ -395,8 +395,12 @@ for (const name of ['llms.txt', 'llms-full.txt']) {
 }
 
 const llms = await readFile(join(DIST, 'llms.txt'), 'utf8');
-const newsHeading = llms.split('## Recent news')[1] ?? '';
-if (!newsHeading) fail('llms.txt is missing the Recent news section');
+const optionalHeading = llms.split('## Optional')[1] ?? '';
+if (!optionalHeading) fail('llms.txt is missing the Optional section');
+if (!hasLinkedUrl(llms, `${siteUrl}/llms-full.txt`)) fail('llms.txt missing /llms-full.txt');
+if (!hasLinkedUrl(llms, `${siteUrl}/api/catalogue-summary.json`)) {
+  fail('llms.txt missing /api/catalogue-summary.json');
+}
 for (const path of manifest.llmsRequiredPaths()) {
   if (!hasLinkedUrl(llms, `${siteUrl}${path}`)) fail(`llms.txt missing ${path}`);
 }
@@ -406,29 +410,33 @@ for (const path of manifest.cataloguePiecePaths()) {
 const newest = manifest.recentNewsArticles();
 const ranked = manifest.newsByPublished();
 const newsEntries = manifest.llmsEntries().filter((entry) => entry.section === 'news');
-if (newest.length !== 15) fail(`recent news count is ${newest.length}, expected 15`);
-if (newsEntries.length !== newest.length) fail(`llms Recent news lists ${newsEntries.length} articles`);
-const articleLines = newsHeading
+if (newest.length !== 5) fail(`recent news count is ${newest.length}, expected 5`);
+if (newsEntries.length !== newest.length) fail(`llms Optional lists ${newsEntries.length} news articles`);
+const articleLines = optionalHeading
   .split('\n')
   .filter((line) => line.startsWith('- ['))
-  .filter((line) => !line.includes(`(${siteUrl}/noticias/)`) && !line.includes(`(${siteUrl}/en/news/)`));
+  .filter(
+    (line) =>
+      !line.includes(`(${siteUrl}/noticias/)`) &&
+      !line.includes(`(${siteUrl}/en/news/)`) &&
+      !line.includes('/api/catalogue-summary.json'),
+  );
 newsEntries.forEach((entry, index) => {
   const article = newest[index];
   const line = articleLines[index] ?? '';
   if (entry.published !== article.published || entry.esPath !== `/noticias/${article.slug}/`) {
-    fail(`Recent news item ${index + 1} is not ${article.slug}`);
+    fail(`Optional news item ${index + 1} is not ${article.slug}`);
   }
   if (!line.includes(`(${siteUrl}${entry.esPath})`) || !line.includes(`(${siteUrl}${entry.enPath})`)) {
-    fail(`Recent news item ${article.slug} is missing an ES or EN URL`);
+    fail(`Optional news item ${article.slug} is missing an ES or EN URL`);
   }
-  if (!line.includes(article.published)) fail(`Recent news item ${article.slug} is missing ${article.published}`);
   if (index > 0 && article.published.localeCompare(newest[index - 1].published) > 0) {
-    fail(`Recent news item ${article.slug} is newer than the item above it`);
+    fail(`Optional news item ${article.slug} is newer than the item above it`);
   }
 });
-const dropped = ranked[15];
-if (dropped && newsHeading.includes(`(${siteUrl}/noticias/${dropped.slug}/)`)) {
-  fail(`Recent news still lists ${dropped.slug}, which is older than the newest 15`);
+const dropped = ranked[5];
+if (dropped && optionalHeading.includes(`(${siteUrl}/noticias/${dropped.slug}/)`)) {
+  fail(`Optional still lists ${dropped.slug}, which is older than the newest 5`);
 }
 for (const path of sitemapPaths) {
   if (redirects.has(path)) fail(`sitemap links to a redirect: ${path}`);

@@ -120,7 +120,9 @@ export default {
     if (url.pathname.replace(/\/$/, '') === CONSENT_API_PATH) {
       return secure(await handleConsentRequest(request, env));
     }
-    if (url.pathname.startsWith('/api/')) {
+    // Only the comments API is dynamic. Static helpers such as
+    // /api/catalogue-summary.json must fall through to ASSETS.
+    if (COMMENTS_API_PATTERN.test(url.pathname)) {
       return secure(await handleCommentsRequest(request, env));
     }
 
@@ -155,6 +157,24 @@ export default {
         status: 404,
         statusText: 'Not Found',
         headers: notFound.headers,
+      });
+    }
+    // The 404 page files exist as assets, so a direct /404 hit would be 200.
+    // Force HTTP 404 when those paths are requested explicitly.
+    const errorPage =
+      url.pathname === '/404' ||
+      url.pathname === '/404/' ||
+      url.pathname === '/404.html' ||
+      url.pathname === '/en/404' ||
+      url.pathname === '/en/404/' ||
+      url.pathname === '/en/404.html';
+    if (errorPage && asset.status === 200) {
+      const headers = new Headers(asset.headers);
+      headers.set('X-Robots-Tag', 'noindex');
+      asset = new Response(asset.body, {
+        status: 404,
+        statusText: 'Not Found',
+        headers,
       });
     }
     return secure(asset);

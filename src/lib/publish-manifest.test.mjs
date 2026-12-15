@@ -21,36 +21,35 @@ after(async () => {
 });
 
 describe('llms.txt and sitemap share one page list', () => {
-  it('keeps the newest 15 news articles and drops the next one', () => {
+  it('keeps the newest 5 news articles and drops the next one', () => {
     const ranked = manifest.newsByPublished();
     const recent = manifest.recentNewsArticles();
-    assert.equal(recent.length, 15);
+    assert.equal(recent.length, 5);
     assert.deepEqual(
       recent.map((article) => article.slug),
-      ranked.slice(0, 15).map((article) => article.slug),
+      ranked.slice(0, 5).map((article) => article.slug),
     );
     const llms = manifest.llmsTxt();
-    const section = llms.split('## Recent news')[1];
+    const section = llms.split('## Optional')[1];
     assert.ok(section);
     const entries = manifest.llmsEntries().filter((entry) => entry.section === 'news');
-    assert.equal(entries.length, 15);
-    entries.forEach((entry, index) => {
-      assert.equal(entry.published, recent[index].published);
+    assert.equal(entries.length, 5);
+    entries.forEach((entry) => {
       assert.ok(section.includes(`(${SITE}${entry.esPath})`));
       assert.ok(section.includes(`(${SITE}${entry.enPath})`));
-      assert.ok(section.includes(entry.published));
     });
-    const dropped = ranked[15];
+    const dropped = ranked[5];
     assert.ok(dropped);
     assert.equal(section.includes(`(${SITE}/noticias/${dropped.slug}/)`), false);
-    assert.match(llms, /Colección Virtual:/);
-    assert.match(llms, /Virtual Collection:/);
-    assert.match(llms, /## Collection hubs/);
-    assert.match(llms, /## Machine-readable data/);
-    assert.match(llms, /Spanish URLs are canonical/);
+    assert.match(llms, /## Collection/);
+    assert.match(llms, /## Optional/);
+    assert.match(llms, /llms-full\.txt/);
+    assert.match(llms, /api\/catalogue-summary\.json/);
+    assert.match(llms, /Spanish is the default and canonical/);
+    assert.match(llms, /Nothing for sale/);
   });
 
-  it('lists guides and glossary pages, and leaves catalogue pieces to the sitemap', () => {
+  it('lists guides and the glossary hub, and leaves terms and pieces to other files', () => {
     const llms = manifest.llmsTxt();
     const sitemap = manifest.sitemapXml();
     const piece = manifest.cataloguePiecePaths().find((path) => path.startsWith('/coleccion/colombia/'));
@@ -61,10 +60,13 @@ describe('llms.txt and sitemap share one page list', () => {
     assert.match(sitemap, /hreflang="en"/);
     assert.match(sitemap, /hreflang="x-default"/);
     assert.doesNotMatch(manifest.sitemapTxt(), /\/buscar\//);
-    assert.match(llms, /\/blog\/mejores-empresas-certificacion-monedas-billetes\//);
-    assert.match(llms, /\/glosario\/notafilia\//);
+    assert.match(llms, /\/en\/blog\/best-coin-and-banknote-grading-companies\//);
+    assert.match(llms, /\/en\/glossary\//);
+    assert.doesNotMatch(llms, /\/glosario\/notafilia\//);
+    assert.doesNotMatch(llms, /\/en\/glossary\/notaphily\//);
     for (const path of ['/acerca-de/', '/editorial/', '/contacto/', '/herramientas/numeracion-especial/', '/coleccion/']) {
       assert.equal(manifest.llmsRequiredPaths().includes(path), true, path);
     }
+    assert.equal(manifest.llmsRequiredPaths().includes('/glosario/notafilia/'), false);
   });
 });
