@@ -12,6 +12,7 @@ import {
   WWII_RS_EXPERIMENTAL_NOTE_IDS,
   WWII_S_EXPERIMENTAL_NOTE_ID,
   WWII_YELLOW_SEAL_CC_NOTE_ID,
+  WWII_YELLOW_SEAL_10_STAR_NOTE_ID,
   WWII_YELLOW_SEAL_NOTE_ID,
   wwiiEmergencyCopy,
   wwiiEmergencyDedicatedSlugs,
@@ -139,6 +140,8 @@ describe('WWII emergency banknotes series page', () => {
     assert.match(bodyEs, /L86654132A/);
     assert.match(bodyEs, /B52497547C/);
     assert.match(bodyEn, /B52497547C/);
+    assert.match(bodyEs, /★01160539A/);
+    assert.match(bodyEn, /★01160539A/);
     assert.match(wwiiEmergencyCopy.es.holdingsValue, /B52497547C/);
     assert.match(wwiiEmergencyCopy.en.holdingsValue, /B52497547C/);
     assert.doesNotMatch(bodyEs, /\$\d/);
@@ -196,6 +199,7 @@ describe('WWII emergency banknotes series page', () => {
     assert.deepEqual([...WWII_NORTH_AFRICA_NOTE_IDS], [
       WWII_YELLOW_SEAL_NOTE_ID,
       WWII_YELLOW_SEAL_CC_NOTE_ID,
+      WWII_YELLOW_SEAL_10_STAR_NOTE_ID,
     ]);
     assert.deepEqual([...WWII_RS_EXPERIMENTAL_NOTE_IDS], [
       WWII_R_EXPERIMENTAL_NOTE_ID,

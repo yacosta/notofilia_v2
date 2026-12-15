@@ -375,6 +375,10 @@ describe('locale path mapping', () => {
       '/en/collection/united-states/1-dollar-silver-certificate-1935a/',
     );
     assert.equal(
+      localizePath('/coleccion/estados-unidos/10-dolares-sello-amarillo-1934a-estrella/', 'en'),
+      '/en/collection/united-states/10-dollars-yellow-seal-1934a-star/',
+    );
+    assert.equal(
       localizePath('/coleccion/estados-unidos/1-dolar-certificado-plata-1935c-estrella/', 'en'),
       '/en/collection/united-states/1-dollar-silver-certificate-1935c-star/',
     );

@@ -85,9 +85,9 @@ describe('US Confederate T-68 $10 serial 83148', () => {
     assert.equal(milestones[0]?.holdingId, 'fj-2018-1-dollar-coca-cola-4417680-048');
     assert.match(milestones[0]?.href ?? '', /1-dolar-2018-tapa-coca-cola/);
     assert.match(milestones[0]?.image ?? '', /fiji-2018-dollar-coca-cola-bottle-cap/);
-    assert.equal(additions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-4417680-048');
+    assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
     assert.equal(additions.at(-1)?.kind, 'coin');
-    assert.equal(catalogAdditions.at(-1)?.id, 'fj-2018-1-dollar-coca-cola-km705');
+    assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
     assert.equal(
       additions.filter((row) => row.id === 'us-csa-1864-10-83148').length,
       1,

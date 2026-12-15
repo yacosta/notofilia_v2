@@ -19,6 +19,11 @@ type PathPair = {
 /** Longest-prefix pairs. Trailing slashes required. */
 export const PATH_PREFIX_PAIRS: PathPair[] = [
   {
+    es: '/coleccion/estados-unidos/10-dolares-sello-amarillo-1934a-estrella/',
+    en: '/collection/united-states/10-dollars-yellow-seal-1934a-star/',
+    aliases: ['/coleccion/united-states/10-dollars-yellow-seal-1934a-star/'],
+  },
+  {
     es: '/coleccion/estados-unidos/1-dolar-sello-amarillo-1935a-c78095129c/',
     en: '/collection/united-states/1-dollar-yellow-seal-1935a-c78095129c/',
     aliases: ['/coleccion/united-states/1-dollar-yellow-seal-1935a-c78095129c/'],
@@ -739,6 +744,8 @@ export function englishRedirects(): Record<string, string> {
   };
 
   const legacyEnglishPrefixes = [
+    '/en/coleccion/estados-unidos/10-dolares-sello-amarillo-1934a-estrella/',
+    '/en/coleccion/united-states/10-dollars-yellow-seal-1934a-star/',
     '/en/coleccion/estados-unidos/1-dolar-sello-amarillo-1935a-c78095129c/',
     '/en/coleccion/united-states/1-dollar-yellow-seal-1935a-c78095129c/',
     '/en/coleccion/estados-unidos/1-dolar-experimental-r-1935a/',

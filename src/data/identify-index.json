@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T04:13:10.286Z",
+  "generatedAt": "2026-12-15T21:58:04.018Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -6098,6 +6098,45 @@
       "title": {
         "es": "1 dólar · Sello amarillo C–C · Serie 1935 A",
         "en": "$1 · Yellow seal C–C · Series 1935 A"
+      }
+    },
+    {
+      "pieceId": "10-dolares-sello-amarillo-1934a-estrella",
+      "face": "front",
+      "hash": "e4ccaab26bcab659",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/10-dolares-sello-amarillo-1934a-estrella/",
+      "pick": "Fr. 2309★",
+      "image": "/images/catalog/united-states/united-states-treasury-10-dollars-series-1934a-silver-certificate-north-africa-star-01160539a-composite.jpg",
+      "title": {
+        "es": "10 dólares · Sello amarillo · Estrella · 1934 A",
+        "en": "$10 · Yellow seal · Star · Series 1934 A"
+      }
+    },
+    {
+      "pieceId": "10-dolares-sello-amarillo-1934a-estrella",
+      "face": "front",
+      "hash": "7196caaaaaccea48",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/10-dolares-sello-amarillo-1934a-estrella/",
+      "pick": "Fr. 2309★",
+      "image": "/images/catalog/united-states/united-states-treasury-10-dollars-series-1934a-silver-certificate-north-africa-star-01160539a-front.jpg",
+      "title": {
+        "es": "10 dólares · Sello amarillo · Estrella · 1934 A",
+        "en": "$10 · Yellow seal · Star · Series 1934 A"
+      }
+    },
+    {
+      "pieceId": "10-dolares-sello-amarillo-1934a-estrella",
+      "face": "back",
+      "hash": "f255cc9ea69acdf2",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/10-dolares-sello-amarillo-1934a-estrella/",
+      "pick": "Fr. 2309★",
+      "image": "/images/catalog/united-states/united-states-treasury-10-dollars-series-1934a-silver-certificate-north-africa-star-01160539a-back.jpg",
+      "title": {
+        "es": "10 dólares · Sello amarillo · Estrella · 1934 A",
+        "en": "$10 · Yellow seal · Star · Series 1934 A"
       }
     },
     {
