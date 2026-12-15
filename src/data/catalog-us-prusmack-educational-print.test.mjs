@@ -95,15 +95,18 @@ describe('Tim Prusmack Educational $1 print, 12/250', () => {
     ].join('\n');
     assert.doesNotMatch(prose, /USD|euros?|precio|hammer|realized|estimate/i);
     assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
-    assert.equal(additions.at(-1)?.kind, 'coin');
+    assert.equal(additions.at(-1)?.kind, 'banknote');
     assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
     assert.equal(additions.filter((row) => row.id === 'us-prusmack-educational-1-dolar-1896-12-250').length, 1);
     assert.equal(additions.filter((row) => row.id === 'co-1980-10-pesos-oro-00000100').length, 1);
     const { milestones, catalogPieceForHolding } = await import('../lib/milestones.ts');
     const { collectionNoteSeeds } = await import('./collection-note-catalog.ts');
-    assert.equal(milestones[0]?.holdingId, 'fj-2018-1-dollar-coca-cola-4417680-048');
-    assert.match(milestones[0]?.href ?? '', /1-dolar-2018-tapa-coca-cola/);
-    assert.match(milestones[0]?.image ?? '', /fiji-2018-dollar-coca-cola-bottle-cap/);
+    assert.equal(milestones[0]?.holdingId, 'us-sc-1934a-yellow-seal-star-01160539a');
+    assert.match(milestones[0]?.href ?? '', /10-dolares-sello-amarillo-1934a-estrella/);
+    assert.match(
+      milestones[0]?.image ?? '',
+      /united-states-treasury-10-dollars-series-1934a-silver-certificate-north-africa-star-01160539a/,
+    );
     assert.equal(
       milestones.some((row) => row.holdingId === 'us-prusmack-educational-1-dolar-1896-12-250'),
       false,
