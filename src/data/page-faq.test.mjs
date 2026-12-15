@@ -3,8 +3,9 @@ import { describe, it } from 'node:test';
 import { guideFaqs, localizeFaq, seriesFaqs } from './page-faq.ts';
 
 describe('FAQ copy for guides and country pages', () => {
-  it('covers the four featured guides with question-form bilingual answers', () => {
+  it('covers featured guides with question-form bilingual answers', () => {
     const slugs = [
+      'grados-deterioro-billete-colombiano',
       'mejores-empresas-certificacion-monedas-billetes',
       'mylar-si-plastico-no-como-guardar-billetes',
       'tres-imprentas-misterio-pie-imprenta-billetes-colombianos',

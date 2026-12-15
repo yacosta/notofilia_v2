@@ -9,8 +9,40 @@ export function localizeFaq(items: readonly FaqItem[], locale: Locale): { questi
   return items.map((item) => ({ question: item.question[locale], answer: item.answer[locale] }));
 }
 
-/** Four most-visited collector guides (homepage featured + grading/Mylar pair). */
+/** Collector guides with visible FAQ markup (homepage featured + grading/Mylar pair). */
 export const guideFaqs: Record<string, FaqItem[]> = {
+  'grados-deterioro-billete-colombiano': [
+    {
+      question: {
+        es: '¿Qué es el grado de conservación de un billete?',
+        en: 'What is a banknote’s conservation grade?',
+      },
+      answer: {
+        es: 'Es la descripción estandarizada del estado físico del papel: dobleces, esquinas, limpieza, tintas y reparaciones. Las casas como PMG y PCGS lo expresan en una escala de 70 puntos; los catálogos usan siglas como UNC, EF, VF, F, VG y Poor.',
+        en: 'It is the standardized description of the paper’s physical state: folds, corners, cleanliness, inks, and repairs. Services such as PMG and PCGS express it on a 70-point scale; catalogues use abbreviations such as UNC, EF, VF, F, VG, and Poor.',
+      },
+    },
+    {
+      question: {
+        es: '¿Por qué un billete UNC vale más que uno usado?',
+        en: 'Why is an UNC note worth more than a used one?',
+      },
+      answer: {
+        es: 'Porque casi todos los billetes modernos circulan y se desgastan; los que se conservan sin dobleces son pocos. Esa rareza de condición, y el hecho de que el deterioro es irreversible, concentra la demanda en los grados altos.',
+        en: 'Because almost all modern notes circulate and wear; those kept without folds are few. That condition rarity, and the fact that wear is irreversible, concentrates demand at the high grades.',
+      },
+    },
+    {
+      question: {
+        es: '¿Los precios de la tabla son una tasación?',
+        en: 'Are the table prices an appraisal?',
+      },
+      answer: {
+        es: 'No. Son estimaciones de orientación a partir de anuncios y referencias públicas. El valor real lo fija lo que un comprador pague el día de la venta; Notofilia no vende billetes ni publica listas oficiales de precios.',
+        en: 'No. They are orientation estimates from listings and public references. Real value is what a buyer pays on the day of the sale; Notofilia does not sell notes or publish official price lists.',
+      },
+    },
+  ],
   'mejores-empresas-certificacion-monedas-billetes': [
     {
       question: {
