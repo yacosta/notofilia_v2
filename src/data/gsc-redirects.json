@@ -3,17 +3,17 @@
   "csv": "docs/seo/gsc-404-2026-09.csv",
   "counts": {
     "gone": 16,
-    "existing": 1611,
-    "legacy-dc": 66,
-    "manual": 53,
+    "existing": 1719,
+    "legacy-dc": 64,
+    "manual": 57,
     "last-slug": 8,
     "category-hub": 26,
-    "hub-fallback": 111,
+    "hub-fallback": 109,
     "fuzzy": 4,
     "exists": 11,
     "last-slug-hreflang": 2
   },
-  "fuzzyOrHubPercent": 6.06,
+  "fuzzyOrHubPercent": 5.64,
   "redirects": {
     "/2014/01/26/royal-silver-acuna-monedas-conmemorativas-de-exportacion/": {
       "target": "",
@@ -576,24 +576,24 @@
       "rule": "legacy-dc"
     },
     "/billete-nueva-jersey-6-chelines-1776-colonial.dc": {
-      "target": "/coleccion/estados-unidos/",
+      "target": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
       "status": 301,
-      "rule": "legacy-dc"
+      "rule": "manual"
     },
     "/billete-nueva-jersey-6-chelines-1776-colonial.dc/": {
-      "target": "/coleccion/estados-unidos/",
+      "target": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
       "status": 301,
-      "rule": "legacy-dc"
+      "rule": "manual"
     },
     "/billete-nueva-jersey-6-chelines-1776-colonial.dc.html": {
-      "target": "/coleccion/estados-unidos/",
+      "target": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
       "status": 301,
-      "rule": "legacy-dc"
+      "rule": "manual"
     },
     "/billete-nueva-jersey-6-chelines-1776-colonial.dc.html/": {
-      "target": "/coleccion/estados-unidos/",
+      "target": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
       "status": 301,
-      "rule": "legacy-dc"
+      "rule": "manual"
     },
     "/billete-plata-1-dolar-norte-africa-1935a.dc": {
       "target": "/coleccion/estados-unidos/",
@@ -1396,14 +1396,14 @@
       "rule": "last-slug"
     },
     "/coleccion/moneda-colonial/nueva-jersey-6-chelines-1776/": {
-      "target": "/coleccion/estados-unidos/",
+      "target": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
       "status": 301,
-      "rule": "hub-fallback"
+      "rule": "manual"
     },
     "/coleccion/moneda-colonial/nueva-jersey-6-chelines-1776": {
-      "target": "/coleccion/estados-unidos/",
+      "target": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
       "status": 301,
-      "rule": "hub-fallback"
+      "rule": "manual"
     },
     "/coleccion/moneda-colonial/perfil-andrew-jackson/": {
       "target": "/coleccion/estados-unidos/",
@@ -2182,6 +2182,16 @@
     },
     "/en/coleccion/colombia-numismatica/1-escudo-popayan-1795-p-jf": {
       "target": "/en/collection/colombia-numismatics/1-escudo-popayan-1795-p-jf/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf/": {
+      "target": "/en/collection/colombia-numismatics/1-escudo-popayan-1797-p-jf/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/colombia-numismatica/1-escudo-popayan-1797-p-jf": {
+      "target": "/en/collection/colombia-numismatics/1-escudo-popayan-1797-p-jf/",
       "status": 301,
       "rule": "existing"
     },
@@ -3555,6 +3565,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/estados-unidos/10-centavos-fraccional-1874/": {
+      "target": "/en/collection/united-states/10-cents-fractional-currency-1874/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/10-centavos-fraccional-1874": {
+      "target": "/en/collection/united-states/10-cents-fractional-currency-1874/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/estados-unidos/10-dolares-confederados-1864/": {
       "target": "/en/collection/united-states/10-dollars-confederate-1864/",
       "status": 301,
@@ -3655,6 +3675,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/estados-unidos/15-centavos-fraccional-1869/": {
+      "target": "/en/collection/united-states/15-cents-fractional-currency-1869/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/15-centavos-fraccional-1869": {
+      "target": "/en/collection/united-states/15-cents-fractional-currency-1869/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/estados-unidos/2-chelines-6-peniques-pensilvania-1773/": {
       "target": "/en/collection/united-states/2-shillings-6-pence-pennsylvania-1773/",
       "status": 301,
@@ -3672,6 +3702,16 @@
     },
     "/en/coleccion/estados-unidos/2-dolares-certificado-plata-1896": {
       "target": "/en/collection/united-states/2-dollars-silver-certificate-1896/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/2-dolares-serie-2003-minneapolis/": {
+      "target": "/en/collection/united-states/2-dollars-series-2003-minneapolis/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/2-dolares-serie-2003-minneapolis": {
+      "target": "/en/collection/united-states/2-dollars-series-2003-minneapolis/",
       "status": 301,
       "rule": "existing"
     },
@@ -3775,6 +3815,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/estados-unidos/5-dolares-serie-1963-estrella/": {
+      "target": "/en/collection/united-states/5-dollars-series-1963-star/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/5-dolares-serie-1963-estrella": {
+      "target": "/en/collection/united-states/5-dollars-series-1963-star/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/estados-unidos/500-dolares-serie-1934a-nueva-york/": {
       "target": "/en/collection/united-states/500-dollars-series-1934a-new-york/",
       "status": 301,
@@ -3782,6 +3832,16 @@
     },
     "/en/coleccion/estados-unidos/500-dolares-serie-1934a-nueva-york": {
       "target": "/en/collection/united-states/500-dollars-series-1934a-new-york/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/": {
+      "target": "/en/collection/united-states/6-shillings-new-jersey-1776/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/estados-unidos/6-chelines-nueva-jersey-1776": {
+      "target": "/en/collection/united-states/6-shillings-new-jersey-1776/",
       "status": 301,
       "rule": "existing"
     },
@@ -4115,6 +4175,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/fiyi-numismatica/": {
+      "target": "/en/collection/fiji-numismatics/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/fiyi-numismatica": {
+      "target": "/en/collection/fiji-numismatics/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola/": {
+      "target": "/en/collection/fiji-numismatics/1-dollar-2018-coca-cola-bottle-cap/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/fiyi-numismatica/1-dolar-2018-tapa-coca-cola": {
+      "target": "/en/collection/fiji-numismatics/1-dollar-2018-coca-cola-bottle-cap/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/guatemala/": {
       "target": "/en/collection/guatemala/",
       "status": 301,
@@ -4412,6 +4492,16 @@
     },
     "/en/coleccion/puerto-rico-numismatica": {
       "target": "/en/collection/puerto-rico-numismatics/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/puerto-rico-numismatica/1-peso-1895-pgv/": {
+      "target": "/en/collection/puerto-rico-numismatics/1-peso-1895-pgv/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/puerto-rico-numismatica/1-peso-1895-pgv": {
+      "target": "/en/collection/puerto-rico-numismatics/1-peso-1895-pgv/",
       "status": 301,
       "rule": "existing"
     },
@@ -4935,6 +5025,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/united-states/10-cents-fractional-currency-1874/": {
+      "target": "/en/collection/united-states/10-cents-fractional-currency-1874/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/10-cents-fractional-currency-1874": {
+      "target": "/en/collection/united-states/10-cents-fractional-currency-1874/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/united-states/10-dollars-confederate-1864/": {
       "target": "/en/collection/united-states/10-dollars-confederate-1864/",
       "status": 301,
@@ -5035,6 +5135,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/united-states/15-cents-fractional-currency-1869/": {
+      "target": "/en/collection/united-states/15-cents-fractional-currency-1869/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/15-cents-fractional-currency-1869": {
+      "target": "/en/collection/united-states/15-cents-fractional-currency-1869/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/2-dollars-series-2003-minneapolis/": {
+      "target": "/en/collection/united-states/2-dollars-series-2003-minneapolis/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/2-dollars-series-2003-minneapolis": {
+      "target": "/en/collection/united-states/2-dollars-series-2003-minneapolis/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/united-states/2-dollars-silver-certificate-1896/": {
       "target": "/en/collection/united-states/2-dollars-silver-certificate-1896/",
       "status": 301,
@@ -5125,6 +5245,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/united-states/5-dollars-series-1963-star/": {
+      "target": "/en/collection/united-states/5-dollars-series-1963-star/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/5-dollars-series-1963-star": {
+      "target": "/en/collection/united-states/5-dollars-series-1963-star/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/united-states/5-dollars-silver-certificate-1896/": {
       "target": "/en/collection/united-states/5-dollars-silver-certificate-1896/",
       "status": 301,
@@ -5152,6 +5282,16 @@
     },
     "/en/coleccion/united-states/500-dollars-series-1934a-new-york": {
       "target": "/en/collection/united-states/500-dollars-series-1934a-new-york/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/6-shillings-new-jersey-1776/": {
+      "target": "/en/collection/united-states/6-shillings-new-jersey-1776/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/united-states/6-shillings-new-jersey-1776": {
+      "target": "/en/collection/united-states/6-shillings-new-jersey-1776/",
       "status": 301,
       "rule": "existing"
     },
@@ -5826,14 +5966,14 @@
       "rule": "hub-fallback"
     },
     "/en/collection/colonial-paper-money/new-jersey-6-shillings-1776/": {
-      "target": "/en/collection/united-states/",
+      "target": "/en/collection/united-states/6-shillings-new-jersey-1776/",
       "status": 301,
-      "rule": "hub-fallback"
+      "rule": "manual"
     },
     "/en/collection/colonial-paper-money/new-jersey-6-shillings-1776": {
-      "target": "/en/collection/united-states/",
+      "target": "/en/collection/united-states/6-shillings-new-jersey-1776/",
       "status": 301,
-      "rule": "hub-fallback"
+      "rule": "manual"
     },
     "/en/collection/colonial-paper-money/profile-alexander-hamilton/": {
       "target": "/en/collection/united-states/",
@@ -13055,6 +13195,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/aguila-oro-1799-heritage-diciembre/": {
+      "target": "/en/news/1799-gold-eagle-heritage-december/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/aguila-oro-1799-heritage-diciembre": {
+      "target": "/en/news/1799-gold-eagle-heritage-december/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/al-sur-del-mundo-subasta-2500-piezas/": {
       "target": "/en/news/al-sur-del-mundo-auctions-more-than-2-500-pieces/",
       "status": 301,
@@ -13115,6 +13265,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/bcrp-sol-cultura-lima-ceramica/": {
+      "target": "/en/news/bcrp-lima-culture-ceramics-sol/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/bcrp-sol-cultura-lima-ceramica": {
+      "target": "/en/news/bcrp-lima-culture-ceramics-sol/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/bcrp-sol-plata-bicentenario-minjusdh/": {
       "target": "/en/news/bcrp-silver-sol-justice-ministry-bicentennial/",
       "status": 301,
@@ -13122,6 +13282,16 @@
     },
     "/en/news/bcrp-sol-plata-bicentenario-minjusdh": {
       "target": "/en/news/bcrp-silver-sol-justice-ministry-bicentennial/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/bcrp-sol-plata-san-carlos-puno/": {
+      "target": "/en/news/bcrp-silver-sol-san-carlos-puno/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/bcrp-sol-plata-san-carlos-puno": {
+      "target": "/en/news/bcrp-silver-sol-san-carlos-puno/",
       "status": 301,
       "rule": "existing"
     },
@@ -13255,6 +13425,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/birth-set-2027-huellas-silver-eagle/": {
+      "target": "/en/news/2027-birth-set-footprints-silver-eagle/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/birth-set-2027-huellas-silver-eagle": {
+      "target": "/en/news/2027-birth-set-footprints-silver-eagle/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/bncr-monedas-conmemorativas-nicoya-abolicion/": {
       "target": "/en/news/bncr-reopens-commemorative-coin-sales/",
       "status": 301,
@@ -13262,6 +13442,16 @@
     },
     "/en/news/bncr-monedas-conmemorativas-nicoya-abolicion": {
       "target": "/en/news/bncr-reopens-commemorative-coin-sales/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/bronce-antioco-iv-ness-ziona/": {
+      "target": "/en/news/antiochus-iv-bronze-ness-ziona/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/bronce-antioco-iv-ness-ziona": {
+      "target": "/en/news/antiochus-iv-bronze-ness-ziona/",
       "status": 301,
       "rule": "existing"
     },
@@ -13302,6 +13492,16 @@
     },
     "/en/news/centavo-1969-s-doble-troquel": {
       "target": "/en/news/the-1969-s-doubled-die-cent/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/centavo-aluminio-1974-s-199687/": {
+      "target": "/en/news/1974-s-aluminum-cent-199687/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/centavo-aluminio-1974-s-199687": {
+      "target": "/en/news/1974-s-aluminum-cent-199687/",
       "status": 301,
       "rule": "existing"
     },
@@ -13385,6 +13585,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/convencion-numismatica-albacete-2026/": {
+      "target": "/en/news/albacete-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/convencion-numismatica-albacete-2026": {
+      "target": "/en/news/albacete-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/convencion-numismatica-caracas-2026/": {
+      "target": "/en/news/caracas-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/convencion-numismatica-caracas-2026": {
+      "target": "/en/news/caracas-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/convencion-numismatica-cdmx-2026/": {
       "target": "/en/news/mexico-city-numismatic-convention-2026/",
       "status": 301,
@@ -13435,6 +13655,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/cuarto-1917-d-tipo-2-cac/": {
+      "target": "/en/news/1917-d-type-2-quarter-cac/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/cuarto-1917-d-tipo-2-cac": {
+      "target": "/en/news/1917-d-type-2-quarter-cac/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/cuarto-gettysburg-ceremonia-21-octubre/": {
       "target": "/en/news/gettysburg-address-quarter-october-21/",
       "status": 301,
@@ -13455,6 +13685,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/cuartos-plata-july-4-stacks-4734500/": {
+      "target": "/en/news/july-4-silver-quarters-stacks-4734500/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/cuartos-plata-july-4-stacks-4734500": {
+      "target": "/en/news/july-4-silver-quarters-stacks-4734500/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/dime-1894-s-bowers-125-millones/": {
       "target": "/en/news/the-1894-s-dime-sold/",
       "status": 301,
@@ -13472,6 +13712,16 @@
     },
     "/en/news/dime-1894-s-contexto-tucuman": {
       "target": "/en/news/contexto-tucuman-covers-the-1894-s-dime/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/dime-mercury-1916-d-47045/": {
+      "target": "/en/news/1916-d-mercury-dime-47045/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/dime-mercury-1916-d-47045": {
+      "target": "/en/news/1916-d-mercury-dime-47045/",
       "status": 301,
       "rule": "existing"
     },
@@ -13555,6 +13805,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/el-diario-ny-centavos-diciembre-2026/": {
+      "target": "/en/news/el-diario-ny-cents-december-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/el-diario-ny-centavos-diciembre-2026": {
+      "target": "/en/news/el-diario-ny-cents-december-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/encuentro-coleccionistas-la-plata-2026/": {
       "target": "/en/news/la-plata-hosts-a-collectors-meeting/",
       "status": 301,
@@ -13562,6 +13822,16 @@
     },
     "/en/news/encuentro-coleccionistas-la-plata-2026": {
       "target": "/en/news/la-plata-hosts-a-collectors-meeting/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/errata-kwegyir-5-cedi-ghana-b164a/": {
+      "target": "/en/news/kwegyir-typo-ghana-5-cedi-b164a/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/errata-kwegyir-5-cedi-ghana-b164a": {
+      "target": "/en/news/kwegyir-typo-ghana-5-cedi-b164a/",
       "status": 301,
       "rule": "existing"
     },
@@ -13602,6 +13872,66 @@
     },
     "/en/news/exposicion-monedas-billetes-la-paz-bolivia": {
       "target": "/en/news/la-paz-exhibits-bolivian-coins-and-banknotes/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2024-diez-mil-pesos-b995i/": {
+      "target": "/en/news/colombia-10000-peso-date-2024-b995i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2024-diez-mil-pesos-b995i": {
+      "target": "/en/news/colombia-10000-peso-date-2024-b995i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2024-veinte-mil-pesos-b996k/": {
+      "target": "/en/news/colombia-20000-peso-date-2024-b996k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2024-veinte-mil-pesos-b996k": {
+      "target": "/en/news/colombia-20000-peso-date-2024-b996k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2025-cien-mil-pesos-b998i/": {
+      "target": "/en/news/colombia-100000-peso-date-2025-b998i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2025-cien-mil-pesos-b998i": {
+      "target": "/en/news/colombia-100000-peso-date-2025-b998i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2025-cincuenta-mil-pesos-b997k/": {
+      "target": "/en/news/colombia-50000-peso-date-2025-b997k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2025-cincuenta-mil-pesos-b997k": {
+      "target": "/en/news/colombia-50000-peso-date-2025-b997k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2026-mil-pesos-filipinas-b1103-5c/": {
+      "target": "/en/news/philippines-1000-peso-date-2026-b1103-5c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2026-mil-pesos-filipinas-b1103-5c": {
+      "target": "/en/news/philippines-1000-peso-date-2026-b1103-5c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2026-quinientos-pesos-filipinas-b1103c/": {
+      "target": "/en/news/philippines-500-peso-date-2026-b1103c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/fecha-2026-quinientos-pesos-filipinas-b1103c": {
+      "target": "/en/news/philippines-500-peso-date-2026-b1103c/",
       "status": 301,
       "rule": "existing"
     },
@@ -13662,6 +13992,16 @@
     },
     "/en/news/half-disme-1792-heritage-2928000": {
       "target": "/en/news/1792-half-disme-heritage-2928000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/heritage-billetes-eeuu-octubre-2026/": {
+      "target": "/en/news/heritage-us-currency-october-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/heritage-billetes-eeuu-octubre-2026": {
+      "target": "/en/news/heritage-us-currency-october-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -14195,6 +14535,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/ocho-monedas-diciembre-sobre-8000/": {
+      "target": "/en/news/eight-december-coins-above-8000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/ocho-monedas-diciembre-sobre-8000": {
+      "target": "/en/news/eight-december-coins-above-8000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/ocho-reales-oaxaca-1859-subasta-guadalajara/": {
+      "target": "/en/news/oaxaca-1859-8-reales-guadalajara-auction/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/ocho-reales-oaxaca-1859-subasta-guadalajara": {
+      "target": "/en/news/oaxaca-1859-8-reales-guadalajara-auction/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/ogando-filatelia-numismatica-leon/": {
       "target": "/en/news/ogando-philately-numismatics-leon/",
       "status": 301,
@@ -14235,6 +14595,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/pieza-cuatro-artistas-eagle-govmint/": {
+      "target": "/en/news/govmint-four-artist-eagle-piece/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/pieza-cuatro-artistas-eagle-govmint": {
+      "target": "/en/news/govmint-four-artist-eagle-piece/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/plata-mundial-2026-fnmt-reposicion/": {
       "target": "/en/news/2026-world-cup-silver-coin-restocked/",
       "status": 301,
@@ -14242,6 +14612,16 @@
     },
     "/en/news/plata-mundial-2026-fnmt-reposicion": {
       "target": "/en/news/2026-world-cup-silver-coin-restocked/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/plumas-dolar-morgan-1878/": {
+      "target": "/en/news/1878-morgan-dollar-tail-feathers/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/plumas-dolar-morgan-1878": {
+      "target": "/en/news/1878-morgan-dollar-tail-feathers/",
       "status": 301,
       "rule": "existing"
     },
@@ -14285,6 +14665,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/retrato-okoh-50-cedi-ghana/": {
+      "target": "/en/news/okoh-portrait-50-cedi-ghana/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/retrato-okoh-50-cedi-ghana": {
+      "target": "/en/news/okoh-portrait-50-cedi-ghana/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/robo-tesoro-villena-museos-badajoz-albacete/": {
       "target": "/en/news/villena-badajoz-and-albacete-three-museum-thefts/",
       "status": 301,
@@ -14302,6 +14692,16 @@
     },
     "/en/news/rollos-cuarto-gettysburg-13-noviembre": {
       "target": "/en/news/gettysburg-address-quarter-rolls-november-13/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/rupia-100-akhuwat-pakistan-2026/": {
+      "target": "/en/news/pakistan-100-rupee-akhuwat-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/rupia-100-akhuwat-pakistan-2026": {
+      "target": "/en/news/pakistan-100-rupee-akhuwat-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -14355,6 +14755,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/solidos-olibrion-tesoro-como-belgrado/": {
+      "target": "/en/news/olibrius-solidi-como-belgrade/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/solidos-olibrion-tesoro-como-belgrado": {
+      "target": "/en/news/olibrius-solidi-como-belgrade/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/stacks-bowers-rarities-night-26-3-millones/": {
       "target": "/en/news/stacks-bowers-rarities-night-tops-26-3-million/",
       "status": 301,
@@ -14385,6 +14795,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/tesoro-morstad-monedas-vikingas-noruega/": {
+      "target": "/en/news/morstad-viking-coin-hoard-norway/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/tesoro-morstad-monedas-vikingas-noruega": {
+      "target": "/en/news/morstad-viking-coin-hoard-norway/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/tesoro-oro-krkonose-598-monedas/": {
       "target": "/en/news/598-gold-coins-in-a-can-in-krkonose/",
       "status": 301,
@@ -14395,6 +14815,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/news/tesoro-plata-estocolmo-siglo-xii/": {
+      "target": "/en/news/stockholm-twelfth-century-silver-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/tesoro-plata-estocolmo-siglo-xii": {
+      "target": "/en/news/stockholm-twelfth-century-silver-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/news/tesoro-springhead-primera-parte/": {
       "target": "/en/news/springhead-hoard-first-part/",
       "status": 301,
@@ -14402,6 +14832,26 @@
     },
     "/en/news/tesoro-springhead-primera-parte": {
       "target": "/en/news/springhead-hoard-first-part/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/tesoro-tetradracmas-celtas-szombathely/": {
+      "target": "/en/news/szombathely-celtic-tetradrachm-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/tesoro-tetradracmas-celtas-szombathely": {
+      "target": "/en/news/szombathely-celtic-tetradrachm-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/trade-dollar-1885-1952000/": {
+      "target": "/en/news/1885-trade-dollar-1952000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/news/trade-dollar-1885-1952000": {
+      "target": "/en/news/1885-trade-dollar-1952000/",
       "status": 301,
       "rule": "existing"
     },
@@ -14515,6 +14965,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/1799-gold-eagle-heritage-december/": {
+      "target": "/en/news/1799-gold-eagle-heritage-december/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1799-gold-eagle-heritage-december": {
+      "target": "/en/news/1799-gold-eagle-heritage-december/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1878-morgan-dollar-tail-feathers/": {
+      "target": "/en/news/1878-morgan-dollar-tail-feathers/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1878-morgan-dollar-tail-feathers": {
+      "target": "/en/news/1878-morgan-dollar-tail-feathers/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/1879-coiled-hair-stella/": {
       "target": "/en/news/1879-coiled-hair-stella/",
       "status": 301,
@@ -14522,6 +14992,36 @@
     },
     "/en/noticias/1879-coiled-hair-stella": {
       "target": "/en/news/1879-coiled-hair-stella/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1885-trade-dollar-1952000/": {
+      "target": "/en/news/1885-trade-dollar-1952000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1885-trade-dollar-1952000": {
+      "target": "/en/news/1885-trade-dollar-1952000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1916-d-mercury-dime-47045/": {
+      "target": "/en/news/1916-d-mercury-dime-47045/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1916-d-mercury-dime-47045": {
+      "target": "/en/news/1916-d-mercury-dime-47045/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1917-d-type-2-quarter-cac/": {
+      "target": "/en/news/1917-d-type-2-quarter-cac/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1917-d-type-2-quarter-cac": {
+      "target": "/en/news/1917-d-type-2-quarter-cac/",
       "status": 301,
       "rule": "existing"
     },
@@ -14555,6 +15055,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/1974-s-aluminum-cent-199687/": {
+      "target": "/en/news/1974-s-aluminum-cent-199687/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/1974-s-aluminum-cent-199687": {
+      "target": "/en/news/1974-s-aluminum-cent-199687/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/2026-morgan-peace-dollars-diamond-field/": {
       "target": "/en/news/2026-morgan-peace-dollars-diamond-field/",
       "status": 301,
@@ -14572,6 +15082,16 @@
     },
     "/en/noticias/2026-world-cup-silver-coin-restocked": {
       "target": "/en/news/2026-world-cup-silver-coin-restocked/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/2027-birth-set-footprints-silver-eagle/": {
+      "target": "/en/news/2027-birth-set-footprints-silver-eagle/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/2027-birth-set-footprints-silver-eagle": {
+      "target": "/en/news/2027-birth-set-footprints-silver-eagle/",
       "status": 301,
       "rule": "existing"
     },
@@ -14725,6 +15245,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/aguila-oro-1799-heritage-diciembre/": {
+      "target": "/en/news/1799-gold-eagle-heritage-december/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/aguila-oro-1799-heritage-diciembre": {
+      "target": "/en/news/1799-gold-eagle-heritage-december/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/al-sur-del-mundo-auctions-more-than-2-500-pieces/": {
       "target": "/en/news/al-sur-del-mundo-auctions-more-than-2-500-pieces/",
       "status": 301,
@@ -14742,6 +15272,16 @@
     },
     "/en/noticias/al-sur-del-mundo-subasta-2500-piezas": {
       "target": "/en/news/al-sur-del-mundo-auctions-more-than-2-500-pieces/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/albacete-numismatic-convention-2026/": {
+      "target": "/en/news/albacete-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/albacete-numismatic-convention-2026": {
+      "target": "/en/news/albacete-numismatic-convention-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -14772,6 +15312,16 @@
     },
     "/en/noticias/an-1828-costa-rica-8-escudos": {
       "target": "/en/news/an-1828-costa-rica-8-escudos/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/antiochus-iv-bronze-ness-ziona/": {
+      "target": "/en/news/antiochus-iv-bronze-ness-ziona/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/antiochus-iv-bronze-ness-ziona": {
+      "target": "/en/news/antiochus-iv-bronze-ness-ziona/",
       "status": 301,
       "rule": "existing"
     },
@@ -14875,6 +15425,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/bcrp-lima-culture-ceramics-sol/": {
+      "target": "/en/news/bcrp-lima-culture-ceramics-sol/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bcrp-lima-culture-ceramics-sol": {
+      "target": "/en/news/bcrp-lima-culture-ceramics-sol/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/bcrp-silver-sol-justice-ministry-bicentennial/": {
       "target": "/en/news/bcrp-silver-sol-justice-ministry-bicentennial/",
       "status": 301,
@@ -14885,6 +15445,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/bcrp-silver-sol-san-carlos-puno/": {
+      "target": "/en/news/bcrp-silver-sol-san-carlos-puno/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bcrp-silver-sol-san-carlos-puno": {
+      "target": "/en/news/bcrp-silver-sol-san-carlos-puno/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bcrp-sol-cultura-lima-ceramica/": {
+      "target": "/en/news/bcrp-lima-culture-ceramics-sol/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bcrp-sol-cultura-lima-ceramica": {
+      "target": "/en/news/bcrp-lima-culture-ceramics-sol/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/bcrp-sol-plata-bicentenario-minjusdh/": {
       "target": "/en/news/bcrp-silver-sol-justice-ministry-bicentennial/",
       "status": 301,
@@ -14892,6 +15472,16 @@
     },
     "/en/noticias/bcrp-sol-plata-bicentenario-minjusdh": {
       "target": "/en/news/bcrp-silver-sol-justice-ministry-bicentennial/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bcrp-sol-plata-san-carlos-puno/": {
+      "target": "/en/news/bcrp-silver-sol-san-carlos-puno/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bcrp-sol-plata-san-carlos-puno": {
+      "target": "/en/news/bcrp-silver-sol-san-carlos-puno/",
       "status": 301,
       "rule": "existing"
     },
@@ -15035,6 +15625,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/birth-set-2027-huellas-silver-eagle/": {
+      "target": "/en/news/2027-birth-set-footprints-silver-eagle/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/birth-set-2027-huellas-silver-eagle": {
+      "target": "/en/news/2027-birth-set-footprints-silver-eagle/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/bncr-monedas-conmemorativas-nicoya-abolicion/": {
       "target": "/en/news/bncr-reopens-commemorative-coin-sales/",
       "status": 301,
@@ -15052,6 +15652,26 @@
     },
     "/en/noticias/bncr-reopens-commemorative-coin-sales": {
       "target": "/en/news/bncr-reopens-commemorative-coin-sales/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bronce-antioco-iv-ness-ziona/": {
+      "target": "/en/news/antiochus-iv-bronze-ness-ziona/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/bronce-antioco-iv-ness-ziona": {
+      "target": "/en/news/antiochus-iv-bronze-ness-ziona/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/caracas-numismatic-convention-2026/": {
+      "target": "/en/news/caracas-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/caracas-numismatic-convention-2026": {
+      "target": "/en/news/caracas-numismatic-convention-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -15122,6 +15742,16 @@
     },
     "/en/noticias/centavo-1969-s-doble-troquel": {
       "target": "/en/news/the-1969-s-doubled-die-cent/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/centavo-aluminio-1974-s-199687/": {
+      "target": "/en/news/1974-s-aluminum-cent-199687/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/centavo-aluminio-1974-s-199687": {
+      "target": "/en/news/1974-s-aluminum-cent-199687/",
       "status": 301,
       "rule": "existing"
     },
@@ -15275,6 +15905,46 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/colombia-10000-peso-date-2024-b995i/": {
+      "target": "/en/news/colombia-10000-peso-date-2024-b995i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-10000-peso-date-2024-b995i": {
+      "target": "/en/news/colombia-10000-peso-date-2024-b995i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-100000-peso-date-2025-b998i/": {
+      "target": "/en/news/colombia-100000-peso-date-2025-b998i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-100000-peso-date-2025-b998i": {
+      "target": "/en/news/colombia-100000-peso-date-2025-b998i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-20000-peso-date-2024-b996k/": {
+      "target": "/en/news/colombia-20000-peso-date-2024-b996k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-20000-peso-date-2024-b996k": {
+      "target": "/en/news/colombia-20000-peso-date-2024-b996k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-50000-peso-date-2025-b997k/": {
+      "target": "/en/news/colombia-50000-peso-date-2025-b997k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/colombia-50000-peso-date-2025-b997k": {
+      "target": "/en/news/colombia-50000-peso-date-2025-b997k/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/colombia-8-reales-1762-heritage-195200/": {
       "target": "/en/news/a-1762-santa-fe-8-reales/",
       "status": 301,
@@ -15312,6 +15982,26 @@
     },
     "/en/noticias/contexto-tucuman-covers-the-1894-s-dime": {
       "target": "/en/news/contexto-tucuman-covers-the-1894-s-dime/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/convencion-numismatica-albacete-2026/": {
+      "target": "/en/news/albacete-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/convencion-numismatica-albacete-2026": {
+      "target": "/en/news/albacete-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/convencion-numismatica-caracas-2026/": {
+      "target": "/en/news/caracas-numismatic-convention-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/convencion-numismatica-caracas-2026": {
+      "target": "/en/news/caracas-numismatic-convention-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -15385,6 +16075,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/cuarto-1917-d-tipo-2-cac/": {
+      "target": "/en/news/1917-d-type-2-quarter-cac/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/cuarto-1917-d-tipo-2-cac": {
+      "target": "/en/news/1917-d-type-2-quarter-cac/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/cuarto-gettysburg-ceremonia-21-octubre/": {
       "target": "/en/news/gettysburg-address-quarter-october-21/",
       "status": 301,
@@ -15402,6 +16102,16 @@
     },
     "/en/noticias/cuarto-washington-1932-s-heritage-76250": {
       "target": "/en/news/1932-s-washington-quarter-heritage-76250/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/cuartos-plata-july-4-stacks-4734500/": {
+      "target": "/en/news/july-4-silver-quarters-stacks-4734500/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/cuartos-plata-july-4-stacks-4734500": {
+      "target": "/en/news/july-4-silver-quarters-stacks-4734500/",
       "status": 301,
       "rule": "existing"
     },
@@ -15432,6 +16142,16 @@
     },
     "/en/noticias/dime-1894-s-contexto-tucuman": {
       "target": "/en/news/contexto-tucuman-covers-the-1894-s-dime/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/dime-mercury-1916-d-47045/": {
+      "target": "/en/news/1916-d-mercury-dime-47045/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/dime-mercury-1916-d-47045": {
+      "target": "/en/news/1916-d-mercury-dime-47045/",
       "status": 301,
       "rule": "existing"
     },
@@ -15505,6 +16225,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/eight-december-coins-above-8000/": {
+      "target": "/en/news/eight-december-coins-above-8000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/eight-december-coins-above-8000": {
+      "target": "/en/news/eight-december-coins-above-8000/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/el-diario-ny-billetes-1-dolar-septiembre/": {
       "target": "/en/news/el-diario-ny-returns-to-1-notes-that-can-be-worth-thousands/",
       "status": 301,
@@ -15522,6 +16252,26 @@
     },
     "/en/noticias/el-diario-ny-centavo-1969-s-septiembre": {
       "target": "/en/news/el-diario-ny-reprises-the-1969-s-doubled-die-cent/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/el-diario-ny-centavos-diciembre-2026/": {
+      "target": "/en/news/el-diario-ny-cents-december-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/el-diario-ny-centavos-diciembre-2026": {
+      "target": "/en/news/el-diario-ny-cents-december-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/el-diario-ny-cents-december-2026/": {
+      "target": "/en/news/el-diario-ny-cents-december-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/el-diario-ny-cents-december-2026": {
+      "target": "/en/news/el-diario-ny-cents-december-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -15552,6 +16302,16 @@
     },
     "/en/noticias/encuentro-coleccionistas-la-plata-2026": {
       "target": "/en/news/la-plata-hosts-a-collectors-meeting/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/errata-kwegyir-5-cedi-ghana-b164a/": {
+      "target": "/en/news/kwegyir-typo-ghana-5-cedi-b164a/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/errata-kwegyir-5-cedi-ghana-b164a": {
+      "target": "/en/news/kwegyir-typo-ghana-5-cedi-b164a/",
       "status": 301,
       "rule": "existing"
     },
@@ -15602,6 +16362,66 @@
     },
     "/en/noticias/exposicion-monedas-billetes-la-paz-bolivia": {
       "target": "/en/news/la-paz-exhibits-bolivian-coins-and-banknotes/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2024-diez-mil-pesos-b995i/": {
+      "target": "/en/news/colombia-10000-peso-date-2024-b995i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2024-diez-mil-pesos-b995i": {
+      "target": "/en/news/colombia-10000-peso-date-2024-b995i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2024-veinte-mil-pesos-b996k/": {
+      "target": "/en/news/colombia-20000-peso-date-2024-b996k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2024-veinte-mil-pesos-b996k": {
+      "target": "/en/news/colombia-20000-peso-date-2024-b996k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2025-cien-mil-pesos-b998i/": {
+      "target": "/en/news/colombia-100000-peso-date-2025-b998i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2025-cien-mil-pesos-b998i": {
+      "target": "/en/news/colombia-100000-peso-date-2025-b998i/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2025-cincuenta-mil-pesos-b997k/": {
+      "target": "/en/news/colombia-50000-peso-date-2025-b997k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2025-cincuenta-mil-pesos-b997k": {
+      "target": "/en/news/colombia-50000-peso-date-2025-b997k/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2026-mil-pesos-filipinas-b1103-5c/": {
+      "target": "/en/news/philippines-1000-peso-date-2026-b1103-5c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2026-mil-pesos-filipinas-b1103-5c": {
+      "target": "/en/news/philippines-1000-peso-date-2026-b1103-5c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2026-quinientos-pesos-filipinas-b1103c/": {
+      "target": "/en/news/philippines-500-peso-date-2026-b1103c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/fecha-2026-quinientos-pesos-filipinas-b1103c": {
+      "target": "/en/news/philippines-500-peso-date-2026-b1103c/",
       "status": 301,
       "rule": "existing"
     },
@@ -15725,6 +16545,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/govmint-four-artist-eagle-piece/": {
+      "target": "/en/news/govmint-four-artist-eagle-piece/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/govmint-four-artist-eagle-piece": {
+      "target": "/en/news/govmint-four-artist-eagle-piece/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/guadalajara-numismatic-convention-2026/": {
       "target": "/en/news/guadalajara-numismatic-convention-2026/",
       "status": 301,
@@ -15752,6 +16582,26 @@
     },
     "/en/noticias/heptagonal-solar-system-medal": {
       "target": "/en/news/heptagonal-solar-system-medal/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/heritage-billetes-eeuu-octubre-2026/": {
+      "target": "/en/news/heritage-us-currency-october-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/heritage-billetes-eeuu-octubre-2026": {
+      "target": "/en/news/heritage-us-currency-october-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/heritage-us-currency-october-2026/": {
+      "target": "/en/news/heritage-us-currency-october-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/heritage-us-currency-october-2026": {
+      "target": "/en/news/heritage-us-currency-october-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -15832,6 +16682,26 @@
     },
     "/en/noticias/jornadas-nacionales-numismatica-la-plata-2026": {
       "target": "/en/news/la-plata-hosts-the-46th-national-numismatic-conference/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/july-4-silver-quarters-stacks-4734500/": {
+      "target": "/en/news/july-4-silver-quarters-stacks-4734500/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/july-4-silver-quarters-stacks-4734500": {
+      "target": "/en/news/july-4-silver-quarters-stacks-4734500/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/kwegyir-typo-ghana-5-cedi-b164a/": {
+      "target": "/en/news/kwegyir-typo-ghana-5-cedi-b164a/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/kwegyir-typo-ghana-5-cedi-b164a": {
+      "target": "/en/news/kwegyir-typo-ghana-5-cedi-b164a/",
       "status": 301,
       "rule": "existing"
     },
@@ -16365,6 +17235,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/morstad-viking-coin-hoard-norway/": {
+      "target": "/en/news/morstad-viking-coin-hoard-norway/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/morstad-viking-coin-hoard-norway": {
+      "target": "/en/news/morstad-viking-coin-hoard-norway/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/muestra-billetes-antiguos-tabasco-septiembre/": {
       "target": "/en/news/tabasco-will-exhibit-banco-de-tabasco-notes-in-september/",
       "status": 301,
@@ -16505,6 +17385,36 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/oaxaca-1859-8-reales-guadalajara-auction/": {
+      "target": "/en/news/oaxaca-1859-8-reales-guadalajara-auction/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/oaxaca-1859-8-reales-guadalajara-auction": {
+      "target": "/en/news/oaxaca-1859-8-reales-guadalajara-auction/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/ocho-monedas-diciembre-sobre-8000/": {
+      "target": "/en/news/eight-december-coins-above-8000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/ocho-monedas-diciembre-sobre-8000": {
+      "target": "/en/news/eight-december-coins-above-8000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/ocho-reales-oaxaca-1859-subasta-guadalajara/": {
+      "target": "/en/news/oaxaca-1859-8-reales-guadalajara-auction/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/ocho-reales-oaxaca-1859-subasta-guadalajara": {
+      "target": "/en/news/oaxaca-1859-8-reales-guadalajara-auction/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/ogando-filatelia-numismatica-leon/": {
       "target": "/en/news/ogando-philately-numismatics-leon/",
       "status": 301,
@@ -16525,6 +17435,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/okoh-portrait-50-cedi-ghana/": {
+      "target": "/en/news/okoh-portrait-50-cedi-ghana/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/okoh-portrait-50-cedi-ghana": {
+      "target": "/en/news/okoh-portrait-50-cedi-ghana/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/olibrius-solidi-como-belgrade/": {
+      "target": "/en/news/olibrius-solidi-como-belgrade/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/olibrius-solidi-como-belgrade": {
+      "target": "/en/news/olibrius-solidi-como-belgrade/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/oro-china-monedas-suben-joyeria-baja/": {
       "target": "/en/news/china-gold-coins-up-jewelry-down/",
       "status": 301,
@@ -16532,6 +17462,16 @@
     },
     "/en/noticias/oro-china-monedas-suben-joyeria-baja": {
       "target": "/en/news/china-gold-coins-up-jewelry-down/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/pakistan-100-rupee-akhuwat-2026/": {
+      "target": "/en/news/pakistan-100-rupee-akhuwat-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/pakistan-100-rupee-akhuwat-2026": {
+      "target": "/en/news/pakistan-100-rupee-akhuwat-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -16595,6 +17535,36 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/philippines-1000-peso-date-2026-b1103-5c/": {
+      "target": "/en/news/philippines-1000-peso-date-2026-b1103-5c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/philippines-1000-peso-date-2026-b1103-5c": {
+      "target": "/en/news/philippines-1000-peso-date-2026-b1103-5c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/philippines-500-peso-date-2026-b1103c/": {
+      "target": "/en/news/philippines-500-peso-date-2026-b1103c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/philippines-500-peso-date-2026-b1103c": {
+      "target": "/en/news/philippines-500-peso-date-2026-b1103c/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/pieza-cuatro-artistas-eagle-govmint/": {
+      "target": "/en/news/govmint-four-artist-eagle-piece/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/pieza-cuatro-artistas-eagle-govmint": {
+      "target": "/en/news/govmint-four-artist-eagle-piece/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/plata-mundial-2026-fnmt-reposicion/": {
       "target": "/en/news/2026-world-cup-silver-coin-restocked/",
       "status": 301,
@@ -16612,6 +17582,16 @@
     },
     "/en/noticias/platinum-coinage-talk-casa-de-moneda-2026": {
       "target": "/en/news/platinum-coinage-talk-casa-de-moneda-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/plumas-dolar-morgan-1878/": {
+      "target": "/en/news/1878-morgan-dollar-tail-feathers/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/plumas-dolar-morgan-1878": {
+      "target": "/en/news/1878-morgan-dollar-tail-feathers/",
       "status": 301,
       "rule": "existing"
     },
@@ -16685,6 +17665,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/retrato-okoh-50-cedi-ghana/": {
+      "target": "/en/news/okoh-portrait-50-cedi-ghana/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/retrato-okoh-50-cedi-ghana": {
+      "target": "/en/news/okoh-portrait-50-cedi-ghana/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/robo-tesoro-villena-museos-badajoz-albacete/": {
       "target": "/en/news/villena-badajoz-and-albacete-three-museum-thefts/",
       "status": 301,
@@ -16705,6 +17695,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/rupia-100-akhuwat-pakistan-2026/": {
+      "target": "/en/news/pakistan-100-rupee-akhuwat-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/rupia-100-akhuwat-pakistan-2026": {
+      "target": "/en/news/pakistan-100-rupee-akhuwat-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/rupias-firmadas-purbaya-coleccionistas/": {
       "target": "/en/news/collectors-seek-purbaya-signed-rupiah/",
       "status": 301,
@@ -16722,6 +17722,16 @@
     },
     "/en/noticias/saltillo-numismatic-convention-on-15-16-august": {
       "target": "/en/news/saltillo-numismatic-convention-on-15-16-august/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/samoa-100-tala-elizabeth-ii-2026/": {
+      "target": "/en/news/samoa-100-tala-elizabeth-ii-2026/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/samoa-100-tala-elizabeth-ii-2026": {
+      "target": "/en/news/samoa-100-tala-elizabeth-ii-2026/",
       "status": 301,
       "rule": "existing"
     },
@@ -16805,6 +17815,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/solidos-olibrion-tesoro-como-belgrado/": {
+      "target": "/en/news/olibrius-solidi-como-belgrade/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/solidos-olibrion-tesoro-como-belgrado": {
+      "target": "/en/news/olibrius-solidi-como-belgrade/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/spain-authorizes-5-000-gold-iberian-pig-coins/": {
       "target": "/en/news/spain-authorizes-5-000-gold-iberian-pig-coins/",
       "status": 301,
@@ -16885,6 +17905,26 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/stockholm-twelfth-century-silver-hoard/": {
+      "target": "/en/news/stockholm-twelfth-century-silver-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/stockholm-twelfth-century-silver-hoard": {
+      "target": "/en/news/stockholm-twelfth-century-silver-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/szombathely-celtic-tetradrachm-hoard/": {
+      "target": "/en/news/szombathely-celtic-tetradrachm-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/szombathely-celtic-tetradrachm-hoard": {
+      "target": "/en/news/szombathely-celtic-tetradrachm-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/tabasco-will-exhibit-banco-de-tabasco-notes-in-september/": {
       "target": "/en/news/tabasco-will-exhibit-banco-de-tabasco-notes-in-september/",
       "status": 301,
@@ -16935,6 +17975,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/tesoro-morstad-monedas-vikingas-noruega/": {
+      "target": "/en/news/morstad-viking-coin-hoard-norway/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/tesoro-morstad-monedas-vikingas-noruega": {
+      "target": "/en/news/morstad-viking-coin-hoard-norway/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/tesoro-oro-krkonose-598-monedas/": {
       "target": "/en/news/598-gold-coins-in-a-can-in-krkonose/",
       "status": 301,
@@ -16945,6 +17995,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/noticias/tesoro-plata-estocolmo-siglo-xii/": {
+      "target": "/en/news/stockholm-twelfth-century-silver-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/tesoro-plata-estocolmo-siglo-xii": {
+      "target": "/en/news/stockholm-twelfth-century-silver-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/noticias/tesoro-springhead-primera-parte/": {
       "target": "/en/news/springhead-hoard-first-part/",
       "status": 301,
@@ -16952,6 +18012,16 @@
     },
     "/en/noticias/tesoro-springhead-primera-parte": {
       "target": "/en/news/springhead-hoard-first-part/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/tesoro-tetradracmas-celtas-szombathely/": {
+      "target": "/en/news/szombathely-celtic-tetradrachm-hoard/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/tesoro-tetradracmas-celtas-szombathely": {
+      "target": "/en/news/szombathely-celtic-tetradrachm-hoard/",
       "status": 301,
       "rule": "existing"
     },
@@ -17142,6 +18212,16 @@
     },
     "/en/noticias/the-vatican-issues-euros-with-pope-leo-xiv": {
       "target": "/en/news/the-vatican-issues-euros-with-pope-leo-xiv/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/trade-dollar-1885-1952000/": {
+      "target": "/en/news/1885-trade-dollar-1952000/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/noticias/trade-dollar-1885-1952000": {
+      "target": "/en/news/1885-trade-dollar-1952000/",
       "status": 301,
       "rule": "existing"
     },

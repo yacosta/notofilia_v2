@@ -4541,6 +4541,45 @@
       }
     },
     {
+      "pieceId": "6-chelines-nueva-jersey-1776",
+      "face": "front",
+      "hash": "4a95a616322a2a3e",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
+      "pick": "Fr. NJ-178 · P# S1821b · N#557600",
+      "image": "/images/catalog/united-states/united-states-new-jersey-6-shillings-1776-nj-178-11338-composite.jpg",
+      "title": {
+        "es": "6 chelines · Nueva Jersey · 25 de marzo de 1776",
+        "en": "6 shillings · New Jersey · 25 March 1776"
+      }
+    },
+    {
+      "pieceId": "6-chelines-nueva-jersey-1776",
+      "face": "front",
+      "hash": "063cd2babdda6415",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
+      "pick": "Fr. NJ-178 · P# S1821b · N#557600",
+      "image": "/images/catalog/united-states/united-states-new-jersey-6-shillings-1776-nj-178-11338-front.jpg",
+      "title": {
+        "es": "6 chelines · Nueva Jersey · 25 de marzo de 1776",
+        "en": "6 shillings · New Jersey · 25 March 1776"
+      }
+    },
+    {
+      "pieceId": "6-chelines-nueva-jersey-1776",
+      "face": "back",
+      "hash": "dab4d5d4ce8e5055",
+      "kind": "banknote",
+      "path": "/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/",
+      "pick": "Fr. NJ-178 · P# S1821b · N#557600",
+      "image": "/images/catalog/united-states/united-states-new-jersey-6-shillings-1776-nj-178-11338-back.jpg",
+      "title": {
+        "es": "6 chelines · Nueva Jersey · 25 de marzo de 1776",
+        "en": "6 shillings · New Jersey · 25 March 1776"
+      }
+    },
+    {
       "pieceId": "1-dolar-state-bank-new-brunswick",
       "face": "front",
       "hash": "00657100002b2b00",

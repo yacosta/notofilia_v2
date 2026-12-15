@@ -407,6 +407,10 @@ describe('locale path mapping', () => {
       '/en/collection/united-states/2-shillings-6-pence-pennsylvania-1773/',
     );
     assert.equal(
+      localizePath('/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/', 'en'),
+      '/en/collection/united-states/6-shillings-new-jersey-1776/',
+    );
+    assert.equal(
       localizePath('/coleccion/estados-unidos/5-dolares-confederados-1864/', 'en'),
       '/en/collection/united-states/5-dollars-confederate-1864/',
     );

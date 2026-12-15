@@ -291,7 +291,7 @@ describe('US colonial Connecticut 20 shillings of 1 June 1780', () => {
 describe('US colonial Rhode Island 20 shillings of May 1786', () => {
   const ri = data.slice(
     data.indexOf("id: '20-chelines-rhode-island-1786'"),
-    data.indexOf("id: '1-dolar-state-bank-new-brunswick'"),
+    data.indexOf("id: '6-chelines-nueva-jersey-1776'"),
   );
   const esPiece = readFileSync(
     new URL('../pages/coleccion/estados-unidos/20-chelines-rhode-island-1786/index.astro', import.meta.url),
@@ -397,8 +397,12 @@ describe('US colonial series page 1690–1788', () => {
     assert.match(enRoute, /UnitedStatesColonialSeriesPage/);
     assert.match(enRoute, /locale="en"/);
     assert.doesNotMatch(colonialPage, /seriesSources/);
-    assert.match(data, /esperan un serial legible o un certificado/);
-    assert.match(data, /wait for a readable serial or a certificate/);
+    assert.match(data, /Seis fichas, 1773–1786/);
+    assert.match(data, /Six note pages, 1773–1786/);
+    assert.match(data, /Ya tiene ficha el 6 chelines de Nueva Jersey del 25 de marzo de 1776, Fr\. NJ-178/);
+    assert.match(data, /The New Jersey 6 shillings of 25 March 1776, Fr\. NJ-178/);
+    assert.doesNotMatch(data, /esperan un serial legible o un certificado/);
+    assert.doesNotMatch(data, /wait for a readable serial or a certificate/);
     assert.match(data, /holdingsCardsLabel: 'Fichas con imagen'/);
   });
 
@@ -415,12 +419,71 @@ describe('US colonial series page 1690–1788', () => {
       assert.match(body, /5-dolares-continental-1779/);
       assert.match(body, /5-chelines-pensilvania-1773/);
       assert.match(body, /2-chelines-6-peniques-pensilvania-1773/);
+      assert.match(body, /6-chelines-nueva-jersey-1776/);
       assert.match(body, /20-chelines-connecticut-1780/);
       assert.match(body, /20-chelines-rhode-island-1786/);
       assert.match(body, /Jacques de Meulles|jacques de meulles/i);
       assert.match(body, /monnaie de carte/);
       assert.match(body, /Newman catalog numbers are not adopted here|no se adoptan aquí números de catálogo Newman/);
       assert.doesNotMatch(body, /\$100|few thousand|greysheet|precio de guía/i);
+      assert.doesNotMatch(body, /esperan un serial|wait for a readable/);
     }
+  });
+});
+
+describe('US colonial New Jersey 6 shillings of 25 March 1776', () => {
+  const nj = data.slice(
+    data.indexOf("id: '6-chelines-nueva-jersey-1776'"),
+    data.indexOf("id: '1-dolar-state-bank-new-brunswick'"),
+  );
+  const esPiece = readFileSync(
+    new URL('../pages/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/index.astro', import.meta.url),
+    'utf8',
+  );
+  const enPiece = readFileSync(
+    new URL('../pages/en/collection/united-states/6-shillings-new-jersey-1776/index.astro', import.meta.url),
+    'utf8',
+  );
+
+  it('records NJ-178 plate B serial 11338 without a cert number', () => {
+    assert.match(nj, /chapterId: 'us-colonial'/);
+    assert.match(nj, /pick: 'Fr\. NJ-178 · P# S1821b · N#557600'/);
+    assert.match(nj, /serial: '11338'/);
+    assert.match(nj, /serial_display: 'No\. 11338'/);
+    assert.match(nj, /Jonathan Johnston/);
+    assert.match(nj, /Isaac Collins, Burlington/);
+    assert.match(nj, /placa B/);
+    assert.match(nj, /plate B/);
+    assert.match(nj, /nature print/);
+    assert.match(nj, /To counterfeit is Death/);
+    assert.match(nj, /esta ficha no inventa una tirada/i);
+    assert.match(nj, /this record does not invent a printage/i);
+    assert.doesNotMatch(nj, /cert_number:/);
+    assert.doesNotMatch(nj, /\$175|\$366|18\.750|18,750/);
+    assert.match(holdings, /us-nj-178-6s-1776-11338/);
+    assert.match(holdings, /id: 'us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US'/);
+    assert.match(holdings, /us-nj-178-1776-6s/);
+  });
+
+  it('keeps thin ES and EN piece routes on the United States note layout', () => {
+    assert.equal(
+      localizePath('/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/', 'en'),
+      '/en/collection/united-states/6-shillings-new-jersey-1776/',
+    );
+    assert.match(esPiece, /UnitedStatesNotePage/);
+    assert.match(esPiece, /locale="es"/);
+    assert.match(esPiece, /noteById\('6-chelines-nueva-jersey-1776'\)/);
+    assert.match(enPiece, /UnitedStatesNotePage/);
+    assert.match(enPiece, /locale="en"/);
+    assert.match(nj, /united-states-new-jersey-6-shillings-1776-nj-178-11338-composite\.jpg/);
+    assert.match(nj, /united-states-new-jersey-6-shillings-1776-nj-178-11338-front\.jpg/);
+    assert.match(nj, /united-states-new-jersey-6-shillings-1776-nj-178-11338-back\.jpg/);
+  });
+
+  it('names the holding in the colonial chapter and the series inventory', () => {
+    assert.match(data, /Ya tiene ficha el 6 chelines de Nueva Jersey del 25 de marzo de 1776, Friedberg NJ-178, placa B, serial 11338/);
+    assert.match(data, /The New Jersey 6 shillings of 25 March 1776, Friedberg NJ-178, plate B, serial 11338/);
+    assert.match(data, /el 6 chelines de Nueva Jersey del 25 de marzo de 1776 \(Fr\. NJ-178, placa B, serial 11338\)/);
+    assert.match(data, /the New Jersey 6 shillings of 25 March 1776 \(Fr\. NJ-178, plate B, serial 11338\)/);
   });
 });

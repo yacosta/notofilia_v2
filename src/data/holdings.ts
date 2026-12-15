@@ -272,6 +272,7 @@ export const additions: Holding[] = [
   { id: 'co-1797-1-escudo-popayan-p-jf', kind: 'coin', country: 'CO' },
   { id: 'ec-1983-10-sucres-specimen-063', kind: 'banknote', country: 'EC' },
   { id: 'mx-1970-1-peso-k000825', kind: 'banknote', country: 'MX' },
+  { id: 'us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US' },
 ];
 
 /** Newly added catalog records (fichas), independent of piece counts. */
@@ -468,6 +469,7 @@ export const catalogAdditions: CatalogEntry[] = [
   { id: 'co-1797-1-escudo-popayan-km56-2' },
   { id: 'ec-1983-10-sucres-p114bs' },
   { id: 'mx-1970-1-peso-p59l' },
+  { id: 'us-nj-178-1776-6s' },
 ];
 
 export type CollectionStats = {
