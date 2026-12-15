@@ -271,6 +271,7 @@ export const additions: Holding[] = [
   { id: 'fj-2018-1-dollar-coca-cola-4417680-048', kind: 'coin', country: 'FJ' },
   { id: 'co-1797-1-escudo-popayan-p-jf', kind: 'coin', country: 'CO' },
   { id: 'ec-1983-10-sucres-specimen-063', kind: 'banknote', country: 'EC' },
+  { id: 'mx-1970-1-peso-k000825', kind: 'banknote', country: 'MX' },
   { id: 'us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US' },
 ];
 
@@ -467,6 +468,7 @@ export const catalogAdditions: CatalogEntry[] = [
   { id: 'fj-2018-1-dollar-coca-cola-km705' },
   { id: 'co-1797-1-escudo-popayan-km56-2' },
   { id: 'ec-1983-10-sucres-p114bs' },
+  { id: 'mx-1970-1-peso-p59l' },
   { id: 'us-nj-178-1776-6s' },
 ];
 

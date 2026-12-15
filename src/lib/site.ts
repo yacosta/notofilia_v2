@@ -1,6 +1,7 @@
 import { BASELINE, collectionStats as holdingsStats } from '../data/holdings';
 import { CHINA_PATH, chinaNoteSlugs } from '../data/china';
 import { dedicatedCatalogPaths as ecuadorPaths, ecuadorNoteSlugs, ECUADOR_PATH } from '../data/ecuador';
+import { dedicatedCatalogPaths as mexicoPaths, mexicoNoteSlugs, MEXICO_PATH } from '../data/mexico';
 import { GUATEMALA_PATH } from '../data/guatemala';
 import { NOTAFILIA_PATH } from '../data/notafilia';
 import { COLOMBIA_PATH, colombiaEraSlugs } from '../data/colombia';
@@ -126,6 +127,7 @@ function uniqueContentSlugs(): Set<string> {
   for (const slug of malaysiaNoteSlugs) slugs.add(slug);
   for (const slug of puertoRicoNoteSlugs) slugs.add(slug);
   for (const slug of ecuadorNoteSlugs) slugs.add(slug);
+  for (const slug of mexicoNoteSlugs) slugs.add(slug);
   for (const slug of mpcVietnamNoteSlugs) slugs.add(slug);
   for (const slug of mpcProgramNoteSlugs) slugs.add(slug);
   for (const slug of unitedStatesNoteSlugs) slugs.add(slug);
@@ -250,6 +252,11 @@ export const collections = [
     en: { title: 'Ecuador', description: 'From the 1884 sucre to dollarization. This case documents a 1901 1-sucre, a 1983 10-sucre specimen, and a pair of 1993 100-sucre notes.' },
   },
   {
+    href: MEXICO_PATH,
+    es: { title: 'México', description: 'Banco de México y el un peso ABNC. Esta vitrina documenta el 1 peso del 22 de julio de 1970 (P#59l).' },
+    en: { title: 'Mexico', description: 'Banco de México and the ABNC one-peso. This case documents the 1-peso of 22 July 1970 (P#59l).' },
+  },
+  {
     href: GUATEMALA_PATH,
     es: { title: 'Guatemala', description: 'Impresión de billetes, banca privada y El Banco Colombiano (1878–1901).' },
     en: { title: 'Guatemala', description: 'Banknote printing, private banks of issue, and El Banco Colombiano (1878–1901).' },
@@ -357,6 +364,7 @@ export const stubPages = [
   { path: 'coleccion/fiyi-numismatica', es: 'Fiyi-Numismática', en: 'Fiji-Numismatics' },
   { path: 'coleccion/puerto-rico', es: 'Puerto Rico', en: 'Puerto Rico' },
   { path: 'coleccion/ecuador', es: 'Ecuador', en: 'Ecuador' },
+  { path: 'coleccion/mexico', es: 'México', en: 'Mexico' },
   { path: 'coleccion/guatemala', es: 'Guatemala', en: 'Guatemala' },
   { path: 'coleccion/polimero-mundial', es: 'Billetes de polímero', en: 'Polymer banknotes' },
   { path: 'coleccion/polimero-mundial/europa/inglaterra', es: 'Inglaterra', en: 'England' },
@@ -436,6 +444,7 @@ const dedicatedEs = [
   ...canadaNoteSlugs,
   ...malaysiaNoteSlugs,
   ...ecuadorPaths,
+  ...mexicoPaths,
   GUATEMALA_PATH.replace(/^\/|\/$/g, ''),
   GLOSSARY_PATH.replace(/^\/|\/$/g, ''),
   ...glossaryTermSlugs,

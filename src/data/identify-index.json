@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T04:06:04.053Z",
+  "generatedAt": "2026-12-15T04:13:10.286Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -7073,6 +7073,45 @@
       "title": {
         "es": "10 · Manzano Farming Co. · 1901",
         "en": "10 · Manzano Farming Co. · 1901"
+      }
+    },
+    {
+      "pieceId": "1-peso-1970-calendario-azteca",
+      "face": "front",
+      "hash": "e86b3366f55b5959",
+      "kind": "banknote",
+      "path": "/coleccion/mexico/1-peso-1970-calendario-azteca/",
+      "pick": "P#59l",
+      "image": "/images/catalog/mexico/mexico-banco-de-mexico-1-peso-1970-k000825-composite.jpg",
+      "title": {
+        "es": "1 peso · Banco de México · 1970",
+        "en": "1 Peso · Banco de México · 1970"
+      }
+    },
+    {
+      "pieceId": "1-peso-1970-calendario-azteca",
+      "face": "front",
+      "hash": "92d6f051b9baac9e",
+      "kind": "banknote",
+      "path": "/coleccion/mexico/1-peso-1970-calendario-azteca/",
+      "pick": "P#59l",
+      "image": "/images/catalog/mexico/mexico-banco-de-mexico-1-peso-1970-k000825-front.jpg",
+      "title": {
+        "es": "1 peso · Banco de México · 1970",
+        "en": "1 Peso · Banco de México · 1970"
+      }
+    },
+    {
+      "pieceId": "1-peso-1970-calendario-azteca",
+      "face": "back",
+      "hash": "f0632979ca7de3f0",
+      "kind": "banknote",
+      "path": "/coleccion/mexico/1-peso-1970-calendario-azteca/",
+      "pick": "P#59l",
+      "image": "/images/catalog/mexico/mexico-banco-de-mexico-1-peso-1970-k000825-back.jpg",
+      "title": {
+        "es": "1 peso · Banco de México · 1970",
+        "en": "1 Peso · Banco de México · 1970"
       }
     },
     {

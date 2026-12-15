@@ -272,8 +272,9 @@ describe('Colombia visual catalogs', () => {
     assert.match(source, /href: GIORI_TEST_NOTES_PATH/);
     assert.match(
       source,
-      /id: 'ecuador'[\s\S]*id: 'moneda-prueba-giori'[\s\S]*id: 'polimero'/,
+      /id: 'ecuador'[\s\S]*id: 'mexico'[\s\S]*id: 'moneda-prueba-giori'[\s\S]*id: 'polimero'/,
     );
+    assert.match(source, /id: 'mexico'[\s\S]*?flag: 'mx'/);
     assert.doesNotMatch(source, /id: 'colombia-catalogo'/);
     assert.doesNotMatch(source, /href: COLOMBIA_NOTES_CATALOG_PATH/);
     assert.doesNotMatch(source, /COLOMBIA_COIN_CATALOG_PATH/);

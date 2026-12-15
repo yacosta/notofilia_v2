@@ -11,6 +11,7 @@ import { comparisonCopy } from '../data/comparison';
 import { contactCopy } from '../data/contact';
 import { PRIVACY_PATH, PRIVACY_UPDATED, privacyCopy } from '../data/privacy';
 import { ecuadorNoteSlugs } from '../data/ecuador';
+import { mexicoNoteSlugs } from '../data/mexico';
 import { editorialPolicyCopy } from '../data/editorial-policy';
 import { articlePath, blogArticles, editorialCopy, newsArticles, type EditorialArticle } from '../data/editorial';
 import { unitedStatesNoteSlugs } from '../data/estados-unidos';
@@ -111,6 +112,7 @@ function pieceSlugSet(): Set<string> {
     colombiaCoinagePieceSlugs,
     chinaNoteSlugs,
     ecuadorNoteSlugs,
+    mexicoNoteSlugs,
     philippinesNoteSlugs,
     philippinesPnbNoteSlugs,
     puertoRicoNoteSlugs,
