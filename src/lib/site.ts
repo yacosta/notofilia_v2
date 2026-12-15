@@ -248,8 +248,8 @@ export const collections = [
   },
   {
     href: ECUADOR_PATH,
-    es: { title: 'Ecuador', description: 'Del sucre de 1884 a la dolarización. Esta vitrina documenta el 1 sucre del Banco del Ecuador de 1901.' },
-    en: { title: 'Ecuador', description: 'From the 1884 sucre to dollarization. This case documents a 1901 Banco del Ecuador 1-sucre.' },
+    es: { title: 'Ecuador', description: 'Del sucre de 1884 a la dolarización. Esta vitrina documenta el 1 sucre de 1901, un espécimen de 10 sucres de 1983 y un par de 100 sucres de 1993.' },
+    en: { title: 'Ecuador', description: 'From the 1884 sucre to dollarization. This case documents a 1901 1-sucre, a 1983 10-sucre specimen, and a pair of 1993 100-sucre notes.' },
   },
   {
     href: MEXICO_PATH,

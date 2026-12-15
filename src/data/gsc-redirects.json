@@ -3095,6 +3095,16 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/ecuador/10-sucres-1983-specimen/": {
+      "target": "/en/collection/ecuador/10-sucres-1983-specimen/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/ecuador/10-sucres-1983-specimen": {
+      "target": "/en/collection/ecuador/10-sucres-1983-specimen/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/espana-numismatica/": {
       "target": "/en/collection/spain-numismatics/",
       "status": 301,

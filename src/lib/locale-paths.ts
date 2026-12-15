@@ -465,6 +465,10 @@ export const PATH_PREFIX_PAIRS: PathPair[] = [
     en: '/collection/ecuador/100-sucres-1993/',
   },
   {
+    es: '/coleccion/ecuador/10-sucres-1983-specimen/',
+    en: '/collection/ecuador/10-sucres-1983-specimen/',
+  },
+  {
     es: '/coleccion/mexico/1-peso-1970-calendario-azteca/',
     en: '/collection/mexico/1-peso-1970-calendario-azteca/',
   },
@@ -984,6 +988,7 @@ export function englishRedirects(): Record<string, string> {
     '/en/coleccion/colombia/',
     '/en/coleccion/ecuador/1-sucre-1901/',
     '/en/coleccion/ecuador/100-sucres-1993/',
+    '/en/coleccion/ecuador/10-sucres-1983-specimen/',
     '/en/coleccion/ecuador/',
     '/en/coleccion/mexico/1-peso-1970-calendario-azteca/',
     '/en/coleccion/mexico/',

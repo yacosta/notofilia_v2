@@ -312,7 +312,8 @@ function collectionSeeds(): CollectionSeed[] {
         serial: piece.serial,
         issuer: note.kicker,
         year: yearFromText(piece.printed.es, piece.title.es, note.kicker.es) || '1901',
-        era: note.id === '100-sucres-1993' ? 'banco-central' : 'banca-libre',
+        era:
+          note.id === '1-sucre-1901' ? 'banca-libre' : 'banco-central',
         flags: flagsFrom(piece.title.es, note.kicker.es, piece.pick, piece.lead.es),
         image: piece.images.front,
         imageAlt: piece.frontCaption,

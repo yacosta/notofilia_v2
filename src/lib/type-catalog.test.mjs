@@ -261,9 +261,10 @@ describe('Collection-wide banknote catalog', () => {
     assert.match(puertoRicoNotesSource, /serial: '32'/);
     assert.match(puertoRicoNotesSource, /serial: '13085'/);
     assert.match(puertoRicoNotesSource, /serial: '4548454'/);
-    const ecuadorHoldings = 3;
-    assert.equal(ecuadorNotes, 2);
+    const ecuadorHoldings = 4;
+    assert.equal(ecuadorNotes, 3);
     assert.match(ecuadorNotesSource, /serial: 'K117574'/);
+    assert.match(ecuadorNotesSource, /serial: '00000000 · SPECIMEN N\.º 063'/);
     assert.match(ecuadorNotesSource, /serial: 'WF00000002'/);
     assert.match(ecuadorNotesSource, /serial: 'WF00000003'/);
     const mexicoHoldings = 1;
@@ -273,9 +274,14 @@ describe('Collection-wide banknote catalog', () => {
     if (!existsSync(allNotesCatalogHtml)) return;
 
     const html = readFileSync(allNotesCatalogHtml, 'utf8');
-    const match = html.match(/const documents = (\[.*?\]);/s);
+    const match =
+      html.match(
+        /<script type="application\/json" id="notofilia-type-catalog-data">(\{.*?\})<\/script>/s,
+      ) || html.match(/const documents = (\[.*?\]);/s);
     assert.ok(match, 'built all-notes catalog embeds documents JSON');
-    const documents = JSON.parse(match[1]);
+    const payload = JSON.parse(match[1]);
+    const documents = Array.isArray(payload) ? payload : payload.documents;
+    assert.ok(Array.isArray(documents), 'catalog payload exposes a documents array');
     const byCountry = documents.reduce((counts, doc) => {
       counts[doc.country] = (counts[doc.country] || 0) + 1;
       return counts;
