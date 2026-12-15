@@ -250,6 +250,16 @@ describe('sitemap coverage for Connecticut 20 shillings 1780', () => {
   });
 });
 
+describe('sitemap coverage for New Jersey 6 shillings 1776', () => {
+  it('maps the colonial piece pair used in dedicated catalog paths', () => {
+    assert.equal(
+      localizePath('/coleccion/estados-unidos/6-chelines-nueva-jersey-1776/', 'en'),
+      '/en/collection/united-states/6-shillings-new-jersey-1776/',
+    );
+    assert.match(sitemapSource, /dedicatedCatalogPaths/);
+  });
+});
+
 describe('sitemap coverage for United States numismatics', () => {
   it('maps the coinage series, Hard Times case, and piece pairs used in dedicated catalog paths', () => {
     assert.equal(
