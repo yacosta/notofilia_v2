@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T03:37:48.996Z",
+  "generatedAt": "2026-12-15T03:58:37.271Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -3251,6 +3251,45 @@
       "title": {
         "es": "1 sucre · Banco del Ecuador · 1901",
         "en": "1 Sucre · Banco del Ecuador · 1901"
+      }
+    },
+    {
+      "pieceId": "10-sucres-1983-specimen",
+      "face": "front",
+      "hash": "e9aa94aa6ae16cb1",
+      "kind": "banknote",
+      "path": "/coleccion/ecuador/10-sucres-1983-specimen/",
+      "pick": "P#114bs",
+      "image": "/images/catalog/ecuador/ecuador-banco-central-10-sucres-1983-00000000-specimen-063-composite.jpg",
+      "title": {
+        "es": "10 sucres · espécimen · 1983",
+        "en": "10 Sucres · specimen · 1983"
+      }
+    },
+    {
+      "pieceId": "10-sucres-1983-specimen",
+      "face": "front",
+      "hash": "8b658ab2b494f6e8",
+      "kind": "banknote",
+      "path": "/coleccion/ecuador/10-sucres-1983-specimen/",
+      "pick": "P#114bs",
+      "image": "/images/catalog/ecuador/ecuador-banco-central-10-sucres-1983-00000000-specimen-063-front.jpg",
+      "title": {
+        "es": "10 sucres · espécimen · 1983",
+        "en": "10 Sucres · specimen · 1983"
+      }
+    },
+    {
+      "pieceId": "10-sucres-1983-specimen",
+      "face": "back",
+      "hash": "f0b2e9b1d258b4c8",
+      "kind": "banknote",
+      "path": "/coleccion/ecuador/10-sucres-1983-specimen/",
+      "pick": "P#114bs",
+      "image": "/images/catalog/ecuador/ecuador-banco-central-10-sucres-1983-00000000-specimen-063-back.jpg",
+      "title": {
+        "es": "10 sucres · espécimen · 1983",
+        "en": "10 Sucres · specimen · 1983"
       }
     },
     {

@@ -1,0 +1,9 @@
+---
+import EcuadorNotePage from '../../../../components/catalog/EcuadorNotePage.astro';
+import { noteById } from '../../../../data/ecuador';
+
+const note = noteById('10-sucres-1983-specimen');
+if (!note) throw new Error('Missing Ecuador 1983 10-sucres specimen catalog note');
+---
+
+<EcuadorNotePage locale="es" note={note} />
