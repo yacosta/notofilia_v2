@@ -44,7 +44,7 @@ const seo = piecePageMeta({
   kicker: note.kicker[locale],
   lead: note.lead[locale],
   locale,
-  country: 'Mexico',
+  country: locale === 'en' ? 'Mexico' : 'México',
 });
 const siblings = pieceSiblings(mexicoNotes, note.path);
 const jsonCrumbs = [
