@@ -3,6 +3,7 @@ import { COLOMBIA_PATH } from './colombia';
 import { ECUADOR_PATH } from './ecuador';
 import { GUATEMALA_PATH } from './guatemala';
 import { USA_PATH } from './estados-unidos';
+import { MEXICO_PATH } from './mexico';
 import { SERIES_PATH } from './philippines-victory-66';
 import { POLIMERO_MUNDIAL_PATH } from './polimero-mundial';
 import { PUERTO_RICO_PATH } from './puerto-rico';
@@ -60,6 +61,15 @@ export const notafiliaCountries: NotafiliaCountry[] = [
     lead: {
       es: 'Del sucre de 1884 a la dolarización. Esta vitrina documenta el 1 sucre de 1901, un espécimen de 10 sucres de 1983 y un par de 100 sucres de 1993.',
       en: 'From the 1884 sucre to dollarization. This case documents a 1901 1-sucre, a 1983 10-sucre specimen, and a pair of 1993 100-sucre notes.',
+    },
+  },
+  {
+    href: MEXICO_PATH,
+    years: { es: '1936–1970', en: '1936–1970' },
+    title: { es: 'México', en: 'Mexico' },
+    lead: {
+      es: 'Banco de México y el un peso ABNC. Esta vitrina documenta el 1 peso del 22 de julio de 1970 (P#59l).',
+      en: 'Banco de México and the ABNC one-peso. This case documents the 1-peso of 22 July 1970 (P#59l).',
     },
   },
   {
@@ -157,7 +167,7 @@ export const notafiliaCopy = {
     standardLabel: 'Estándar Notofilia',
     holdingsTitle: 'El catálogo',
     holdingsIntro:
-      'Una vitrina por tarjeta, de izquierda a derecha según se documente. Hoy abren Colombia, Estados Unidos, Filipinas, Puerto Rico, Ecuador, Guatemala y el polímero mundial.',
+      'Una vitrina por tarjeta, de izquierda a derecha según se documente. Hoy abren Colombia, Estados Unidos, Filipinas, Puerto Rico, Ecuador, México, Guatemala y el polímero mundial.',
     viewCountry: 'Leer el catálogo',
     eraLabel: 'Época',
     visualCatalogLead: 'Todos los billetes documentados, de cualquier país, están en el catálogo visual. Se actualiza al añadir cada ficha.',
@@ -242,7 +252,7 @@ export const notafiliaCopy = {
     standardLabel: 'Notofilia standard',
     holdingsTitle: 'The catalog',
     holdingsIntro:
-      'One case to a card, left to right as each is documented. Colombia, the United States, the Philippines, Puerto Rico, Ecuador, Guatemala, and world polymer open the row.',
+      'One case to a card, left to right as each is documented. Colombia, the United States, the Philippines, Puerto Rico, Ecuador, Mexico, Guatemala, and world polymer open the row.',
     viewCountry: 'Read the catalog',
     eraLabel: 'Period',
     visualCatalogLead: 'Every documented banknote, from any country, is in the visual catalog. It updates as each record is added.',
