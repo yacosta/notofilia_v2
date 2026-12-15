@@ -3254,6 +3254,45 @@
       }
     },
     {
+      "pieceId": "10-sucres-1983-specimen",
+      "face": "front",
+      "hash": "e9aa94aa6ae16cb1",
+      "kind": "banknote",
+      "path": "/coleccion/ecuador/10-sucres-1983-specimen/",
+      "pick": "P#114bs",
+      "image": "/images/catalog/ecuador/ecuador-banco-central-10-sucres-1983-00000000-specimen-063-composite.jpg",
+      "title": {
+        "es": "10 sucres · espécimen · 1983",
+        "en": "10 Sucres · specimen · 1983"
+      }
+    },
+    {
+      "pieceId": "10-sucres-1983-specimen",
+      "face": "front",
+      "hash": "8b658ab2b494f6e8",
+      "kind": "banknote",
+      "path": "/coleccion/ecuador/10-sucres-1983-specimen/",
+      "pick": "P#114bs",
+      "image": "/images/catalog/ecuador/ecuador-banco-central-10-sucres-1983-00000000-specimen-063-front.jpg",
+      "title": {
+        "es": "10 sucres · espécimen · 1983",
+        "en": "10 Sucres · specimen · 1983"
+      }
+    },
+    {
+      "pieceId": "10-sucres-1983-specimen",
+      "face": "back",
+      "hash": "f0b2e9b1d258b4c8",
+      "kind": "banknote",
+      "path": "/coleccion/ecuador/10-sucres-1983-specimen/",
+      "pick": "P#114bs",
+      "image": "/images/catalog/ecuador/ecuador-banco-central-10-sucres-1983-00000000-specimen-063-back.jpg",
+      "title": {
+        "es": "10 sucres · espécimen · 1983",
+        "en": "10 Sucres · specimen · 1983"
+      }
+    },
+    {
       "pieceId": "100-sucres-1993",
       "face": "front",
       "hash": "72aaaa7256696917",
