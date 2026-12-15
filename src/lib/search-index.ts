@@ -598,14 +598,12 @@ function pieceSeeds(): PieceSeed[] {
 }
 
 export type CatalogueSummaryItem = {
-  id: string;
   title: { es: string; en: string };
   country: string;
   year: string;
-  issuer: string;
-  printer: string;
   codes: { pick: string; bg: string; km: string; ht: string };
-  url: { es: string; en: string };
+  es_url: string;
+  en_url: string;
 };
 
 function countryFromPath(path: string): string {
@@ -637,20 +635,15 @@ function catalogCodes(pick: string): CatalogueSummaryItem['codes'] {
   return codes;
 }
 
-/** Non-sensitive catalogue index for /api/catalogue-summary.json. Serials and certs stay off this file. */
+/** Non-sensitive catalogue index for /api/catalogue-summary.json. Serials, certs, and prices stay off this file. */
 export function catalogueSummary(): CatalogueSummaryItem[] {
   return pieceSeeds().map((seed) => ({
-    id: seed.id,
     title: seed.title,
     country: countryFromPath(seed.path),
     year: seed.title.es.match(/\b((?:1[789]|20)\d{2})\b/)?.[1] ?? '',
-    issuer: seed.kicker?.es ?? '',
-    printer: '',
     codes: catalogCodes(seed.pick ?? ''),
-    url: {
-      es: localizePath(seed.path, 'es'),
-      en: localizePath(seed.path, 'en'),
-    },
+    es_url: localizePath(seed.path, 'es'),
+    en_url: localizePath(seed.path, 'en'),
   }));
 }
 

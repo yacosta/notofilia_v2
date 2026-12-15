@@ -15,9 +15,12 @@ const robots = readFileSync(new URL('../../public/robots.txt', import.meta.url),
 describe('robots.txt AI and search crawlers', () => {
   it('allows GPTBot, ClaudeBot, PerplexityBot, Google-Extended, OAI-SearchBot, and Bingbot', () => {
     for (const bot of ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'OAI-SearchBot', 'Bingbot']) {
-      assert.match(robots, new RegExp(`User-agent: ${bot}\\s+Allow: /`, 'm'));
+      assert.match(robots, new RegExp(`User-agent: ${bot}`));
     }
-    assert.doesNotMatch(robots, /Disallow: \//);
+    assert.match(robots, /User-agent: \*\s+Allow: \//m);
+    assert.doesNotMatch(robots, /^\s*Disallow:/m);
+    assert.doesNotMatch(robots, /Disallow:\s*\/buscar/);
+    assert.doesNotMatch(robots, /Disallow:\s*\/en\/search/);
   });
 });
 
@@ -26,13 +29,14 @@ describe('llms.txt and grading-guide SEO copy', () => {
 
   it('keeps the grading guide in llms.txt and lists glossary, guides, and country catalogues', () => {
     assert.ok(grading);
-    assert.match(manifestSource, /sectionBlock\('Glossary'/);
+    assert.match(manifestSource, /'Glossary'/);
     assert.match(manifestSource, /sectionBlock\('Guides'/);
-    assert.match(manifestSource, /'Recent news'/);
-    assert.match(manifestSource, /RECENT_NEWS_LIMIT = 15/);
+    assert.match(manifestSource, /## Optional/);
+    assert.match(manifestSource, /RECENT_NEWS_LIMIT = 5/);
     assert.match(manifestSource, /newsArticles/);
-    assert.match(manifestSource, /colección privada y catálogo bilingüe/i);
-    assert.match(manifestSource, /https:\/\/notofilia\.com\/sitemap\.txt/);
+    assert.match(manifestSource, /Private bilingual catalogue of historic banknotes/);
+    assert.match(manifestSource, /\$\{SITE_URL\}\/sitemap\.txt/);
+    assert.match(manifestSource, /llms-full\.txt/);
     assert.match(seoSource, /llmsCountryCatalogues/);
     assert.match(seoSource, /export \{ llmsTxt \}/);
     assert.match(grading.seoTitle.es, /PMG, PCGS y NGC/);
