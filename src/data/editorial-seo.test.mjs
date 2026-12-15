@@ -50,6 +50,16 @@ describe('editorial SEO helpers', () => {
       true,
     );
     assert.match(editorialSource, /export function articleImage/);
+    const siteSource = readFileSync(new URL('../lib/site.ts', import.meta.url), 'utf8');
+    assert.match(siteSource, /export function editorialCardImageClass/);
+    assert.match(siteSource, /imageFit: item\.imageFit/);
+    const homeSource = readFileSync(new URL('../components/HomePage.astro', import.meta.url), 'utf8');
+    const indexSource = readFileSync(
+      new URL('../components/editorial/EditorialIndexPage.astro', import.meta.url),
+      'utf8',
+    );
+    assert.match(homeSource, /editorialCardImageClass\(item\.imageFit\)/);
+    assert.match(indexSource, /editorialCardImageClass\(item\.imageFit\)/);
     for (const locale of ['es', 'en']) {
       const html = article.bodyHtml[locale];
       assert.match(html, /UNC/);

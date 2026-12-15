@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Breadcrumb from '../Breadcrumb.astro';
 import CardImage from '../CardImage.astro';
 import NewWindowHint from '../NewWindowHint.astro';
-import { copy, localizePath, SITE_URL, type Locale } from '../../lib/site';
+import { copy, editorialCardImageClass, localizePath, SITE_URL, type Locale } from '../../lib/site';
 import {
   articleImage,
   blogArticles,
@@ -80,9 +80,13 @@ const jsonLd = {
                       href={localizePath(item.href, locale)}
                       class="block overflow-hidden no-underline"
                     >
-                      <CardImage src={articleImage(item, locale)} alt={item.imageAlt[locale]} />
+                      <CardImage
+                        src={articleImage(item, locale)}
+                        alt={item.imageAlt[locale]}
+                        class={editorialCardImageClass(item.imageFit)}
+                      />
                     </a>
-                  ) : null
+                  ) : null}
                 }
                 <div class="flex flex-1 flex-col p-5">
                   <p class="m-0 font-sans text-[14px]/5 tracking-[0.08em] text-muted">

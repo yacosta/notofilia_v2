@@ -4,6 +4,7 @@ import CardImage from './CardImage.astro';
 import {
   articles,
   copy,
+  editorialCardImageClass,
   localizePath,
   milestones,
   news,
@@ -154,7 +155,11 @@ const featuredNews = news.slice(0, 6);
               <article class="h-full overflow-hidden rounded-[6px] border border-line-strong bg-panel">
                 {articleImage(item, locale) ? (
                   <a href={localizePath(item.href, locale)} class="block no-underline">
-                    <CardImage src={articleImage(item, locale)} alt={item.imageAlt?.[locale] ?? ''} />
+                    <CardImage
+                      src={articleImage(item, locale)}
+                      alt={item.imageAlt?.[locale] ?? ''}
+                      class={editorialCardImageClass(item.imageFit)}
+                    />
                   </a>
                 ) : null}
                 <div class="p-5">
@@ -200,7 +205,11 @@ const featuredNews = news.slice(0, 6);
               <article class="h-full overflow-hidden rounded-[6px] border border-line-strong bg-bg">
                 {articleImage(item, locale) ? (
                   <a href={localizePath(item.href, locale)} class="block no-underline">
-                    <CardImage src={articleImage(item, locale)} alt={item.imageAlt?.[locale] ?? ''} />
+                    <CardImage
+                      src={articleImage(item, locale)}
+                      alt={item.imageAlt?.[locale] ?? ''}
+                      class={editorialCardImageClass(item.imageFit)}
+                    />
                   </a>
                 ) : null}
                 <div class="p-5">

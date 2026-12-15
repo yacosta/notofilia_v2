@@ -277,12 +277,21 @@ export type ArticleItem = {
   image?: string | { es: string; en: string };
   imageAlt?: { es: string; en: string };
   dek?: { es: string; en: string };
+  /** Match article-page letterboxing when the figure must not be cropped on cards. */
+  imageFit?: 'contain' | 'cover';
 };
 
 export type NewsItem = ArticleItem & {
   source: string;
   sourceUrl: string;
 };
+
+/** Card thumb class: keep `imageFit: 'contain'` figures fully visible. */
+export function editorialCardImageClass(imageFit?: 'contain' | 'cover'): string {
+  return imageFit === 'contain'
+    ? 'aspect-video w-full bg-panel object-contain'
+    : 'aspect-video w-full object-cover';
+}
 
 export const articles: ArticleItem[] = blogArticles.map((item) => ({
   href: item.href,
@@ -293,6 +302,7 @@ export const articles: ArticleItem[] = blogArticles.map((item) => ({
   image: item.image,
   imageAlt: item.imageAlt,
   dek: item.dek,
+  imageFit: item.imageFit,
 }));
 
 export const news: NewsItem[] = newsArticles.map((item) => ({
@@ -304,6 +314,7 @@ export const news: NewsItem[] = newsArticles.map((item) => ({
   image: item.image,
   imageAlt: item.imageAlt,
   dek: item.dek,
+  imageFit: item.imageFit,
   source: item.sourceName ?? '',
   sourceUrl: item.sourceUrl ?? '',
 }));
