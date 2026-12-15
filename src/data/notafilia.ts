@@ -58,8 +58,8 @@ export const notafiliaCountries: NotafiliaCountry[] = [
     years: { es: '1884–2000', en: '1884–2000' },
     title: { es: 'Ecuador', en: 'Ecuador' },
     lead: {
-      es: 'Del sucre de 1884 a la dolarización. Esta vitrina documenta el 1 sucre del Banco del Ecuador de 1901.',
-      en: 'From the 1884 sucre to dollarization. This case documents a 1901 Banco del Ecuador 1-sucre.',
+      es: 'Del sucre de 1884 a la dolarización. Esta vitrina documenta el 1 sucre de 1901, un espécimen de 10 sucres de 1983 y un par de 100 sucres de 1993.',
+      en: 'From the 1884 sucre to dollarization. This case documents a 1901 1-sucre, a 1983 10-sucre specimen, and a pair of 1993 100-sucre notes.',
     },
   },
   {
