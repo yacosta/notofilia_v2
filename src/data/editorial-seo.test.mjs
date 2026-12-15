@@ -1574,6 +1574,64 @@ describe('December 2026 eight-coin note', () => {
   });
 });
 
+describe('North Macedonia 2,000-denar date', () => {
+  it('publishes the May 2025 B107b confirmation without a price or a new holding', () => {
+    const article = newsArticles.find((item) => item.slug === 'macedonia-norte-2000-denares-mayo-2025-b107b');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'north-macedonia-2000-denar-may-2025-b107b');
+    assert.equal(article.published, '2026-12-15');
+    assert.equal(article.sourceName, 'BanknoteNews');
+    assert.equal(article.sourceUrl, 'https://banknotenews.com/?p=51918');
+    assert.equal(article.claim, null);
+    assert.equal(article.image, '/uploads/sede-banco-nacional-macedonia-norte.jpg');
+    assert.equal(article.imageWidth, 1536);
+    assert.equal(article.imageHeight, 2048);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/sede-banco-nacional-macedonia-norte.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/sede-banco-nacional-macedonia-norte-card.jpg', import.meta.url)),
+      true,
+    );
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.doesNotMatch(body, /US\$|\$\d|10[,.]000[,.]000|wikipedia\.org/i);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /B107b/);
+      assert.match(html, /B107a/);
+      assert.match(html, /МАЈ 2025/);
+      assert.match(html, /00\.05\.2025/);
+      assert.match(html, /JeromeCollection\.com/);
+      assert.match(html, /Lasko Dzurovski/);
+      assert.match(html, /Guitardemon666/);
+      assert.match(html, /\/glosario\/banknote-book\//);
+      assert.match(html, /\/glosario\/banco-emisor\//);
+      assert.match(html, /\/glosario\/anverso\//);
+      assert.match(html, /\/glosario\/reverso\//);
+      assert.match(html, /\/glosario\/notafilia\//);
+      assert.match(html, /no está en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+    }
+    assert.match(article.bodyHtml.es, /15 de diciembre de 2016/);
+    assert.match(article.bodyHtml.en, /15 December 2016/);
+    assert.match(article.bodyHtml.es, /25 de octubre de 2022/);
+    assert.match(article.bodyHtml.en, /25 October 2022/);
+    assert.match(article.caption.es, /No es el billete/);
+    assert.match(article.caption.en, /Not the 2,000-denar note/);
+  });
+});
+
 describe('new bilingual demand pages', () => {
   it('keeps editorial policy and counterfeit how-to files', () => {
     assert.equal(existsSync(new URL('./editorial-policy.ts', import.meta.url)), true);
