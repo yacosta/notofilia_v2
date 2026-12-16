@@ -864,6 +864,14 @@ describe('locale path mapping', () => {
       '/blog/grados-deterioro-billete-colombiano/',
     );
     assert.equal(
+      localizePath('/blog/errores-impresion-billete-50000-precio/', 'en'),
+      '/en/blog/printing-errors-50000-peso-note-price/',
+    );
+    assert.equal(
+      otherLocalePath('/en/blog/printing-errors-50000-peso-note-price/', 'en'),
+      '/blog/errores-impresion-billete-50000-precio/',
+    );
+    assert.equal(
       localizePath('/blog/mejores-empresas-certificacion-monedas-billetes/', 'en'),
       '/en/blog/best-coin-and-banknote-grading-companies/',
     );
@@ -987,6 +995,10 @@ describe('locale path mapping', () => {
     assert.equal(
       redirects['/en/blog/grados-deterioro-billete-colombiano/'],
       '/en/blog/colombian-banknote-degradation-grades/',
+    );
+    assert.equal(
+      redirects['/en/blog/errores-impresion-billete-50000-precio/'],
+      '/en/blog/printing-errors-50000-peso-note-price/',
     );
     assert.equal(
       redirects['/en/blog/cacique-calarca-trascendencia-numismatica/'],

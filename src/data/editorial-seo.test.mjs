@@ -75,6 +75,45 @@ describe('editorial SEO helpers', () => {
     assert.match(article.caption.en, /not collection records/);
   });
 
+  it('publishes the 50,000 printing-errors guide as part 2 with both plates', () => {
+    const article = blogArticles.find((item) => item.slug === 'errores-impresion-billete-50000-precio');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'printing-errors-50000-peso-note-price');
+    assert.deepEqual(article.image, {
+      es: '/uploads/variaciones-errores-impresion-billete-50000-pesos-garcia-marquez.jpg',
+      en: '/uploads/variations-printing-errors-50000-peso-garcia-marquez.jpg',
+    });
+    assert.equal(article.imageWidth, 1600);
+    assert.equal(article.imageHeight, 900);
+    assert.equal(article.imageFit, 'contain');
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length <= 155);
+    assert.ok(article.description.en.length <= 155);
+    assert.ok(article.directAnswer?.es);
+    assert.ok(article.directAnswer?.en);
+    for (const name of [
+      'variaciones-errores-impresion-billete-50000-pesos-garcia-marquez.jpg',
+      'variaciones-errores-impresion-billete-50000-pesos-garcia-marquez-card.jpg',
+      'variations-printing-errors-50000-peso-garcia-marquez.jpg',
+      'variations-printing-errors-50000-peso-garcia-marquez-card.jpg',
+      'errores-fabricacion-seriados-discordantes-doble-impresion-billete-50000.jpg',
+      'errores-fabricacion-seriados-discordantes-doble-impresion-billete-50000-card.jpg',
+      'manufacturing-errors-mismatched-serials-double-print-50000.jpg',
+      'manufacturing-errors-mismatched-serials-double-print-50000-card.jpg',
+    ]) {
+      assert.equal(existsSync(new URL(`../../public/uploads/${name}`, import.meta.url)), true, name);
+    }
+    assert.match(article.bodyHtml.es, /errores-fabricacion-seriados-discordantes-doble-impresion-billete-50000\.jpg/);
+    assert.match(article.bodyHtml.en, /manufacturing-errors-mismatched-serials-double-print-50000\.jpg/);
+    assert.match(article.bodyHtml.es, /\/blog\/grados-deterioro-billete-colombiano\//);
+    assert.match(article.bodyHtml.en, /\/blog\/grados-deterioro-billete-colombiano\//);
+    assert.match(article.bodyHtml.es, /pcgs\.com\/banknote\/error/);
+    assert.match(article.bodyHtml.en, /pmgnotes\.com\/news\/article\/9976/);
+    assert.match(article.caption.es, /no reproduce billetes reales/);
+    assert.match(article.caption.en, /does not reproduce real notes/);
+  });
+
   it('publishes the Calarcá 1952 essay from checked sources and without a price', () => {
     const article = blogArticles.find((item) => item.slug === 'cacique-calarca-trascendencia-numismatica');
     assert.ok(article);

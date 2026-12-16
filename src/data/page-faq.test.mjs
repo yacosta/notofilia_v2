@@ -6,6 +6,7 @@ describe('FAQ copy for guides and country pages', () => {
   it('covers featured guides with question-form bilingual answers', () => {
     const slugs = [
       'grados-deterioro-billete-colombiano',
+      'errores-impresion-billete-50000-precio',
       'mejores-empresas-certificacion-monedas-billetes',
       'mylar-si-plastico-no-como-guardar-billetes',
       'tres-imprentas-misterio-pie-imprenta-billetes-colombianos',

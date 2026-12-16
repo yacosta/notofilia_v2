@@ -118,6 +118,11 @@
     },
     "related": [
       {
+        "href": "/blog/errores-impresion-billete-50000-precio/",
+        "title": "Errores de impresión del 50.000 y su efecto en el precio (parte 2)",
+        "dek": ""
+      },
+      {
         "href": "/blog/como-se-valora-un-billete-colombiano/",
         "title": "Cómo se valora un billete colombiano",
         "dek": ""
@@ -156,6 +161,194 @@
       {
         "name": "Gabriel García Márquez",
         "type": "Person"
+      },
+      {
+        "name": "PMG",
+        "type": "Organization",
+        "mention": true
+      }
+    ]
+  },
+  {
+    "slug": "errores-impresion-billete-50000-precio",
+    "slugEn": "printing-errors-50000-peso-note-price",
+    "href": "/blog/errores-impresion-billete-50000-precio/",
+    "title": {
+      "es": "Errores de impresión del 50.000 y su efecto en el precio",
+      "en": "Printing errors on the 50,000 and how they affect price"
+    },
+    "dek": {
+      "es": "Serial bajo, muestra, pliegues y tinta faltante: cómo cada error o variante del 50.000 de García Márquez mueve su precio.",
+      "en": "Low serials, specimens, folds, and missing ink: how each error or variety on the García Márquez 50,000 moves its price."
+    },
+    "description": {
+      "es": "Serial bajo, muestra, pliegues, doble impresión y tinta faltante: cómo cada error o variante del 50.000 de García Márquez mueve su precio.",
+      "en": "Low serials, specimens, folds, double printing, and missing ink: how each error or variety on the García Márquez 50,000 moves its price."
+    },
+    "seoTitle": {
+      "es": "Errores de impresión del 50.000 pesos",
+      "en": "50,000-peso printing errors and price"
+    },
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "dateEs": "15 de diciembre de 2026",
+    "dateEn": "December 15, 2026",
+    "updatedEs": "15 de diciembre de 2026",
+    "updatedEn": "December 15, 2026",
+    "reviewer": "Yezid Acosta",
+    "keywords": {
+      "es": [
+        "errores de impresión",
+        "billete 50.000",
+        "García Márquez",
+        "notafilia",
+        "numeración especial",
+        "PMG",
+        "PCGS Banknote"
+      ],
+      "en": [
+        "printing errors",
+        "50,000-peso note",
+        "García Márquez",
+        "notaphily",
+        "fancy serial numbers",
+        "PMG",
+        "PCGS Banknote"
+      ]
+    },
+    "primarySources": [
+      {
+        "label": {
+          "es": "PCGS Banknote — Error Designations",
+          "en": "PCGS Banknote — Error Designations"
+        },
+        "url": "https://www.pcgs.com/banknote/error"
+      },
+      {
+        "label": {
+          "es": "PMG — Error Note Chronicles: Mismatched Serial Number Error",
+          "en": "PMG — Error Note Chronicles: Mismatched Serial Number Error"
+        },
+        "url": "https://www.pmgnotes.com/news/article/9976/"
+      },
+      {
+        "label": {
+          "es": "PMG — Error Note Chronicles: Duplicate Serial Number",
+          "en": "PMG — Error Note Chronicles: Duplicate Serial Number"
+        },
+        "url": "https://www.pmgnotes.com/news/article/12425"
+      },
+      {
+        "label": {
+          "es": "PMG — Error Note Chronicles: Gutter Fold Error",
+          "en": "PMG — Error Note Chronicles: Gutter Fold Error"
+        },
+        "url": "https://www.pmgnotes.com/news/article/10779"
+      },
+      {
+        "label": {
+          "es": "PMG — Error Note Chronicles: Multiple Impression Error",
+          "en": "PMG — Error Note Chronicles: Multiple Impression Error"
+        },
+        "url": "https://www.pmgnotes.com/news/article/11554/"
+      },
+      {
+        "label": {
+          "es": "Banco de la República — consultas sobre autenticidad y cambiabilidad",
+          "en": "Banco de la República — authenticity and exchangeability queries"
+        },
+        "url": "https://www.banrep.gov.co/es/billetes-monedas/consultas-sobre-autenticidad-cambiabilidad"
+      },
+      {
+        "label": {
+          "es": "Pulzo — billetes de 50.000 que pueden costar 700.000",
+          "en": "Pulzo — 50,000-peso notes that may cost 700,000"
+        },
+        "url": "https://www.pulzo.com/economia/billetes-50000-que-puede-costar-700000-coleccionistas-buscan-PP5293246"
+      },
+      {
+        "label": {
+          "es": "El Tiempo — el billete colombiano que puede valer hasta 500 mil pesos",
+          "en": "El Tiempo — the Colombian note that may be worth up to 500,000 pesos"
+        },
+        "url": "https://www.eltiempo.com/cultura/gente/el-billete-colombiano-que-puede-valer-hasta-500-mil-pesos-aun-circula-en-el-mercado-3417819"
+      },
+      {
+        "label": {
+          "es": "iProfesional — detalles que pueden hacer que un billete valga más",
+          "en": "iProfesional — details that can make a note worth more"
+        },
+        "url": "https://www.iprofesional.com/actualidad/471546-los-detalles-que-pueden-hacer-que-un-billete-valga-mas-de-lo-que-indica"
+      }
+    ],
+    "image": {
+      "es": "/uploads/variaciones-errores-impresion-billete-50000-pesos-garcia-marquez.jpg",
+      "en": "/uploads/variations-printing-errors-50000-peso-garcia-marquez.jpg"
+    },
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageFit": "contain",
+    "imageAlt": {
+      "es": "Lámina ilustrativa con seis variantes del billete de 50.000 pesos de García Márquez: serial bajo, serial sólido, muestra con sello diagonal, pliegue de corte, impresión faltante y tinta insuficiente",
+      "en": "Illustrative plate with six varieties of the García Márquez 50,000-peso note: low serial, solid serial, specimen with diagonal stamp, cutting fold, missing print, and insufficient inking"
+    },
+    "caption": {
+      "es": "Variantes y errores del 50.000 de García Márquez. Ilustración de referencia generada digitalmente: no reproduce billetes reales ni piezas de la colección de Notofilia.",
+      "en": "Varieties and errors of the García Márquez 50,000. Digitally generated reference illustration: it does not reproduce real notes or pieces from the Notofilia collection."
+    },
+    "bodyHtml": {
+      "es": "<p><em>Esta es la parte 2 de la serie sobre el 50.000 de García Márquez. Aquí no hay tasaciones: las pocas cifras que aparecen son ofertas o ventas de terceros, señaladas como tales, y sirven solo para mostrar qué tan dispersos pueden ser los precios.</em></p>\n<p>En la <a href=\"/blog/grados-deterioro-billete-colombiano/\">primera parte</a> vimos cómo el desgaste le quita plata a un billete. Los errores de fabricación y las numeraciones especiales juegan al revés: son rarezas que, si se cumplen ciertas condiciones, hacen que un papel que cualquiera lleva en la billetera cotice por encima de lo que le correspondería solo por su estado. Pero «si se cumplen ciertas condiciones» es la parte que casi nunca cuentan los titulares. Una falla visible no equivale a un billete valioso, y las dos láminas de este artículo sirven para entender por qué.</p>\n<h2 id=\"variante-error-dano\">Variante, error o daño: tres cosas distintas</h2>\n<p>Antes de hablar de precio conviene separar tres situaciones que en la calle se mezclan todo el tiempo:</p>\n<ul>\n<li><strong>Numeración especial.</strong> El billete salió perfecto de la imprenta; lo que lo distingue es su serial (muy bajo, de dígitos repetidos, capicúa). Su valor nace de la demanda por ese patrón numérico, no de un defecto.</li>\n<li><strong>Error de fabricación.</strong> Una falla del proceso industrial ocurrida antes de que el billete saliera de la imprenta: un pliegue del papel, una capa de tinta que no se imprimió, una segunda pasada. Las certificadoras los clasifican por tipo y los tratan como una categoría propia.</li>\n<li><strong>Daño posterior.</strong> Rasgaduras, manchas, recortes o borrados que pasaron después, en manos de alguien. No es un error: entra en el grado de conservación que vimos en la parte 1 y, si hubo intención de engañar, en el terreno de la alteración.</li>\n</ul>\n<p>Cada tipo mueve el precio por una razón diferente, y confundirlos es la manera más rápida de pagar de más.</p>\n<h2 id=\"seis-variantes\">Las seis variantes de la primera lámina</h2>\n<h3 id=\"serial-bajo\">Serial bajo (00000001)</h3>\n<p>Un serial muy bajo se cotiza por escasez numérica. Como referencia de mercado: una nota de prensa reportó un 50.000 de la primera emisión (circulación desde finales de 2000), fechado en 2001 y con serial 00000290, publicado a la venta por 730.000 pesos en una tienda de coleccionismo. Es una <strong>oferta</strong>, no una venta confirmada, y corresponde a la familia anterior, no a la de García Márquez. La misma nota recuerda que el precio final depende de la demanda, del estado y de la autenticidad (<a href=\"https://www.pulzo.com/economia/billetes-50000-que-puede-costar-700000-coleccionistas-buscan-PP5293246\">Pulzo</a>).</p>\n<p>Un matiz que vale la pena: un número bajo se valora como numeración, y por sí solo no demuestra que el billete fuera «el primero emitido».</p>\n<p><strong>Efecto en el precio:</strong> sube, a veces con fuerza, siempre que el billete esté en muy buen estado.</p>\n<h3 id=\"serial-solido\">Serial sólido (11111111)</h3>\n<p>Los seriales de dígitos idénticos pertenecen a la misma familia de numeraciones especiales que los capicúas o «radar». Cuanto más improbable y más fácil de reconocer es el patrón, más coleccionistas lo quieren. En la prensa colombiana circuló el caso de un 50.000 de la familia anterior con serial radar 38322283 al que se le atribuía un valor de hasta 500.000 pesos: una estimación publicada, no una transacción (<a href=\"https://www.eltiempo.com/cultura/gente/el-billete-colombiano-que-puede-valer-hasta-500-mil-pesos-aun-circula-en-el-mercado-3417819\">El Tiempo</a>). Para revisar el serial de su billete, use la <a href=\"/herramientas/numeracion-especial/\">herramienta de numeración especial</a>.</p>\n<p><strong>Efecto en el precio:</strong> sube; el tamaño del alza lo decide la demanda por ese patrón y el estado del billete.</p>\n<h3 id=\"billete-muestra\">Billete muestra (00000000)</h3>\n<p>Un billete muestra (<em>specimen</em>) es una pieza producida como referencia, no para circular: suele llevar ceros en la numeración y un sello que la invalida como dinero, tal como lo sugiere la ilustración. Si es auténtica y viene con documentación de origen, puede ser muy buscada. Si no la tiene, no hay manera de distinguirla de una simulación, y sin ventas comparables tampoco hay cómo ponerle precio. Si le ofrecen una, pida el origen por escrito antes de hablar de plata.</p>\n<p><strong>Efecto en el precio:</strong> puede ser alto con procedencia comprobada; sin ella, el riesgo supera al posible premio.</p>\n<h3 id=\"pliegue-corte\">Pliegue de corte tipo mariposa</h3>\n<p>Durante la impresión, las hojas pasan por distintos mecanismos y a veces un borde se dobla; el pliegue puede ocurrir antes, durante o después de alguna de las pasadas, según describe <a href=\"https://www.pcgs.com/banknote/error\">PCGS Banknote</a>. En la lámina, una solapa de papel sin recortar sobresale del margen del billete. Estas solapas son frágiles: si se rompen o se arrugan, parte del atractivo desaparece, así que el cuidado del pliegue cuenta tanto como el error.</p>\n<p><strong>Efecto en el precio:</strong> sube cuando el pliegue es grande, limpio y está intacto; si es mínimo, casi no suma.</p>\n<h3 id=\"impresion-faltante\">Impresión faltante</h3>\n<p>PCGS distingue dos casos: si falta por completo una capa (cara, reverso o sobreimpresión) se llama <em>impresión faltante</em>; si quedan restos de tinta, se trata de <em>tinta insuficiente</em>. En la lámina, la zona del retrato aparece vacía mientras el resto del diseño sigue en su sitio. Es de los errores más llamativos justamente por eso: se ve a un metro de distancia. También es de los más imitados, porque un billete al que se le borró tinta a propósito puede parecer un error y ser una alteración.</p>\n<p><strong>Efecto en el precio:</strong> sube con fuerza si es auténtico; cae a cero, o peor, si hubo manipulación.</p>\n<h3 id=\"tinta-insuficiente\">Tinta insuficiente</h3>\n<p>Es la versión tenue del anterior: impresión pálida, con restos de tinta, como en la última pieza de la lámina. Su problema comercial es la ambigüedad: un billete descolorido por luz, lavado o uso se parece mucho a uno mal entintado de fábrica, y distinguirlos exige ojo entrenado.</p>\n<p><strong>Efecto en el precio:</strong> suma poco o nada, salvo que el defecto sea muy marcado y esté documentado.</p>\n<h2 id=\"cuatro-errores\">Los cuatro errores de la segunda lámina</h2>\n<figure>\n<img src=\"/uploads/errores-fabricacion-seriados-discordantes-doble-impresion-billete-50000.jpg\" alt=\"Lámina ilustrativa con cuatro errores de fabricación del billete de 50.000 pesos: seriados discordantes, doblez y corte, doble impresión y sobreimpresión, e impresión obstruida\" width=\"1600\" height=\"900\" />\n<figcaption>Cuatro errores de fabricación del 50.000. Ilustración de referencia generada digitalmente: no reproduce billetes reales ni piezas de la colección de Notofilia.</figcaption>\n</figure>\n<h3 id=\"seriados-discordantes\">Seriados discordantes</h3>\n<p>Los billetes modernos llevan normalmente dos números de serie, y en esta lámina se alcanzan a ver los dos. <a href=\"https://www.pmgnotes.com/news/article/9976/\">PMG</a> explica que, cuando no coinciden, la causa puede ser manual (si la diferencia está al comienzo del número) o mecánica (si está al final, por una numeradora que se queda pegada en un dígito). La ventaja de este error es que cualquiera lo comprueba en treinta segundos comparando ambos números. Un caso emparentado es el serial duplicado: PMG recuerda que cada serial debería ser único dentro de su denominación y serie, y reporta que un par de billetes nicaragüenses con serial duplicado se remató en 384 dólares en una subasta de Heritage (<a href=\"https://www.pmgnotes.com/news/article/12425\">Error Note Chronicles: Duplicate Serial Number</a>). Es un dato de otro país y otro billete, útil solo como orden de magnitud.</p>\n<p><strong>Efecto en el precio:</strong> sube; qué tanto, depende de si la diferencia es evidente, de la rareza de la combinación y del estado.</p>\n<h3 id=\"doblez-corte\">Errores de doblez y corte</h3>\n<p>Un doblez de error interrumpe la impresión a lo largo de la línea del pliegue: al abrir el papel queda una franja sin tinta. Un doblez de uso, en cambio, solo arruga el papel y deja la impresión intacta. PMG llama <em>gutter fold</em> al pliegue que atraviesa varias etapas de impresión (<a href=\"https://www.pmgnotes.com/news/article/10779\">Error Note Chronicles: Gutter Fold Error</a>). Lo primero que debe preguntarse un comprador es de cuál de los dos casos se trata, porque uno es una rareza y el otro es simplemente un billete maltratado, que según la parte 1 vale menos, no más.</p>\n<p><strong>Efecto en el precio:</strong> sube con un pliegue impreso auténtico y vistoso; baja si es un doblez posterior.</p>\n<h3 id=\"doble-impresion\">Doble impresión y sobreimpresión</h3>\n<p>Cuando un billete recibe una impresión extra, PMG lo clasifica como <em>error de impresión múltiple</em>. Como muestra del rango en el mercado estadounidense, un billete de 10 dólares de 1985 con este error y grado PMG 40 se remató en 6.000 dólares en una subasta de Heritage en enero de 2022 (<a href=\"https://www.pmgnotes.com/news/article/11554/\">Error Note Chronicles: Multiple Impression Error</a>). No es comparable con un 50.000 colombiano, pero deja ver que, dentro de una misma familia de errores, los precios dependen de lo dramática y limpia que sea la falla. Ojo con las imágenes «fantasma»: PMG distingue este error de la transferencia de tinta húmeda, que también deja una imagen tenue y desplazada. Nombrar bien el error es parte de saber cuánto vale.</p>\n<p><strong>Efecto en el precio:</strong> sube en proporción a lo nítido y llamativo del desplazamiento.</p>\n<h3 id=\"impresion-obstruida\">Impresión obstruida</h3>\n<p>Un objeto extraño o un trozo de papel que quedó sobre la plancha deja un vacío sin tinta, como el que cruza el retrato en la lámina. Es un error muy visible y, por la misma razón, uno de los más fáciles de simular con un recorte o una rotura. Lo que separa una pieza valiosa de una dudosa es que el borde del vacío conserve la huella de impresión y que no haya rastros de manipulación.</p>\n<p><strong>Efecto en el precio:</strong> sube mucho si es auténtico y excepcional; cae si hay duda sobre su origen.</p>\n<h2 id=\"tabla-orientacion\">Qué suma y qué resta: tabla de orientación</h2>\n<p>La columna final es una lectura editorial, no una medición de mercado.</p>\n<table>\n<caption>Orientación editorial sobre el efecto típico de cada variante o error. No es una tasación.</caption>\n<thead>\n<tr><th scope=\"col\">Tipo</th><th scope=\"col\">Suma cuando…</th><th scope=\"col\">Resta cuando…</th><th scope=\"col\">Efecto típico</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Serial bajo</th><td>El número es muy bajo y el billete está en estado alto</td><td>Hay desgaste o el patrón es poco llamativo</td><td>Sube</td></tr>\n<tr><th scope=\"row\">Serial sólido o radar</th><td>El patrón es claro y el billete está sin circular</td><td>El billete está deteriorado</td><td>Sube</td></tr>\n<tr><th scope=\"row\">Billete muestra</th><td>Tiene origen documentado</td><td>No se puede demostrar su procedencia</td><td>Depende de la pieza</td></tr>\n<tr><th scope=\"row\">Pliegue de corte</th><td>El pliegue es grande, limpio y está intacto</td><td>Es pequeño o está roto</td><td>Sube</td></tr>\n<tr><th scope=\"row\">Impresión faltante</th><td>La falta es total y el billete es auténtico</td><td>Hay indicios de borrado o manipulación</td><td>Sube con fuerza</td></tr>\n<tr><th scope=\"row\">Tinta insuficiente</th><td>El defecto es evidente y comprobable</td><td>Se confunde con desteñido o lavado</td><td>Suma poco</td></tr>\n<tr><th scope=\"row\">Seriales discordantes</th><td>La diferencia es clara y el estado es alto</td><td>La diferencia es mínima o dudosa</td><td>Sube</td></tr>\n<tr><th scope=\"row\">Doblez de error</th><td>La impresión se interrumpe en el pliegue</td><td>Es un doblez de uso</td><td>Depende de la pieza</td></tr>\n<tr><th scope=\"row\">Doble impresión</th><td>El desplazamiento es nítido</td><td>Es una transferencia de tinta confundida</td><td>Sube</td></tr>\n<tr><th scope=\"row\">Impresión obstruida</th><td>El vacío es grande y creíble</td><td>Hay señales de recorte o rotura</td><td>Sube mucho, con riesgo</td></tr>\n</tbody>\n</table>\n<h2 id=\"cinco-factores\">Cinco factores que deciden cuánto suma un error</h2>\n<ol>\n<li><strong>Autenticidad comprobable.</strong> Sin ella, ningún error vale; con una alteración de por medio, el billete puede valer menos que su facial.</li>\n<li><strong>Visibilidad.</strong> Un error que se ve de una vez atrae más compradores que uno que exige lupa. Eso explica por qué una impresión faltante cotiza distinto que una tinta algo pálida.</li>\n<li><strong>Rareza documentada.</strong> Importa cuántos ejemplares se conocen, y esa información está en catálogos y reportes de población de las certificadoras, no en los titulares.</li>\n<li><strong>Estado.</strong> Un error en un billete sin circular pesa más que el mismo error en uno arrugado y sucio. Es la misma lógica de la parte 1: el estado multiplica o recorta cualquier otra cualidad.</li>\n<li><strong>Ventas reales frente a ofertas.</strong> Una publicación a 730.000 pesos solo dice lo que alguien quiere cobrar. El precio de un error es el que alguien pagó. Como recuerda <a href=\"https://www.iprofesional.com/actualidad/471546-los-detalles-que-pueden-hacer-que-un-billete-valga-mas-de-lo-que-indica\">iProfesional</a>, no toda anomalía hace valioso a un billete, y lo prudente es consultar especialistas, catálogos y ventas efectivamente concretadas.</li>\n</ol>\n<h2 id=\"banco-republica\">Qué dice el Banco de la República: autenticidad y cambio</h2>\n<p>El <a href=\"https://www.banrep.gov.co/es/billetes-monedas/consultas-sobre-autenticidad-cambiabilidad\">Banco de la República</a> revisa los billetes en dos pasos: primero determina si son auténticos, falsos o falsos con alteración no accidental (ANA); solo los auténticos pasan a la evaluación de cambiabilidad. Los falsos y los falsos ANA se retienen. La entidad define el billete ANA como uno emitido por ella que presenta alteración o sustracción de un elemento de seguridad, o fracciones falsas.</p>\n<p>Para el cambio de billetes deteriorados o fraccionados, el Banco exige entre otras condiciones que el billete sea auténtico, que esté impreso por ambas caras, que conserve al menos tres quintas partes de su superficie y que muestre la numeración completa. La página consultada no se refiere a los errores de fabricación, de modo que no conviene dar por hecho cómo los trataría una ventanilla. Si cree tener uno, no lo gaste ni lo lleve a cambiar: un billete cambiado por uno nuevo deja de ser una pieza de colección, y uno retenido no se recupera.</p>\n<h2 id=\"como-averiguar\">Cómo averiguar cuánto vale un error de verdad</h2>\n<ol>\n<li><strong>Póngale nombre al error</strong>, usando los términos de las certificadoras (impresión faltante, tinta insuficiente, impresión múltiple, pliegue, seriales discordantes).</li>\n<li><strong>Descarte el daño posterior.</strong> Pregúntese si la falla ocurrió en la imprenta o si alguien pudo haberla causado después.</li>\n<li><strong>Busque ventas cerradas, no ofertas.</strong> Los archivos de subastas y los resultados de certificadoras son más fiables que los anuncios.</li>\n<li><strong>Compare con piezas del mismo tipo, del mismo billete y de estado parecido.</strong> Un error en un 50.000 de otra familia, o en otro país, solo sirve de contexto.</li>\n<li><strong>Piense en certificar</strong> las piezas importantes. Consulte el <a href=\"/blog/mejores-empresas-certificacion-monedas-billetes/\">ranking de empresas de certificación</a> y, si va a guardarlas, lea <a href=\"/blog/mylar-si-plastico-no-como-guardar-billetes/\">por qué el mylar sí y el plástico no</a>.</li>\n<li><strong>No pague por una promesa.</strong> Ningún titular reemplaza una venta comprobada.</li>\n</ol>\n<h2 id=\"conclusion\">Conclusión</h2>\n<p>Los errores y las numeraciones especiales son el único lugar donde un «defecto» puede sumar valor a un billete moderno, pero solo cuando el hallazgo es auténtico, se puede nombrar con precisión y se sostiene frente a ventas reales. La mayoría de las fallas que circulan en redes son daños, desteñidos o simples arrugas, y esas restan, como ya vimos. Antes de ilusionarse, aprenda a distinguir cada caso, proteja las piezas que valgan la pena y compare cualquier cifra prometida con lo que de verdad se ha pagado.</p>",
+      "en": "<p><em>This is part 2 of the series on the García Márquez 50,000. There are no appraisals here: the few figures that appear are third-party asking prices or sales, flagged as such, and serve only to show how scattered prices can be.</em></p>\n<p>In <a href=\"/blog/grados-deterioro-billete-colombiano/\">part 1</a> we saw how wear takes money off a note. Manufacturing errors and special serials work the other way: they are rarities that, when certain conditions hold, push a note anyone carries in a wallet above what condition alone would justify. But “when certain conditions hold” is the part headlines almost never tell. A visible fault is not the same as a valuable note, and the two plates in this article help explain why.</p>\n<h2 id=\"variety-error-damage\">Variety, error, or damage: three different things</h2>\n<p>Before talking about price it helps to separate three situations that get mixed up in everyday talk:</p>\n<ul>\n<li><strong>Special numbering.</strong> The note left the press perfect; what sets it apart is its serial (very low, repeated digits, radar/palindrome). Its value comes from demand for that number pattern, not from a defect.</li>\n<li><strong>Manufacturing error.</strong> A fault in the industrial process before the note left the press: a paper fold, an ink layer that never printed, a second pass. Grading services classify these by type and treat them as their own category.</li>\n<li><strong>Later damage.</strong> Tears, stains, cuts, or erasures that happened afterward, in someone’s hands. That is not an error: it falls under the conservation grade covered in part 1 and, if there was intent to deceive, under alteration.</li>\n</ul>\n<p>Each type moves price for a different reason, and confusing them is the fastest way to overpay.</p>\n<h2 id=\"six-varieties\">The six varieties on the first plate</h2>\n<h3 id=\"low-serial\">Low serial (00000001)</h3>\n<p>A very low serial trades on numerical scarcity. As a market reference: a press note reported a first-issue 50,000 (in circulation since late 2000), dated 2001 with serial 00000290, listed for sale at 730,000 pesos in a collecting shop. That is an <strong>asking price</strong>, not a confirmed sale, and it belongs to the earlier family, not García Márquez. The same note reminds readers that the final price depends on demand, condition, and authenticity (<a href=\"https://www.pulzo.com/economia/billetes-50000-que-puede-costar-700000-coleccionistas-buscan-PP5293246\">Pulzo</a>).</p>\n<p>One nuance worth keeping: a low number is valued as numbering, and by itself does not prove the note was “the first issued.”</p>\n<p><strong>Effect on price:</strong> it rises, sometimes sharply, as long as the note is in very good condition.</p>\n<h3 id=\"solid-serial\">Solid serial (11111111)</h3>\n<p>Identical-digit serials belong to the same family of special numbers as radars/palindromes. The more improbable and easy to recognize the pattern, the more collectors want it. Colombian press circulated the case of an earlier-family 50,000 with radar serial 38322283 attributed a value of up to 500,000 pesos: a published estimate, not a transaction (<a href=\"https://www.eltiempo.com/cultura/gente/el-billete-colombiano-que-puede-valer-hasta-500-mil-pesos-aun-circula-en-el-mercado-3417819\">El Tiempo</a>). To check the serial on your note, use the <a href=\"/herramientas/numeracion-especial/\">fancy-serial tool</a>.</p>\n<p><strong>Effect on price:</strong> it rises; how much depends on demand for that pattern and on the note’s condition.</p>\n<h3 id=\"specimen-note\">Specimen note (00000000)</h3>\n<p>A specimen is produced as a reference, not for circulation: it usually carries zeros in the numbering and a stamp that voids it as money, as the illustration suggests. If it is genuine and comes with origin documentation, it can be heavily chased. Without that, there is no way to tell it from a simulation, and without comparable sales there is also no way to price it. If someone offers you one, ask for the origin in writing before talking money.</p>\n<p><strong>Effect on price:</strong> it can be high with proven provenance; without it, the risk outweighs any possible premium.</p>\n<h3 id=\"butterfly-fold\">Butterfly-style cutting fold</h3>\n<p>During printing, sheets pass through different mechanisms and an edge sometimes folds; the fold can occur before, during, or after one of the passes, as <a href=\"https://www.pcgs.com/banknote/error\">PCGS Banknote</a> describes. On the plate, an untrimmed paper flap sticks out past the note’s margin. These flaps are fragile: if they tear or crumple, much of the appeal disappears, so care of the fold counts as much as the error.</p>\n<p><strong>Effect on price:</strong> it rises when the fold is large, clean, and intact; if it is minimal, it barely adds.</p>\n<h3 id=\"missing-print\">Missing print</h3>\n<p>PCGS distinguishes two cases: if an entire layer is absent (face, back, or overprint) it is <em>missing print</em>; if ink remnants remain, it is <em>insufficient inking</em>. On the plate, the portrait area appears empty while the rest of the design stays in place. It is among the most striking errors for that reason: you see it from a meter away. It is also among the most imitated, because a note with ink deliberately erased can look like an error and be an alteration.</p>\n<p><strong>Effect on price:</strong> it rises sharply if genuine; it falls to zero, or worse, if there was manipulation.</p>\n<h3 id=\"insufficient-inking\">Insufficient inking</h3>\n<p>This is the pale version of the previous: a faint impression with ink remnants, as in the last piece on the plate. Its commercial problem is ambiguity: a note faded by light, washing, or wear looks a lot like one poorly inked at the press, and telling them apart takes a trained eye.</p>\n<p><strong>Effect on price:</strong> it adds little or nothing unless the defect is very marked and documented.</p>\n<h2 id=\"four-errors\">The four errors on the second plate</h2>\n<figure>\n<img src=\"/uploads/manufacturing-errors-mismatched-serials-double-print-50000.jpg\" alt=\"Illustrative plate with four manufacturing errors on the 50,000-peso note: mismatched serials, fold and cut, double printing and overprint, and obstructed printing\" width=\"1600\" height=\"900\" />\n<figcaption>Four manufacturing errors on the 50,000. Digitally generated reference illustration: it does not reproduce real notes or pieces from the Notofilia collection.</figcaption>\n</figure>\n<h3 id=\"mismatched-serials\">Mismatched serials</h3>\n<p>Modern notes normally carry two serial numbers, and both are visible on this plate. <a href=\"https://www.pmgnotes.com/news/article/9976/\">PMG</a> explains that when they do not match, the cause can be manual (if the difference is at the start of the number) or mechanical (if it is at the end, from a numbering unit stuck on a digit). The advantage of this error is that anyone can check it in thirty seconds by comparing both numbers. A related case is the duplicate serial: PMG notes that each serial should be unique within its denomination and series, and reports that a pair of Nicaraguan notes with a duplicate serial realized $384 at a Heritage auction (<a href=\"https://www.pmgnotes.com/news/article/12425\">Error Note Chronicles: Duplicate Serial Number</a>). That is data from another country and another note, useful only as an order of magnitude.</p>\n<p><strong>Effect on price:</strong> it rises; how much depends on whether the difference is obvious, on the rarity of the combination, and on condition.</p>\n<h3 id=\"fold-cut-errors\">Fold and cutting errors</h3>\n<p>An error fold interrupts the printing along the crease line: when the paper is opened, a strip without ink remains. A circulation fold, by contrast, only wrinkles the paper and leaves the printing intact. PMG calls a fold that crosses several printing stages a <em>gutter fold</em> (<a href=\"https://www.pmgnotes.com/news/article/10779\">Error Note Chronicles: Gutter Fold Error</a>). The first question a buyer should ask is which of the two cases it is, because one is a rarity and the other is simply a mishandled note that, per part 1, is worth less, not more.</p>\n<p><strong>Effect on price:</strong> it rises with a genuine, striking printed fold; it falls if it is a later fold.</p>\n<h3 id=\"double-printing\">Double printing and overprint</h3>\n<p>When a note receives an extra impression, PMG classifies it as a <em>multiple impression error</em>. As a sample of the range in the U.S. market, a 1985 $10 with this error and a PMG 40 grade realized $6,000 at a Heritage auction in January 2022 (<a href=\"https://www.pmgnotes.com/news/article/11554/\">Error Note Chronicles: Multiple Impression Error</a>). It is not comparable to a Colombian 50,000, but it shows that within the same error family prices depend on how dramatic and clean the fault is. Watch “ghost” images: PMG distinguishes this error from wet-ink transfer, which also leaves a faint, shifted image. Naming the error correctly is part of knowing what it is worth.</p>\n<p><strong>Effect on price:</strong> it rises in proportion to how sharp and striking the offset is.</p>\n<h3 id=\"obstructed-printing\">Obstructed printing</h3>\n<p>A foreign object or scrap of paper that sat on the plate leaves an ink void, like the one that crosses the portrait on the plate. It is a highly visible error and, for the same reason, one of the easiest to fake with a cut or a tear. What separates a valuable piece from a doubtful one is that the void’s edge keeps the printing footprint and that there are no signs of manipulation.</p>\n<p><strong>Effect on price:</strong> it rises a lot if genuine and exceptional; it falls if origin is in doubt.</p>\n<h2 id=\"orientation-table\">What adds and what subtracts: orientation table</h2>\n<p>The final column is an editorial reading, not a market measurement.</p>\n<table>\n<caption>Editorial orientation on the typical effect of each variety or error. Not an appraisal.</caption>\n<thead>\n<tr><th scope=\"col\">Type</th><th scope=\"col\">Adds when…</th><th scope=\"col\">Subtracts when…</th><th scope=\"col\">Typical effect</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Low serial</th><td>The number is very low and the note is in high grade</td><td>There is wear or the pattern is unstriking</td><td>Rises</td></tr>\n<tr><th scope=\"row\">Solid or radar serial</th><td>The pattern is clear and the note is uncirculated</td><td>The note is worn</td><td>Rises</td></tr>\n<tr><th scope=\"row\">Specimen</th><td>It has documented origin</td><td>Provenance cannot be shown</td><td>Depends on the piece</td></tr>\n<tr><th scope=\"row\">Cutting fold</th><td>The fold is large, clean, and intact</td><td>It is small or broken</td><td>Rises</td></tr>\n<tr><th scope=\"row\">Missing print</th><td>The absence is total and the note is genuine</td><td>There are signs of erasure or manipulation</td><td>Rises sharply</td></tr>\n<tr><th scope=\"row\">Insufficient inking</th><td>The defect is obvious and verifiable</td><td>It is confused with fading or washing</td><td>Adds little</td></tr>\n<tr><th scope=\"row\">Mismatched serials</th><td>The difference is clear and grade is high</td><td>The difference is minimal or doubtful</td><td>Rises</td></tr>\n<tr><th scope=\"row\">Error fold</th><td>Printing breaks along the crease</td><td>It is a circulation fold</td><td>Depends on the piece</td></tr>\n<tr><th scope=\"row\">Double printing</th><td>The offset is sharp</td><td>It is a wet-ink transfer misread</td><td>Rises</td></tr>\n<tr><th scope=\"row\">Obstructed printing</th><td>The void is large and credible</td><td>There are signs of cutting or tearing</td><td>Rises a lot, with risk</td></tr>\n</tbody>\n</table>\n<h2 id=\"five-factors\">Five factors that decide how much an error adds</h2>\n<ol>\n<li><strong>Provable authenticity.</strong> Without it, no error is worth anything; with an alteration in between, the note can be worth less than face.</li>\n<li><strong>Visibility.</strong> An error you see at once draws more buyers than one that needs a loupe. That is why missing print prices differently from slightly pale ink.</li>\n<li><strong>Documented rarity.</strong> What matters is how many examples are known, and that information lives in catalogues and grader population reports, not in headlines.</li>\n<li><strong>Condition.</strong> An error on an uncirculated note weighs more than the same error on a wrinkled, dirty one. It is the same logic as part 1: condition multiplies or cuts every other trait.</li>\n<li><strong>Closed sales versus asking prices.</strong> A listing at 730,000 pesos only says what someone wants to charge. An error’s price is what someone paid. As <a href=\"https://www.iprofesional.com/actualidad/471546-los-detalles-que-pueden-hacer-que-un-billete-valga-mas-de-lo-que-indica\">iProfesional</a> reminds readers, not every anomaly makes a note valuable, and the prudent path is to consult specialists, catalogues, and sales that actually closed.</li>\n</ol>\n<h2 id=\"banrep\">What Banco de la República says: authenticity and exchange</h2>\n<p><a href=\"https://www.banrep.gov.co/es/billetes-monedas/consultas-sobre-autenticidad-cambiabilidad\">Banco de la República</a> reviews notes in two steps: first it decides whether they are genuine, counterfeit, or counterfeit with non-accidental alteration (ANA); only genuine notes go on to exchangeability review. Counterfeits and ANA counterfeits are retained. The bank defines an ANA note as one it issued that shows alteration or removal of a security feature, or false fragments.</p>\n<p>For exchanging worn or fragmented notes, the bank requires among other conditions that the note be genuine, printed on both faces, retain at least three-fifths of its surface, and show complete numbering. The page consulted does not address manufacturing errors, so it is unwise to assume how a teller window would treat them. If you think you have one, do not spend it or take it in for exchange: a note swapped for a new one stops being a collectible, and a retained one is not returned.</p>\n<h2 id=\"how-to-find-out\">How to find out what an error is really worth</h2>\n<ol>\n<li><strong>Name the error</strong>, using the graders’ terms (missing print, insufficient inking, multiple impression, fold, mismatched serials).</li>\n<li><strong>Rule out later damage.</strong> Ask whether the fault happened at the press or whether someone could have caused it afterward.</li>\n<li><strong>Look for closed sales, not listings.</strong> Auction archives and grader results are more reliable than ads.</li>\n<li><strong>Compare with pieces of the same type, the same note, and similar condition.</strong> An error on a 50,000 from another family, or from another country, is only context.</li>\n<li><strong>Consider grading</strong> important pieces. See the <a href=\"/blog/mejores-empresas-certificacion-monedas-billetes/\">grading-companies ranking</a> and, if you will store them, read <a href=\"/blog/mylar-si-plastico-no-como-guardar-billetes/\">why Mylar yes and plastic no</a>.</li>\n<li><strong>Do not pay for a promise.</strong> No headline replaces a confirmed sale.</li>\n</ol>\n<h2 id=\"conclusion\">Conclusion</h2>\n<p>Errors and special serials are the one place where a “defect” can add value to a modern note, but only when the find is genuine, can be named precisely, and holds up against real sales. Most faults that circulate on social media are damage, fading, or simple wrinkles, and those subtract, as we already saw. Before getting your hopes up, learn to tell each case apart, protect the pieces that deserve it, and compare any promised figure with what has actually been paid.</p>"
+    },
+    "related": [
+      {
+        "href": "/blog/grados-deterioro-billete-colombiano/",
+        "title": "Grados de deterioro de un billete colombiano (parte 1)",
+        "dek": ""
+      },
+      {
+        "href": "/blog/como-se-valora-un-billete-colombiano/",
+        "title": "Cómo se valora un billete colombiano",
+        "dek": ""
+      },
+      {
+        "href": "/herramientas/numeracion-especial/",
+        "title": "Herramienta de numeración especial",
+        "dek": ""
+      },
+      {
+        "href": "/identificar/billetes-falsos/",
+        "title": "Cómo identificar billetes falsos",
+        "dek": ""
+      },
+      {
+        "href": "/glosario/pmg-pcgs/",
+        "title": "PMG y PCGS",
+        "dek": ""
+      }
+    ],
+    "directAnswer": {
+      "es": "Un error de fabricación auténtico, visible y bien documentado puede valer más que el mismo billete sin falla; uno dudoso, alterado después de impreso o casi imperceptible no suma nada y a veces resta. Todo depende del tipo de error, de su rareza comprobable y del estado del billete.",
+      "en": "A genuine, visible, well-documented manufacturing error can be worth more than the same note without a fault; a doubtful one, altered after printing, or nearly invisible adds nothing and sometimes subtracts. It all depends on the error type, proven rarity, and the note’s condition."
+    },
+    "entities": [
+      {
+        "name": "Billete de 50.000 pesos (familia 2016)",
+        "type": "CreativeWork"
+      },
+      {
+        "name": "Gabriel García Márquez",
+        "type": "Person"
+      },
+      {
+        "name": "Banco de la República",
+        "type": "Organization",
+        "sameAs": "https://www.banrep.gov.co/"
+      },
+      {
+        "name": "PCGS Banknote",
+        "type": "Organization",
+        "mention": true
       },
       {
         "name": "PMG",

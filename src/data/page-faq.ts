@@ -43,6 +43,38 @@ export const guideFaqs: Record<string, FaqItem[]> = {
       },
     },
   ],
+  'errores-impresion-billete-50000-precio': [
+    {
+      question: {
+        es: '¿Un billete con error de impresión vale siempre más?',
+        en: 'Is a note with a printing error always worth more?',
+      },
+      answer: {
+        es: 'No. Solo suma valor un error auténtico, identificable y buscado por los coleccionistas. Un doblez de uso, un desteñido o una mancha son daños y restan valor.',
+        en: 'No. Only a genuine, identifiable error that collectors chase adds value. A circulation fold, fading, or a stain is damage and subtracts value.',
+      },
+    },
+    {
+      question: {
+        es: '¿Puedo cambiar un billete con error en el Banco de la República?',
+        en: 'Can I exchange an error note at Banco de la República?',
+      },
+      answer: {
+        es: 'El Banco evalúa autenticidad y cambiabilidad con criterios escritos para billetes deteriorados o fraccionados, y la página consultada no habla de errores de fabricación. Cambiarlo por uno nuevo, además, le quita su valor como pieza de colección.',
+        en: 'The bank reviews authenticity and exchangeability under written rules for worn or fragmented notes, and the page consulted does not discuss manufacturing errors. Exchanging it for a new note, moreover, removes its value as a collectible.',
+      },
+    },
+    {
+      question: {
+        es: '¿Un serial bajo es un error de impresión?',
+        en: 'Is a low serial a printing error?',
+      },
+      answer: {
+        es: 'No. Es una numeración especial: el billete está bien impreso y su valor viene de la demanda por ese número, no de una falla.',
+        en: 'No. It is special numbering: the note is correctly printed and its value comes from demand for that number, not from a fault.',
+      },
+    },
+  ],
   'mejores-empresas-certificacion-monedas-billetes': [
     {
       question: {

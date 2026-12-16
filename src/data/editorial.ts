@@ -452,6 +452,14 @@ const catalogRelatedTitles: Record<string, LocalizedText> = {
     es: 'PMG y PCGS',
     en: 'PMG and PCGS',
   },
+  '/herramientas/numeracion-especial/': {
+    es: 'Herramienta de numeración especial',
+    en: 'Fancy serial number tool',
+  },
+  '/identificar/billetes-falsos/': {
+    es: 'Cómo identificar billetes falsos',
+    en: 'How to identify counterfeit notes',
+  },
   '/glosario/marca-privy/': {
     es: 'Marca privy',
     en: 'Privy mark',
