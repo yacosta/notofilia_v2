@@ -1733,6 +1733,121 @@ describe('North Macedonia 2,000-denar date', () => {
   });
 });
 
+describe('1943-D bronze cent', () => {
+  it('publishes the Heritage sale PCGS records without a new holding', () => {
+    const article = newsArticles.find((item) => item.slug === 'centavo-bronce-1943-d-heritage');
+    assert.ok(article);
+    assert.equal(article.slugEn, '1943-d-bronze-cent-heritage');
+    assert.equal(article.published, '2026-12-17');
+    assert.equal(article.sourceName, 'El Diario NY');
+    assert.equal(article.image, '/uploads/centavo-acero-lincoln-1943.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 914);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/centavo-acero-lincoln-1943.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/centavo-acero-lincoln-1943-card.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(article.claim.currency, 'USD');
+    assert.equal(article.claim.valueIso, '2021-01-24');
+    assert.match(article.claim.noteEs, /840\.000/);
+    assert.match(article.claim.noteEs, /prima/);
+    assert.match(article.claim.noteEn, /840,000/);
+    assert.match(article.claim.noteEn, /premium/);
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.doesNotMatch(body, /1[,.]700[,.]000/);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /40273607/);
+      assert.match(html, /3005/);
+      assert.match(html, /1326/);
+      assert.match(html, /MS64BN/);
+      assert.match(html, /Victor David Brenner/);
+      assert.match(html, /Sinnock/);
+      assert.match(html, /Jaclyn Nash/);
+      assert.match(html, /\/glosario\/ceca\//);
+      assert.match(html, /el-diario-ny-centavos-diciembre-2026/);
+      assert.match(html, /no está en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+    }
+    assert.match(article.bodyHtml.es, /US\$840\.000/);
+    assert.match(article.bodyHtml.es, /1,7 millones/);
+    assert.match(article.bodyHtml.en, /US\$840,000/);
+    assert.match(article.bodyHtml.en, /1\.7 million/);
+    assert.match(article.caption.es, /No es el 1943-D de bronce/);
+    assert.match(article.caption.en, /Not the 1943-D bronze/);
+  });
+});
+
+describe('ECB rivers and birds design', () => {
+  it('publishes design H from the ECB release without a price or a new holding', () => {
+    const article = newsArticles.find((item) => item.slug === 'bce-diseno-h-rios-aves');
+    assert.ok(article);
+    assert.equal(article.slugEn, 'ecb-design-h-rivers-birds');
+    assert.equal(article.published, '2026-12-17');
+    assert.equal(article.sourceName, 'Diario de Sevilla');
+    assert.equal(article.claim, null);
+    assert.equal(article.image, '/uploads/sede-banco-central-europeo-francfort.jpg');
+    assert.equal(article.imageWidth, 1800);
+    assert.equal(article.imageHeight, 945);
+    assert.equal(article.imageFit, 'contain');
+    assert.equal(article.dek.es, article.description.es);
+    assert.equal(article.dek.en, article.description.en);
+    assert.ok(article.seoTitle.es.length <= 48);
+    assert.ok(article.seoTitle.en.length <= 48);
+    assert.ok(article.description.es.length >= 120 && article.description.es.length <= 155);
+    assert.ok(article.description.en.length >= 120 && article.description.en.length <= 155);
+    assert.equal(
+      existsSync(new URL('../../public/uploads/sede-banco-central-europeo-francfort.jpg', import.meta.url)),
+      true,
+    );
+    assert.equal(
+      existsSync(new URL('../../public/uploads/sede-banco-central-europeo-francfort-card.jpg', import.meta.url)),
+      true,
+    );
+    const body = `${article.bodyHtml.es}\n${article.bodyHtml.en}`;
+    for (const source of article.primarySources) {
+      assert.ok(body.includes(source.url), source.url);
+    }
+    assert.doesNotMatch(body, /US\$|€\s?\d|2027/);
+    for (const locale of ['es', 'en']) {
+      const html = article.bodyHtml[locale];
+      assert.match(html, /Goppel-Toperngpong/);
+      assert.match(html, /21[,.]770/);
+      assert.match(html, /9[,.]386[,.]695/);
+      assert.match(html, /treparriscos|wallcreeper/);
+      assert.match(html, /alcatraz atlántico|northern gannet/);
+      assert.match(html, /Daniel Vorndran/);
+      assert.match(html, /\/glosario\/notafilia\//);
+      assert.match(html, /\/glosario\/banco-emisor\//);
+      assert.match(html, /\/glosario\/curso-legal\//);
+      assert.match(html, /\/glosario\/anverso\//);
+      assert.match(html, /\/glosario\/reverso\//);
+      assert.match(html, /no están en la colección virtual de Notofilia|not in Notofilia’s virtual collection/);
+      assert.match(html, /No publicamos|do not publish/i);
+    }
+    assert.match(article.bodyHtml.es, /principios de la década de 2030/);
+    assert.match(article.bodyHtml.en, /early 2030s/);
+    assert.match(article.bodyHtml.es, /31 de enero de 2025/);
+    assert.match(article.bodyHtml.en, /31 January 2025/);
+    assert.match(article.caption.es, /No es el diseño H/);
+    assert.match(article.caption.en, /Not design H/);
+  });
+});
+
 describe('new bilingual demand pages', () => {
   it('keeps editorial policy and counterfeit how-to files', () => {
     assert.equal(existsSync(new URL('./editorial-policy.ts', import.meta.url)), true);
