@@ -54,6 +54,21 @@ Confirm in the OCR, then on Numista L100183, before changing published copy. Do 
 | 20 pesos oro, 1 January 1983, Imprenta de Billetes, serial **056462955** (Pick 409d) | **Veinte Pesos Oro** ordinary **Cód. 243** (Numista Hernández 243 / TBB B951l). Distinct from **Cód. 244** «Rep., Asterisco en el anverso». Annex 2 asterisk interval for 1 January 1983: **00102221–00171449** does not include this serial. Type ended in 1983, replaced by copper 20-peso coins. Complementary to González White 2019 pp. 73–74 (do not guess a BG# from that OCR). |
 | 10 pesos oro Serie AZ, 7 August 1980, serial **00000100** (low) (Pick 407h) | **Diez Pesos Oro** **Cód. 208** (Numista Hernández 208 / TBB B950o), labelled «1980, Serie AZ». Distinct from ordinary same date **Cód. 207** (P# 407g / TBB B950n) and from asterisk replacement **Cód. 209** (TBB B950nr). Do not call AZ a replacement on the public site. Do not republish price columns. Complementary to González White 2019 pp. 67–68 (do not guess a BG# from that OCR). |
 
+## Lazareto coinage (1901, 1907, 1921, 1928)
+
+The OCR table (about lines 4708–4845) heads the series as exclusive coin for people with leprosy in **Agua de Dios, Caño del Loro, and Contratación**, with the cross of the Order of Saint Lazarus. It dates rows to **1901, 1907, 1921, and 1928**. It does not date a striking to 1900 or 1930. The mint column that the OCR can be read for is **Bogotá** / **(Bogotá)**, including the 1921 5 centavos. The OCR does not name an engraver and does not gloss RH or H.
+
+Numista concordance used on the essay (do not republish price columns):
+
+| Type | Hernández | Numista |
+| --- | --- | --- |
+| 1901 · 20 centavos, KM# L4, Restrepo 386 | 306 | N#24881 (Casa de Moneda de Bogotá; lettering VEINTE CENTAVOS · BOGOTA ·) |
+| 1901 · 50 centavos, KM# L5, Restrepo 410 | 307 | N#24867 (Casa de Moneda de Bogotá; lettering CINCUENTA CENTAVOS * BOGOTA *) |
+| 1921 · 1 centavo, KM# L9, Restrepo 348 | 312 | N#21642 (lettering 1 CENTAVO RH) |
+| 1921 · 5 centavos, KM# L11, Restrepo 369 | 314 | N#21643 (lettering 5 CENTAVOS H; Numista also names Hinestrosa) |
+
+Sedwick’s description of Treasure Auction 37, lot 1014, calls the Restrepo 4th ed. (2012) plate on p. 219 a **1921-H**, Restrepo **369.1**, and heads the lot **Bogotá**. The site does not publish that lot’s price. The meaning of the single H stays open: Hernández is silent, and the mint of Cód. 314 stays Bogotá.
+
 ## Related
 
 - González White 7ª ed. 2019: `docs/sources/gonzalez-white/` (`41-gonzalez-white.mdc`).
