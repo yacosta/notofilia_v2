@@ -549,7 +549,7 @@ export const PATH_PREFIX_PAIRS: PathPair[] = [
   { es: '/coleccion/colombia-numismatica/5-centavos-lazareto-1901/', en: '/collection/colombia-numismatics/5-centavos-lazareto-1901/' },
   { es: '/coleccion/colombia-numismatica/10-centavos-lazareto-1901/', en: '/collection/colombia-numismatics/10-centavos-lazareto-1901/' },
   { es: '/coleccion/colombia-numismatica/2-centavos-lazareto-1921/', en: '/collection/colombia-numismatics/2-centavos-lazareto-1921/' },
-  { es: '/coleccion/colombia-numismatica/50-centavos-lazareto-1931/', en: '/collection/colombia-numismatics/50-centavos-lazareto-1931/' },
+  { es: '/coleccion/colombia-numismatica/50-centavos-lazareto-1921/', en: '/collection/colombia-numismatics/50-centavos-lazareto-1921/' },
   { es: '/coleccion/colombia-numismatica/50-centavos-santander-1902/', en: '/collection/colombia-numismatics/50-centavos-santander-1902/' },
   { es: '/coleccion/colombia-numismatica/20-centavos-santander-1902/', en: '/collection/colombia-numismatics/20-centavos-santander-1902/' },
   { es: '/coleccion/colombia-numismatica/10-centavos-santander-1902/', en: '/collection/colombia-numismatics/10-centavos-santander-1902/' },
@@ -917,7 +917,7 @@ export function englishRedirects(): Record<string, string> {
     '/en/coleccion/colombia-numismatica/5-centavos-lazareto-1901/',
     '/en/coleccion/colombia-numismatica/10-centavos-lazareto-1901/',
     '/en/coleccion/colombia-numismatica/2-centavos-lazareto-1921/',
-    '/en/coleccion/colombia-numismatica/50-centavos-lazareto-1931/',
+    '/en/coleccion/colombia-numismatica/50-centavos-lazareto-1921/',
     '/en/coleccion/colombia-numismatica/50-centavos-santander-1902/',
     '/en/coleccion/colombia-numismatica/20-centavos-santander-1902/',
     '/en/coleccion/colombia-numismatica/10-centavos-santander-1902/',
@@ -1140,6 +1140,10 @@ export function englishRedirects(): Record<string, string> {
 
   // Retired tools hub. The fancy-serial checker is the page that remains.
   add('/en/herramientas/', '/en/tools/fancy-serial-checker/');
+  add(
+    '/en/coleccion/colombia-numismatica/50-centavos-lazareto-1931/',
+    '/en/collection/colombia-numismatics/50-centavos-lazareto-1921/',
+  );
 
   return redirects;
 }

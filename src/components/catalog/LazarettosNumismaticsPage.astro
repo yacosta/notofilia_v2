@@ -10,7 +10,7 @@ import {
   LAZARETTO_1901_FIVE_HOLDING_ID,
   LAZARETTO_1901_TEN_HOLDING_ID,
   LAZARETTO_1921_HOLDING_ID,
-  LAZARETTO_1931_HOLDING_ID,
+  LAZARETTO_1921_FIFTY_HOLDING_ID,
   lazarettoComposite,
   LAZARETTOS_NUMISMATICS_HERO,
   lazarettoCardAlt,
@@ -39,7 +39,7 @@ const holdingIds = [
   LAZARETTO_1901_FIVE_HOLDING_ID,
   LAZARETTO_1901_TEN_HOLDING_ID,
   LAZARETTO_1921_HOLDING_ID,
-  LAZARETTO_1931_HOLDING_ID,
+  LAZARETTO_1921_FIFTY_HOLDING_ID,
 ] as const;
 const holdings = holdingIds.map((id) => {
   const piece = coinagePieceById(id);
@@ -47,7 +47,7 @@ const holdings = holdingIds.map((id) => {
   return piece;
 });
 const holdingHref = coinagePiecePath(holdings[2], locale);
-const holding1931Href = coinagePiecePath(holdings[3], locale);
+const holding1921FiftyHref = coinagePiecePath(holdings[3], locale);
 const holding1901FiveHref = coinagePiecePath(holdings[0], locale);
 const holding1901TenHref = coinagePiecePath(holdings[1], locale);
 const hero = LAZARETTOS_NUMISMATICS_HERO[locale];
@@ -169,8 +169,8 @@ const jsonLd = {
         <a href={holdingHref} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
           {t.holdingCta}
         </a>
-        <a href={holding1931Href} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
-          {t.holdingCta1931}
+        <a href={holding1921FiftyHref} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
+          {t.holdingCta1921Fifty}
         </a>
         <a href={caseHref} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
           {t.caseCta}

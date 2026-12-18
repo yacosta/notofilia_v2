@@ -32,7 +32,7 @@ export type ColombiaCoinagePieceId =
   | '5-centavos-lazareto-1901'
   | '10-centavos-lazareto-1901'
   | '2-centavos-lazareto-1921'
-  | '50-centavos-lazareto-1931'
+  | '50-centavos-lazareto-1921'
   | '50-centavos-santander-1902'
   | '20-centavos-santander-1902'
   | '10-centavos-santander-1902'
@@ -2560,50 +2560,53 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
     ],
   },
   {
-    id: '50-centavos-lazareto-1931',
-    path: `${COLOMBIA_COINAGE_PATH}50-centavos-lazareto-1931/`,
+    id: '50-centavos-lazareto-1921',
+    path: `${COLOMBIA_COINAGE_PATH}50-centavos-lazareto-1921/`,
     chapterId: 'republica',
-    year: '1931',
+    year: '1921',
     denomination: { es: '50 centavos', en: '50 centavos' },
-    metal: { es: 'No determinado en este ejemplar', en: 'Not determined on this specimen' },
-    mint: { es: 'Sin marca de ceca en el disco', en: 'No mint mark on the disc' },
-    reference: 'Atribución pendiente · no es KM# 193.1',
+    metal: { es: 'Cuproníquel (tipo)', en: 'Copper-nickel (type specification)' },
+    mint: {
+      es: 'Bogotá (tipo; sin marca de ceca en el disco)',
+      en: 'Bogotá (type; no mint mark on the disc)',
+    },
+    reference: 'KM# L13 · Restrepo 417 · Hernández Cód. 316 · Numista N#7542',
     title: {
-      es: '50 centavos · Lazareto · 1931',
-      en: '50 centavos · Lazaretto · 1931',
+      es: '50 centavos · Lazareto · 1921',
+      en: '50 centavos · Lazaretto · 1921',
     },
     kicker: {
       es: 'Colombia-Numismática · Lazaretos',
       en: 'Colombia-Numismatics · Lazarettos',
     },
     lead: {
-      es: 'Cincuenta centavos con la cruz de los lazaretos y la fecha 1931 en el disco. El diseño es de esa serie. KM, Hernández y Restrepo no listan ese año, y esta ficha no le asigna número.',
-      en: 'A 50 centavos with the lazaretto cross and the date 1931 on the disc. The design belongs to that series. KM, Hernández, and Restrepo do not list that year, and this record assigns it no number.',
+      es: 'Cincuenta centavos de cuproníquel de 1921, con la cruz de los lazaretos y la fecha en el disco. Es el tipo KM# L13, Restrepo 417 y Hernández Cód. 316.',
+      en: 'A 1921 cupronickel 50 centavos, with the lazaretto cross and the date on the disc. It is type KM# L13, Restrepo 417, and Hernández Cód. 316.',
     },
     description: {
-      es: 'Este disco lleva grabada la fecha 1931, la leyenda REPUBLICA DE COLOMBIA —sin tilde, como está grabada— y la cruz del tipo de lazareto. La palabra del centro está gastada: se leen con más claridad BA y RETO, resto de LAZARETO. El reverso muestra un 50 ornamental sobre CENTAVOS, dentro de una corona vegetal atada con lazo, y una estrella sobre el valor. Dos estrellas flanquean la fecha. Ese es el módulo de curso limitado al cordón de Agua de Dios, Contratación y Caño del Oro. El 50 centavos nacional de 1931 es otra moneda: KM# 193.1, plata .900, 12,5 g, busto de Simón Bolívar, escudo con cóndor y leyenda CINCUENTA CENTAVOS, G. 12.500, LEY 0.900. Nada de eso está en este ejemplar. Numista, Restrepo y Hernández documentan el 50 centavos de este diseño en 1921 (KM# L13, Restrepo 417, Hernández Cód. 316, cuproníquel, canto liso) y en 1928 (KM# L14, Restrepo 418, Hernández Cód. 317, bronce, canto estriado). También hay un 50 centavos de lazareto de 1901, de otro diseño. No listan 1931. Esta ficha no asigna L13 ni L14 a la fecha grabada. Las iniciales RH de Roberto Hinestrosa son rasgo de los tipos de 1921 y 1928, bajo el lazo; aquí no se leen. El peso, el diámetro y el canto de esos catálogos no se midieron en este disco. Las tablas BanRep de moneda empiezan en 1987 y no cubren la pieza. El diseño no nombra un lazareto. No es el 2 centavos de 1921 (KM# L10) ni el latón de Palonegro de 1902. Sin encapsular. Que 1931 sea una emisión oficial de catálogo queda sin confirmar: puede tratarse de una fecha no listada, de una reacuñación o de una fecha alterada. Las fotografías no autentican el metal.',
-      en: 'This disc is engraved with the date 1931, the legend REPUBLICA DE COLOMBIA — without an accent, as engraved — and the lazaretto-type cross. The word in the centre is worn: BA and RETO, the remains of LAZARETO, read most clearly. The reverse shows an ornamental 50 above CENTAVOS, inside a leafy wreath tied with a bow, and a star above the value. Two stars flank the date. That is the module whose circulation was limited to the cordon of Agua de Dios, Contratación, and Caño del Oro. The national 50 centavos of 1931 is a different coin: KM# 193.1, .900 silver, 12.5 g, a bust of Simón Bolívar, arms with a condor, and the legend CINCUENTA CENTAVOS, G. 12.500, LEY 0.900. None of that is on this specimen. Numista, Restrepo, and Hernández document the 50 centavos of this design for 1921 (KM# L13, Restrepo 417, Hernández Cód. 316, copper-nickel, plain edge) and for 1928 (KM# L14, Restrepo 418, Hernández Cód. 317, bronze, reeded edge). There is also a 1901 lazaretto 50 centavos, of another design. They do not list 1931. This record assigns neither L13 nor L14 to the engraved date. The initials RH of Roberto Hinestrosa belong to the 1921 and 1928 types, under the bow; they cannot be read here. The weight, diameter, and edge in those catalogues were not measured on this disc. BanRep’s coin tables begin in 1987 and do not cover the piece. The design names no single lazaretto. It is not the 1921 2 centavos (KM# L10), nor the 1902 Palonegro brass. Unslabbed. Whether 1931 is an official catalogued emission remains unconfirmed: it may be an unlisted date, a restrike, or an altered date. The photographs do not authenticate the metal.',
+      es: 'En 1921 la Casa de Bogotá labró cuproníquel cuyo curso estaba limitado al cordón de los lazaretos: Agua de Dios, Contratación y Caño del Oro. Este disco muestra en el anverso la cruz con LAZARETO gastado, la leyenda REPUBLICA DE COLOMBIA —sin tilde, como está grabada— y la fecha 1921. Dos estrellas flanquean la fecha. El reverso muestra un 50 ornamental sobre CENTAVOS, dentro de una corona vegetal atada con lazo, y una estrella sobre el valor. Es el tipo KM# L13, Restrepo 417 y Hernández Cód. 316 (8.ª ed. 2023): cuproníquel, canto liso. El 50 centavos de 1928 es otro tipo, KM# L14, en bronce y con canto estriado; no es este disco. Las iniciales RH del grabador Roberto Hinestrosa son rasgo del tipo, bajo el lazo del reverso; aquí no se leen. El peso de 9,8 g, el diámetro de 30 mm y el canto liso son cifras de catálogo: este ejemplar no se pesó ni se midió. El diseño no nombra un lazareto. No es el 50 centavos nacional de plata (KM# 193.1, busto de Bolívar), ni el 2 centavos de 1921 (KM# L10), ni el latón de Palonegro de 1902. Sin encapsular. Las fotografías no autentican el metal.',
+      en: 'In 1921 the Bogotá mint struck cupronickel whose circulation was limited to the lazaretto cordon: Agua de Dios, Contratación, and Caño del Oro. This disc shows, on the obverse, the cross with worn LAZARETO, the legend REPUBLICA DE COLOMBIA — without an accent, as engraved — and the date 1921. Two stars flank the date. The reverse shows an ornamental 50 above CENTAVOS, inside a leafy wreath tied with a bow, and a star above the value. It is type KM# L13, Restrepo 417, and Hernández Cód. 316 (8th ed. 2023): copper-nickel, plain edge. The 1928 50 centavos is another type, KM# L14, in bronze and with a reeded edge; it is not this disc. The initials RH of engraver Roberto Hinestrosa belong to the type, under the reverse bow; they cannot be read here. A weight of 9.8 g, a diameter of 30 mm, and a plain edge are catalogue figures: this specimen was not weighed or measured. The design names no single lazaretto. It is not the national silver 50 centavos (KM# 193.1, Bolívar’s bust), nor the 1921 2 centavos (KM# L10), nor the 1902 Palonegro brass. Unslabbed. The photographs do not authenticate the metal.',
     },
     frontCaption: {
-      es: 'Anverso: cruz con LAZARETO gastado, leyenda REPUBLICA DE COLOMBIA y fecha 1931.',
-      en: 'Obverse: cross with worn LAZARETO, legend REPUBLICA DE COLOMBIA, and the date 1931.',
+      es: 'Anverso: cruz con LAZARETO gastado, leyenda REPUBLICA DE COLOMBIA y fecha 1921.',
+      en: 'Obverse: cross with worn LAZARETO, legend REPUBLICA DE COLOMBIA, and the date 1921.',
     },
     backCaption: {
       es: 'Reverso: 50 ornamental sobre CENTAVOS, dentro de una corona atada con lazo. Las iniciales RH no se leen.',
       en: 'Reverse: an ornamental 50 above CENTAVOS, inside a wreath tied with a bow. The initials RH cannot be read.',
     },
     scarcity: {
-      es: 'No hay una tirada publicada para un 50 centavos de lazareto fechado 1931. Numista da 120.000 piezas para el 1921 RH (N#7542, KM# L13) y 50.000 para el 1928 RH (N#21644, KM# L14). Esas cifras son de esas fechas, no de este disco. Las tablas BanRep de moneda empiezan en 1987. Esta ficha no publica precios ni un censo de encapsulados.',
-      en: 'No mintage is published for a lazaretto 50 centavos dated 1931. Numista gives 120,000 pieces for the 1921 RH issue (N#7542, KM# L13) and 50,000 for the 1928 RH issue (N#21644, KM# L14). Those figures belong to those dates, not to this disc. BanRep’s coin tables begin in 1987. This record publishes neither prices nor a slab census.',
+      es: 'Numista publica 120.000 piezas para el 1921 RH (N#7542, KM# L13). El 1928 RH (N#21644, KM# L14) publica 50.000 y es otra fecha. Las tablas BanRep de moneda empiezan en 1987. Esta ficha no publica precios ni un censo de encapsulados.',
+      en: 'Numista publishes 120,000 pieces for the 1921 RH issue (N#7542, KM# L13). The 1928 RH issue (N#21644, KM# L14) publishes 50,000 and is another date. BanRep’s coin tables begin in 1987. This record publishes neither prices nor a slab census.',
     },
     grade: {
-      es: 'Circulada, sin encapsular. La fecha 1931, la leyenda y el valor 50 se leen; LAZARETO está gastado y las iniciales RH no se leen. Las fotografías no autentican el metal (colección privada)',
-      en: 'Circulated, unslabbed. The date 1931, the legend, and the value 50 are readable; LAZARETO is worn and the initials RH cannot be read. Photographs do not authenticate the metal (private collection)',
+      es: 'Circulada, sin encapsular. La fecha 1921, la leyenda y el valor 50 se leen; LAZARETO está gastado y las iniciales RH no se leen. Las fotografías no autentican el metal (colección privada)',
+      en: 'Circulated, unslabbed. The date 1921, the legend, and the value 50 are readable; LAZARETO is worn and the initials RH cannot be read. Photographs do not authenticate the metal (private collection)',
     },
     images: {
-      composite: '/images/catalog/colombia/colombia-lazareto-50-centavos-1931-composite.jpg',
-      front: '/images/catalog/colombia/colombia-lazareto-50-centavos-1931-front.jpg',
-      back: '/images/catalog/colombia/colombia-lazareto-50-centavos-1931-back.jpg',
+      composite: '/images/catalog/colombia/colombia-lazareto-50-centavos-1921-composite.jpg',
+      front: '/images/catalog/colombia/colombia-lazareto-50-centavos-1921-front.jpg',
+      back: '/images/catalog/colombia/colombia-lazareto-50-centavos-1921-back.jpg',
     },
     sources: [
       {
@@ -2611,8 +2614,8 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
         es: 'Numista — 50 centavos, moneda de lazareto, 1921 (N#7542)',
         en: 'Numista — 50 centavos, leprosarium coinage, 1921 (N#7542)',
         note: {
-          es: 'KM# L13, Hernández Cód. 316, Restrepo 417. Cuproníquel de tipo, 9,8 g y 30 mm; canto liso. Publica 120.000 para el 1921 RH. Es el módulo de diseño, no la fecha de este disco. No se citan columnas de valor.',
-          en: 'KM# L13, Hernández Cód. 316, Restrepo 417. Type copper-nickel, 9.8 g and 30 mm; plain edge. It publishes 120,000 for the 1921 RH issue. That is the design module, not this disc’s date. Value columns are not cited.',
+          es: 'KM# L13, Hernández Cód. 316, Restrepo 417. Cuproníquel de tipo, 9,8 g y 30 mm; canto liso. Publica 120.000 para el 1921 RH. Es el tipo de este disco. No se citan columnas de valor.',
+          en: 'KM# L13, Hernández Cód. 316, Restrepo 417. Type copper-nickel, 9.8 g and 30 mm; plain edge. It publishes 120,000 for the 1921 RH issue. That is this disc’s type. Value columns are not cited.',
         },
       },
       {
@@ -2629,8 +2632,8 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
         es: 'Numista — 50 centavos de plata, Colombia, 1912–1933 (N#20273)',
         en: 'Numista — silver 50 centavos, Colombia, 1912–1933 (N#20273)',
         note: {
-          es: 'KM# 193.1: plata .900, 12,5 g, busto de Bolívar y escudo. Incluye 1931 y 1931 B. Es la moneda nacional de ese año, no este disco.',
-          en: 'KM# 193.1: .900 silver, 12.5 g, Bolívar’s bust and the arms. It includes 1931 and 1931-B. That is the national coin of that year, not this disc.',
+          es: 'KM# 193.1: plata .900, 12,5 g, busto de Bolívar y escudo. Es la moneda nacional de 50 centavos, no este disco de lazareto.',
+          en: 'KM# 193.1: .900 silver, 12.5 g, Bolívar’s bust and the arms. That is the national 50 centavos, not this lazaretto disc.',
         },
       },
       {
@@ -2638,8 +2641,8 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
         es: 'Pedro Pablo Hernández — Monedas y billetes de Colombia, 8.ª ed. 2023 (Numista L100183)',
         en: 'Pedro Pablo Hernández — Coins and Banknotes of Colombia, 8th ed. 2023 (Numista L100183)',
         note: {
-          es: 'Cód. 316 es el 50 centavos de 1921; Cód. 317, el de 1928. No se cita aquí una fila de 1931 para este diseño. No se publican columnas de precios ni láminas.',
-          en: 'Cód. 316 is the 1921 50 centavos; Cód. 317, the 1928 piece. No 1931 row for this design is cited here. Price columns and plates are not published.',
+          es: 'Cód. 316 es el 50 centavos de 1921, el tipo de este disco. Cód. 317 es el de 1928 y no se asigna aquí. No se publican columnas de precios ni láminas.',
+          en: 'Cód. 316 is the 1921 50 centavos, this disc’s type. Cód. 317 is the 1928 piece and is not assigned here. Price columns and plates are not published.',
         },
       },
       {
@@ -2647,8 +2650,8 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
         es: 'Banrepcultural — La moneda de los lazaretos',
         en: 'Banrepcultural — The coin of the lazarettos',
         note: {
-          es: 'Series de 1901, 1907, 1921 y 1928 para Agua de Dios, Contratación y Caño del Oro. El diseño de esta pieza no nombra uno de los tres, y la exposición no lista 1931.',
-          en: 'The 1901, 1907, 1921, and 1928 series for Agua de Dios, Contratación, and Caño del Oro. This piece’s design names none of the three, and the exhibition does not list 1931.',
+          es: 'Series de 1901, 1907, 1921 y 1928 para Agua de Dios, Contratación y Caño del Oro. El diseño de esta pieza no nombra uno de los tres.',
+          en: 'The 1901, 1907, 1921, and 1928 series for Agua de Dios, Contratación, and Caño del Oro. This piece’s design names none of the three.',
         },
       },
     ],
@@ -2985,8 +2988,8 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
       en: 'A 1916 silver 50 centavos with Bolívar facing right. The design matches KM# 193.1, small date, Birmingham or Bogotá. This disc was not weighed.',
     },
     description: {
-      es: 'Esta pieza es un 50 centavos de 1916 con el busto de Simón Bolívar a la derecha. El anverso lleva la leyenda REPUBLICA DE COLOMBIA —sin tilde, como está grabada— y la fecha 1916 entre puntos, bajo el corte del cuello. El reverso muestra el escudo bajo un cóndor, la leyenda CINCUENTA CENTAVOS, el peso de tipo 12.500 y la ley LEY 0.900. Ese diseño es el que Numista (N#20273) cataloga como KM# 193.1, fecha pequeña, en el módulo Birmingham/Bogotá, con una tirada de 1.060.000 piezas. Numista aparta el KM# 193.2 de Medellín por las letras mayores y por el ala y las banderas más cerca de la leyenda; esa separación no se midió en este disco gastado, y el ejemplar no trae letra de ceca. CoinVarieties registra el 1916(b) como KM 193.1, labrado para Bogotá, con la misma tirada de 1.060.000, plata 0,900, 12,5 g y 0,361 onzas troy de plata fina, y da al canto la leyenda DIOS LEI LIBERTAD. Greysheet da al mismo KM-193.1 de 1916, fecha pequeña, 12,5 g y 30 mm, y anota el canto estriado. 11,25 g es el producto de los 12,5 g de tipo por 0,900; no es un ensayo de este disco. El canto no se fotografió aparte, y las dos caras, en posición de lectura, no fijan el eje. Las tablas BanRep de moneda empiezan en 1987 y no cubren 1916. La cifra de 1.300.000 pertenece al KM# 274 de Filadelfia (CoinVarieties), otra emisión del mismo año. CoinVarieties anota que el busto de Bolívar sustituyó al de la Libertad, cuya última fecha sitúa en 1908, y llama común a la fecha de 1916 de Bogotá; no se publica un censo de supervivientes. El glosario de Hernández llama Bolívar de Roulin, o cara gorda, a los cincuenta centavos de 1916, entre otras fechas, y nombra al médico francés François Désiré Roulin. El busto no lleva firma, y la fotografía no separa esa cara de la delgada. El 50 centavos de latón de Santander de 1902 y el disco de lazareto fechado 1931 son otras fichas. Sin encapsular. El desgaste, el moteado oscuro y las marcas de superficie se ven en las fotografías; no autentican el metal ni dan un grado numérico.',
-      en: 'This piece is a 1916 50 centavos with the bust of Simón Bolívar facing right. The obverse carries the legend REPUBLICA DE COLOMBIA — without an accent, as engraved — and the date 1916 between dots, below the neck truncation. The reverse shows the arms under a condor, the legend CINCUENTA CENTAVOS, the type weight 12.500, and the fineness LEY 0.900. That design is what Numista (N#20273) catalogs as KM# 193.1, small date, in the Birmingham/Bogotá module, with a mintage of 1,060,000 pieces. Numista sets KM# 193.2 of Medellín apart by larger letters and by the wing and flags sitting closer to the legend; that gap was not measured on this worn disc, and the piece carries no mint letter. CoinVarieties records the 1916(b) as KM 193.1, struck for Bogotá, with the same mintage of 1,060,000, silver 0.900, 12.5 g, and 0.361 troy ounces of fine silver, and gives the edge the legend DIOS LEI LIBERTAD. Greysheet gives the same 1916 KM-193.1, small date, as 12.5 g and 30 mm, and lists a reeded edge. 11.25 g is the product of the 12.5 g type weight and 0.900; it is not an assay of this disc. The edge was not photographed separately, and the two faces, set upright for reading, do not fix the axis. BanRep’s coin tables begin in 1987 and do not cover 1916. The figure of 1,300,000 belongs to Philadelphia’s KM# 274 (CoinVarieties), a separate issue of the same year. CoinVarieties notes that the Bolívar bust replaced the Liberty head, whose last date it places in 1908, and calls the 1916 Bogotá date common; no surviving-population census is published. Hernández’s glossary calls the 50 centavos of 1916, among other dates, the Bolívar de Roulin, or fat face, and names the French physician François Désiré Roulin. The bust is unsigned, and the photograph does not separate that face from the thin one. The 1902 brass 50 centavos of Santander and the lazaretto disc dated 1931 are other records. Unslabbed. The wear, the dark mottling, and the surface marks show in the photographs; they do not authenticate the metal or assign a numerical grade.',
+      es: 'Esta pieza es un 50 centavos de 1916 con el busto de Simón Bolívar a la derecha. El anverso lleva la leyenda REPUBLICA DE COLOMBIA —sin tilde, como está grabada— y la fecha 1916 entre puntos, bajo el corte del cuello. El reverso muestra el escudo bajo un cóndor, la leyenda CINCUENTA CENTAVOS, el peso de tipo 12.500 y la ley LEY 0.900. Ese diseño es el que Numista (N#20273) cataloga como KM# 193.1, fecha pequeña, en el módulo Birmingham/Bogotá, con una tirada de 1.060.000 piezas. Numista aparta el KM# 193.2 de Medellín por las letras mayores y por el ala y las banderas más cerca de la leyenda; esa separación no se midió en este disco gastado, y el ejemplar no trae letra de ceca. CoinVarieties registra el 1916(b) como KM 193.1, labrado para Bogotá, con la misma tirada de 1.060.000, plata 0,900, 12,5 g y 0,361 onzas troy de plata fina, y da al canto la leyenda DIOS LEI LIBERTAD. Greysheet da al mismo KM-193.1 de 1916, fecha pequeña, 12,5 g y 30 mm, y anota el canto estriado. 11,25 g es el producto de los 12,5 g de tipo por 0,900; no es un ensayo de este disco. El canto no se fotografió aparte, y las dos caras, en posición de lectura, no fijan el eje. Las tablas BanRep de moneda empiezan en 1987 y no cubren 1916. La cifra de 1.300.000 pertenece al KM# 274 de Filadelfia (CoinVarieties), otra emisión del mismo año. CoinVarieties anota que el busto de Bolívar sustituyó al de la Libertad, cuya última fecha sitúa en 1908, y llama común a la fecha de 1916 de Bogotá; no se publica un censo de supervivientes. El glosario de Hernández llama Bolívar de Roulin, o cara gorda, a los cincuenta centavos de 1916, entre otras fechas, y nombra al médico francés François Désiré Roulin. El busto no lleva firma, y la fotografía no separa esa cara de la delgada. El 50 centavos de latón de Santander de 1902 y el 50 centavos de lazareto de 1921 son otras fichas. Sin encapsular. El desgaste, el moteado oscuro y las marcas de superficie se ven en las fotografías; no autentican el metal ni dan un grado numérico.',
+      en: 'This piece is a 1916 50 centavos with the bust of Simón Bolívar facing right. The obverse carries the legend REPUBLICA DE COLOMBIA — without an accent, as engraved — and the date 1916 between dots, below the neck truncation. The reverse shows the arms under a condor, the legend CINCUENTA CENTAVOS, the type weight 12.500, and the fineness LEY 0.900. That design is what Numista (N#20273) catalogs as KM# 193.1, small date, in the Birmingham/Bogotá module, with a mintage of 1,060,000 pieces. Numista sets KM# 193.2 of Medellín apart by larger letters and by the wing and flags sitting closer to the legend; that gap was not measured on this worn disc, and the piece carries no mint letter. CoinVarieties records the 1916(b) as KM 193.1, struck for Bogotá, with the same mintage of 1,060,000, silver 0.900, 12.5 g, and 0.361 troy ounces of fine silver, and gives the edge the legend DIOS LEI LIBERTAD. Greysheet gives the same 1916 KM-193.1, small date, as 12.5 g and 30 mm, and lists a reeded edge. 11.25 g is the product of the 12.5 g type weight and 0.900; it is not an assay of this disc. The edge was not photographed separately, and the two faces, set upright for reading, do not fix the axis. BanRep’s coin tables begin in 1987 and do not cover 1916. The figure of 1,300,000 belongs to Philadelphia’s KM# 274 (CoinVarieties), a separate issue of the same year. CoinVarieties notes that the Bolívar bust replaced the Liberty head, whose last date it places in 1908, and calls the 1916 Bogotá date common; no surviving-population census is published. Hernández’s glossary calls the 50 centavos of 1916, among other dates, the Bolívar de Roulin, or fat face, and names the French physician François Désiré Roulin. The bust is unsigned, and the photograph does not separate that face from the thin one. The 1902 brass 50 centavos of Santander and the 1921 lazaretto 50 centavos are other records. Unslabbed. The wear, the dark mottling, and the surface marks show in the photographs; they do not authenticate the metal or assign a numerical grade.',
     },
     frontCaption: {
       es: 'Anverso: busto de Simón Bolívar a la derecha, leyenda REPUBLICA DE COLOMBIA y fecha 1916.',
@@ -3067,10 +3070,10 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
     ],
     related: [
       {
-        href: `${COLOMBIA_COINAGE_PATH}50-centavos-lazareto-1931/`,
+        href: `${COLOMBIA_COINAGE_PATH}50-centavos-lazareto-1921/`,
         label: {
-          es: '50 centavos de lazareto, 1931',
-          en: 'Lazaretto 50 centavos, 1931',
+          es: '50 centavos de lazareto, 1921',
+          en: 'Lazaretto 50 centavos, 1921',
         },
       },
       {
