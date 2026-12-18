@@ -31,6 +31,8 @@ export type ColombiaCoinTypeId =
   | '10-centavos-palonegro-1902'
   | '20-centavos-palonegro-1902'
   | '50-centavos-palonegro-1902'
+  | '5-centavos-lazareto-1901'
+  | '10-centavos-lazareto-1901'
   | '2-centavos-lazareto-1921'
   | '50-centavos-1916-km193-1'
   | '50-centavos-lazareto-1931'
@@ -440,6 +442,42 @@ export const colombiaCoinTypes: ColombiaCoinType[] = [
     },
     flags: ['holding'],
     holdingId: '50-centavos-1916-km193-1',
+  },
+  {
+    id: '5-centavos-lazareto-1901',
+    era: 'republica',
+    year: '1901',
+    denomination: { es: '5 centavos', en: '5 centavos' },
+    issuer: {
+      es: 'Lazaretos (Agua de Dios, Contratación, Caño del Oro)',
+      en: 'Lazarettos (Agua de Dios, Contratación, Caño del Oro)',
+    },
+    reference: 'KM# L2 · Restrepo 364 · Hernández Cód. 304',
+    title: { es: '5 centavos · Lazareto · 1901', en: '5 centavos · Lazaretto · 1901' },
+    dek: {
+      es: 'Primera emisión del cordón sanitario, 1901. En la colección.',
+      en: 'First issue of the sanitary cordon, 1901. In the collection.',
+    },
+    flags: ['holding'],
+    holdingId: '5-centavos-lazareto-1901',
+  },
+  {
+    id: '10-centavos-lazareto-1901',
+    era: 'republica',
+    year: '1901',
+    denomination: { es: '10 centavos', en: '10 centavos' },
+    issuer: {
+      es: 'Lazaretos (Agua de Dios, Contratación, Caño del Oro)',
+      en: 'Lazarettos (Agua de Dios, Contratación, Caño del Oro)',
+    },
+    reference: 'KM# L3 · Restrepo 374 · Hernández Cód. 305',
+    title: { es: '10 centavos · Lazareto · 1901', en: '10 centavos · Lazaretto · 1901' },
+    dek: {
+      es: 'Primera emisión del cordón sanitario, 1901. En la colección.',
+      en: 'First issue of the sanitary cordon, 1901. In the collection.',
+    },
+    flags: ['holding'],
+    holdingId: '10-centavos-lazareto-1901',
   },
   {
     id: '2-centavos-lazareto-1921',

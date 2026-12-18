@@ -29,6 +29,8 @@ export type ColombiaCoinagePieceId =
   | '1-escudo-bogota-1820-nr-jf'
   | '8-reales-bogota-1821-ba-jf'
   | '1-peso-bogota-1826-jf'
+  | '5-centavos-lazareto-1901'
+  | '10-centavos-lazareto-1901'
   | '2-centavos-lazareto-1921'
   | '50-centavos-lazareto-1931'
   | '50-centavos-santander-1902'
@@ -2269,6 +2271,196 @@ export const colombiaCoinagePieces: ColombiaCoinagePiece[] = orderSantaFeHolding
         label: {
           es: '1 escudo de Bogotá, Fernando VII, 1820 NR–JF',
           en: 'Bogotá 1 escudo, Ferdinand VII, 1820 NR–JF',
+        },
+      },
+    ],
+  },
+  {
+    id: '5-centavos-lazareto-1901',
+    path: `${COLOMBIA_COINAGE_PATH}5-centavos-lazareto-1901/`,
+    chapterId: 'republica',
+    year: '1901',
+    denomination: { es: '5 centavos', en: '5 centavos' },
+    metal: {
+      es: 'Bronce (Hernández); Numista dice latón',
+      en: 'Bronze (Hernández); Numista says brass',
+    },
+    mint: { es: 'Bogotá (BOGOTÁ en el disco)', en: 'Bogotá (BOGOTÁ on the disc)' },
+    reference: 'KM# L2 · Restrepo 364 · Hernández Cód. 304 · Numista N#24866',
+    title: {
+      es: '5 centavos · Lazareto · 1901',
+      en: '5 centavos · Lazaretto · 1901',
+    },
+    kicker: {
+      es: 'Colombia-Numismática · Lazaretos',
+      en: 'Colombia-Numismatics · Lazarettos',
+    },
+    lead: {
+      es: 'Cinco centavos de 1901 para el cordón de los lazaretos. El anverso lleva la cruz con LAZARETO y la fecha; el reverso, el 5 y BOGOTÁ.',
+      en: 'A 1901 five centavos for the lazaretto cordon. The obverse carries the cross with LAZARETO and the date; the reverse, the 5 and BOGOTÁ.',
+    },
+    description: {
+      es: 'El decreto 300 del 12 de marzo de 1901 mandó moneda de curso limitado a Agua de Dios, Contratación y Caño del Oro. Este disco es el 5 centavos de esa primera emisión. En esta ficha el anverso es la cruz de brazos curvos con LAZARETO, CINCO CENTAVOS en arco y la fecha 1901 entre dos puntos. El reverso lleva REPUBLICA DE COLOMBIA —sin tilde, como está grabada— alrededor de un círculo con el 5 sobre CENTAVOS, y BOGOTÁ abajo, con tilde y entre dos puntos. Numista llama anverso a esa cara con la leyenda de la República. Es el tipo KM# L2, Restrepo 364, Hernández Cód. 304 (8.ª ed. 2023, según el cotejo de Numista) y Numista N#24866. Hernández describe el metal como bronce; Numista, como latón. Las fotografías no autentican el metal. Numista da 2,55 g, 18 mm, canto estriado y alineación moneda, y anota un peso variable entre 2,3 y 2,55 g. Este ejemplar no se pesó ni se midió, y el canto no está fotografiado. El diseño no nombra un lazareto. No es el 2 centavos de cuproníquel de 1921 (KM# L10) ni el latón de Palonegro de 1902. Sin encapsular.',
+      en: 'Decree 300 of 12 March 1901 ordered coin whose circulation was limited to Agua de Dios, Contratación, and Caño del Oro. This disc is the 5 centavos of that first issue. On this record the obverse is the curved-arm cross with LAZARETO, CINCO CENTAVOS in an arc, and the date 1901 between two dots. The reverse carries REPUBLICA DE COLOMBIA — without an accent, as engraved — around a circle with 5 above CENTAVOS, and BOGOTÁ below, with the accent and between two dots. Numista calls that Republic side the obverse. It is type KM# L2, Restrepo 364, Hernández Cód. 304 (8th ed. 2023, as Numista concorded), and Numista N#24866. Hernández describes the metal as bronze; Numista, as brass. The photographs do not authenticate the metal. Numista gives 2.55 g, 18 mm, a reeded edge, and coin alignment, and notes a weight that varies between 2.3 and 2.55 g. This specimen was not weighed or measured, and the edge is not photographed. The design names no single lazaretto. It is not the 1921 cupronickel 2 centavos (KM# L10), nor the 1902 Palonegro brass. Unslabbed.',
+    },
+    frontCaption: {
+      es: 'Anverso: cruz con LAZARETO, CINCO CENTAVOS y fecha 1901 entre dos puntos.',
+      en: 'Obverse: cross with LAZARETO, CINCO CENTAVOS, and the date 1901 between two dots.',
+    },
+    backCaption: {
+      es: 'Reverso: REPUBLICA DE COLOMBIA, el 5 sobre CENTAVOS y BOGOTÁ entre dos puntos.',
+      en: 'Reverse: REPUBLICA DE COLOMBIA, 5 above CENTAVOS, and BOGOTÁ between two dots.',
+    },
+    scarcity: {
+      es: 'Numista publica 15.000 piezas para el 1901 con marca B (N#24866). Es una cifra de catálogo, no un parte de la Casa de Moneda. El decreto se cita por resúmenes, con un facial de unos 20.000 pesos para toda la emisión de 1901, no para este valor. Las tablas BanRep de moneda empiezan en 1987. Esta ficha no publica precios ni un censo de encapsulados.',
+      en: 'Numista publishes 15,000 pieces for the 1901 issue with the B mark (N#24866). That is a catalogue figure, not a Casa de Moneda report. The decree is cited from summaries, with a face value of about 20,000 pesos for the whole 1901 issue, not for this denomination. BanRep’s coin tables begin in 1987. This record publishes neither prices nor a slab census.',
+    },
+    grade: {
+      es: 'Circulada, sin encapsular. LAZARETO, CINCO CENTAVOS, 1901, el 5 y BOGOTÁ se leen. Hay manchas oscuras en el campo. El canto no está fotografiado. Las fotografías no autentican el metal (colección privada)',
+      en: 'Circulated, unslabbed. LAZARETO, CINCO CENTAVOS, 1901, the 5, and BOGOTÁ are readable. Dark spots sit in the field. The edge is not photographed. Photographs do not authenticate the metal (private collection)',
+    },
+    images: {
+      composite: '/images/catalog/colombia/colombia-lazareto-5-centavos-1901-composite.jpg',
+      front: '/images/catalog/colombia/colombia-lazareto-5-centavos-1901-front.jpg',
+      back: '/images/catalog/colombia/colombia-lazareto-5-centavos-1901-back.jpg',
+    },
+    sources: [
+      {
+        href: 'https://en.numista.com/24866',
+        es: 'Numista — 5 centavos, moneda de lazareto, Colombia, 1901 (N#24866)',
+        en: 'Numista — 5 centavos, leprosarium coinage, Colombia, 1901 (N#24866)',
+        note: {
+          es: 'KM# L2, Hernández# 304, Restrepo# 364. Latón de catálogo, 2,55 g y 18 mm; canto estriado; alineación moneda. Publica 15.000 para el 1901 B. Llama anverso a la cara con REPUBLICA DE COLOMBIA. No se citan aquí columnas de valor.',
+          en: 'KM# L2, Hernández# 304, Restrepo# 364. Catalogue brass, 2.55 g and 18 mm; reeded edge; coin alignment. It publishes 15,000 for the 1901 B issue. It calls the REPUBLICA DE COLOMBIA side the obverse. Value columns are not cited here.',
+        },
+      },
+      {
+        href: 'https://en.numista.com/L100183',
+        es: 'Pedro Pablo Hernández — Monedas y billetes de Colombia, 8.ª ed. 2023 (Numista L100183)',
+        en: 'Pedro Pablo Hernández — Coins and Banknotes of Colombia, 8th ed. 2023 (Numista L100183)',
+        note: {
+          es: 'Numista concuerda el 5 centavos de 1901 con Hernández# 304. El OCR de la tabla de lazaretos describe el 5 centavos de 1901, Bogotá, en bronce. No se publican columnas de precios ni láminas.',
+          en: 'Numista concorded the 1901 5 centavos with Hernández# 304. The lazaretto-table OCR describes the 1901 5 centavos, Bogotá, in bronze. Price columns and plates are not published.',
+        },
+      },
+      {
+        href: 'https://www.banrepcultural.org/exposiciones/la-moneda-de-los-lazaretos',
+        es: 'Banrepcultural — La moneda de los lazaretos',
+        en: 'Banrepcultural — The coin of the lazarettos',
+        note: {
+          es: 'El decreto 300 del 12 de marzo de 1901 ordenó veinte mil pesos en bronce de 5, 10, 20 y 50 centavos para los lazaretos. El diseño de esta pieza no nombra uno de los tres.',
+          en: 'Decree 300 of 12 March 1901 ordered twenty thousand pesos in bronze of 5, 10, 20, and 50 centavos for the lazarettos. This piece’s design names none of the three.',
+        },
+      },
+    ],
+    related: [
+      {
+        href: LAZARETTOS_NUMISMATICS_PATH,
+        label: {
+          es: 'Numismática de los Lazaretos',
+          en: 'Numismatics of the Lazarettos',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}10-centavos-lazareto-1901/`,
+        label: {
+          es: '10 centavos de lazareto, 1901',
+          en: 'Lazaretto 10 centavos, 1901',
+        },
+      },
+    ],
+  },
+  {
+    id: '10-centavos-lazareto-1901',
+    path: `${COLOMBIA_COINAGE_PATH}10-centavos-lazareto-1901/`,
+    chapterId: 'republica',
+    year: '1901',
+    denomination: { es: '10 centavos', en: '10 centavos' },
+    metal: {
+      es: 'Bronce (Hernández); Numista dice latón',
+      en: 'Bronze (Hernández); Numista says brass',
+    },
+    mint: { es: 'Bogotá (BOGOTA en el disco)', en: 'Bogotá (BOGOTA on the disc)' },
+    reference: 'KM# L3 · Restrepo 374 · Hernández Cód. 305 · Numista N#24880',
+    title: {
+      es: '10 centavos · Lazareto · 1901',
+      en: '10 centavos · Lazaretto · 1901',
+    },
+    kicker: {
+      es: 'Colombia-Numismática · Lazaretos',
+      en: 'Colombia-Numismatics · Lazarettos',
+    },
+    lead: {
+      es: 'Diez centavos de 1901 para el cordón de los lazaretos. El anverso lleva la cruz con LAZARETO y BOGOTA; el reverso, el 10 y la fecha.',
+      en: 'A 1901 ten centavos for the lazaretto cordon. The obverse carries the cross with LAZARETO and BOGOTA; the reverse, the 10 and the date.',
+    },
+    description: {
+      es: 'El decreto 300 del 12 de marzo de 1901 mandó moneda de curso limitado a Agua de Dios, Contratación y Caño del Oro. Este disco es el 10 centavos de esa primera emisión. En esta ficha el anverso es la cruz de brazos curvos con LAZARETO, DIEZ CENTAVOS en arco y BOGOTA abajo, sin tilde visible, entre dos rosetas. El reverso lleva REPUBLICA DE COLOMBIA —sin tilde, como está grabada— alrededor del 10 sobre CENTAVOS, y la fecha 1901 entre dos estrellas. Numista llama anverso a esa cara con la leyenda de la República y la fecha. Es el tipo KM# L3, Restrepo 374, Hernández Cód. 305 (8.ª ed. 2023, según el cotejo de Numista) y Numista N#24880. Hernández describe el metal como bronce; Numista, como latón. Las fotografías no autentican el metal. Numista da 3,69 g, 20,5 mm, canto estriado y alineación moneda, y anota un peso variable entre 3,3 y 3,69 g. Este ejemplar no se pesó ni se midió, y el canto no está fotografiado. El diseño no nombra un lazareto. No es el 10 centavos de cuproníquel de 1921 ni el latón de Palonegro de 1902. Sin encapsular.',
+      en: 'Decree 300 of 12 March 1901 ordered coin whose circulation was limited to Agua de Dios, Contratación, and Caño del Oro. This disc is the 10 centavos of that first issue. On this record the obverse is the curved-arm cross with LAZARETO, DIEZ CENTAVOS in an arc, and BOGOTA below, with no visible accent, between two rosettes. The reverse carries REPUBLICA DE COLOMBIA — without an accent, as engraved — around 10 above CENTAVOS, and the date 1901 between two stars. Numista calls that Republic side, with the date, the obverse. It is type KM# L3, Restrepo 374, Hernández Cód. 305 (8th ed. 2023, as Numista concorded), and Numista N#24880. Hernández describes the metal as bronze; Numista, as brass. The photographs do not authenticate the metal. Numista gives 3.69 g, 20.5 mm, a reeded edge, and coin alignment, and notes a weight that varies between 3.3 and 3.69 g. This specimen was not weighed or measured, and the edge is not photographed. The design names no single lazaretto. It is not the 1921 cupronickel 10 centavos, nor the 1902 Palonegro brass. Unslabbed.',
+    },
+    frontCaption: {
+      es: 'Anverso: cruz con LAZARETO, DIEZ CENTAVOS y BOGOTA entre dos rosetas.',
+      en: 'Obverse: cross with LAZARETO, DIEZ CENTAVOS, and BOGOTA between two rosettes.',
+    },
+    backCaption: {
+      es: 'Reverso: REPUBLICA DE COLOMBIA, el 10 sobre CENTAVOS y fecha 1901 entre dos estrellas.',
+      en: 'Reverse: REPUBLICA DE COLOMBIA, 10 above CENTAVOS, and the date 1901 between two stars.',
+    },
+    scarcity: {
+      es: 'Numista publica 10.000 piezas para el 1901 con marca B (N#24880). Es una cifra de catálogo, no un parte de la Casa de Moneda. El decreto se cita por resúmenes, con un facial de unos 20.000 pesos para toda la emisión de 1901, no para este valor. Las tablas BanRep de moneda empiezan en 1987. Esta ficha no publica precios ni un censo de encapsulados.',
+      en: 'Numista publishes 10,000 pieces for the 1901 issue with the B mark (N#24880). That is a catalogue figure, not a Casa de Moneda report. The decree is cited from summaries, with a face value of about 20,000 pesos for the whole 1901 issue, not for this denomination. BanRep’s coin tables begin in 1987. This record publishes neither prices nor a slab census.',
+    },
+    grade: {
+      es: 'Circulada, sin encapsular. LAZARETO, DIEZ CENTAVOS, BOGOTA, el 10 y 1901 se leen. El relieve está gastado y el campo, oscurecido. El canto no está fotografiado. Las fotografías no autentican el metal (colección privada)',
+      en: 'Circulated, unslabbed. LAZARETO, DIEZ CENTAVOS, BOGOTA, the 10, and 1901 are readable. The relief is worn and the field is darkened. The edge is not photographed. Photographs do not authenticate the metal (private collection)',
+    },
+    images: {
+      composite: '/images/catalog/colombia/colombia-lazareto-10-centavos-1901-composite.jpg',
+      front: '/images/catalog/colombia/colombia-lazareto-10-centavos-1901-front.jpg',
+      back: '/images/catalog/colombia/colombia-lazareto-10-centavos-1901-back.jpg',
+    },
+    sources: [
+      {
+        href: 'https://en.numista.com/24880',
+        es: 'Numista — 10 centavos, moneda de lazareto, Colombia, 1901 (N#24880)',
+        en: 'Numista — 10 centavos, leprosarium coinage, Colombia, 1901 (N#24880)',
+        note: {
+          es: 'KM# L3, Hernández# 305, Restrepo# 374. Latón de catálogo, 3,69 g y 20,5 mm; canto estriado; alineación moneda. Publica 10.000 para el 1901 B. Llama anverso a la cara con REPUBLICA DE COLOMBIA y la fecha. No se citan aquí columnas de valor.',
+          en: 'KM# L3, Hernández# 305, Restrepo# 374. Catalogue brass, 3.69 g and 20.5 mm; reeded edge; coin alignment. It publishes 10,000 for the 1901 B issue. It calls the REPUBLICA DE COLOMBIA side, with the date, the obverse. Value columns are not cited here.',
+        },
+      },
+      {
+        href: 'https://en.numista.com/L100183',
+        es: 'Pedro Pablo Hernández — Monedas y billetes de Colombia, 8.ª ed. 2023 (Numista L100183)',
+        en: 'Pedro Pablo Hernández — Coins and Banknotes of Colombia, 8th ed. 2023 (Numista L100183)',
+        note: {
+          es: 'Numista concuerda el 10 centavos de 1901 con Hernández# 305. El OCR de la tabla de lazaretos describe el 10 centavos de 1901, Bogotá, en bronce. No se publican columnas de precios ni láminas.',
+          en: 'Numista concorded the 1901 10 centavos with Hernández# 305. The lazaretto-table OCR describes the 1901 10 centavos, Bogotá, in bronze. Price columns and plates are not published.',
+        },
+      },
+      {
+        href: 'https://www.banrepcultural.org/exposiciones/la-moneda-de-los-lazaretos',
+        es: 'Banrepcultural — La moneda de los lazaretos',
+        en: 'Banrepcultural — The coin of the lazarettos',
+        note: {
+          es: 'El decreto 300 del 12 de marzo de 1901 ordenó veinte mil pesos en bronce de 5, 10, 20 y 50 centavos para los lazaretos. El diseño de esta pieza no nombra uno de los tres.',
+          en: 'Decree 300 of 12 March 1901 ordered twenty thousand pesos in bronze of 5, 10, 20, and 50 centavos for the lazarettos. This piece’s design names none of the three.',
+        },
+      },
+    ],
+    related: [
+      {
+        href: LAZARETTOS_NUMISMATICS_PATH,
+        label: {
+          es: 'Numismática de los Lazaretos',
+          en: 'Numismatics of the Lazarettos',
+        },
+      },
+      {
+        href: `${COLOMBIA_COINAGE_PATH}5-centavos-lazareto-1901/`,
+        label: {
+          es: '5 centavos de lazareto, 1901',
+          en: 'Lazaretto 5 centavos, 1901',
         },
       },
     ],
