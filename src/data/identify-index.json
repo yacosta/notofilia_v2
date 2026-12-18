@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T21:58:04.018Z",
+  "generatedAt": "2026-12-18T01:33:01.969Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -630,7 +630,7 @@
     {
       "pieceId": "1-4-real-santa-marta-1820",
       "face": "front",
-      "hash": "006b37d4b0513300",
+      "hash": "0071d35450553300",
       "kind": "coin",
       "path": "/coleccion/colombia-numismatica/1-4-real-santa-marta-1820/",
       "pick": "KM# B4 · Restrepo 104 · Hernández 11 · Numista N#18073",
@@ -643,7 +643,7 @@
     {
       "pieceId": "1-4-real-santa-marta-1820",
       "face": "front",
-      "hash": "00163364421b0f00",
+      "hash": "002b1d4a33319500",
       "kind": "coin",
       "path": "/coleccion/colombia-numismatica/1-4-real-santa-marta-1820/",
       "pick": "KM# B4 · Restrepo 104 · Hernández 11 · Numista N#18073",
@@ -656,7 +656,7 @@
     {
       "pieceId": "1-4-real-santa-marta-1820",
       "face": "back",
-      "hash": "001e2d4b56151700",
+      "hash": "009a55b1a9650c00",
       "kind": "coin",
       "path": "/coleccion/colombia-numismatica/1-4-real-santa-marta-1820/",
       "pick": "KM# B4 · Restrepo 104 · Hernández 11 · Numista N#18073",
