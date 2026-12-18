@@ -87,8 +87,8 @@ export const colombiaCoinageChapters: ColombiaCoinageChapter[] = [
     },
     note: {
       before: {
-        es: 'La moneda de los lazaretos empieza antes de las fichas de 1921 y del disco fechado 1931: el decreto 300 de 1901 y la serie de 1907 están en ',
-        en: 'Lazaretto coin begins before the 1921 records and the disc dated 1931: decree 300 of 1901 and the 1907 series are on ',
+        es: 'La moneda de los lazaretos incluye las fichas de 1901, el 2 centavos de 1921 y el disco fechado 1931: el decreto 300 de 1901 y la serie de 1907 están en ',
+        en: 'Lazaretto coin includes the 1901 records, the 1921 2 centavos, and the disc dated 1931: decree 300 of 1901 and the 1907 series are on ',
       },
       path: LAZARETTOS_NUMISMATICS_PATH,
       label: {

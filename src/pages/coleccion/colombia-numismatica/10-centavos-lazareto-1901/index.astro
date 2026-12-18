@@ -1,0 +1,9 @@
+---
+import ColombiaCoinPage from '../../../../components/catalog/ColombiaCoinPage.astro';
+import { coinagePieceById } from '../../../../data/colombia-coinage-pieces';
+
+const piece = coinagePieceById('10-centavos-lazareto-1901');
+if (!piece) throw new Error('Missing Lazareto 1901 10 centavos');
+---
+
+<ColombiaCoinPage locale="es" piece={piece} />

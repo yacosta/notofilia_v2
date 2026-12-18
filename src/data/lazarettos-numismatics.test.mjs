@@ -24,6 +24,8 @@ const bodyEn = readFileSync(new URL('./lazarettos-numismatics/en.html', import.m
 
 const COIN_PATH = '/coleccion/colombia-numismatica/2-centavos-lazareto-1921/';
 const COIN_1931_PATH = '/coleccion/colombia-numismatica/50-centavos-lazareto-1931/';
+const COIN_1901_FIVE_PATH = '/coleccion/colombia-numismatica/5-centavos-lazareto-1901/';
+const COIN_1901_TEN_PATH = '/coleccion/colombia-numismatica/10-centavos-lazareto-1901/';
 
 describe('Lazaretto essay and the 1921 2 centavos', () => {
   it('links the essay to the published coin and the coin back to the essay', () => {
@@ -44,6 +46,18 @@ describe('Lazaretto essay and the 1921 2 centavos', () => {
     assert.match(bodyEn, new RegExp(`href="${COIN_PATH}"`));
     assert.match(bodyEs, new RegExp(`href="${COIN_1931_PATH}"`));
     assert.match(bodyEn, new RegExp(`href="${COIN_1931_PATH}"`));
+    assert.match(bodyEs, new RegExp(`href="${COIN_1901_FIVE_PATH}"`));
+    assert.match(bodyEn, new RegExp(`href="${COIN_1901_FIVE_PATH}"`));
+    assert.match(bodyEs, new RegExp(`href="${COIN_1901_TEN_PATH}"`));
+    assert.match(bodyEn, new RegExp(`href="${COIN_1901_TEN_PATH}"`));
+    assert.equal(
+      localizePath(COIN_1901_FIVE_PATH, 'en'),
+      '/en/collection/colombia-numismatics/5-centavos-lazareto-1901/',
+    );
+    assert.equal(
+      localizePath(COIN_1901_TEN_PATH, 'en'),
+      '/en/collection/colombia-numismatics/10-centavos-lazareto-1901/',
+    );
     assert.match(bodyEs, /no asigna L13 ni L14/);
     assert.match(bodyEn, /assigns neither L13 nor L14/);
     assert.match(bodyEs, /el anverso lleva la cruz/);
@@ -74,6 +88,11 @@ describe('Lazaretto essay and the 1921 2 centavos', () => {
     assert.match(pageSource, /lazarettoCardAlt/);
     assert.match(pageSource, /LAZARETTO_1931_HOLDING_ID/);
     assert.match(pageSource, /t\.holdingCta1931/);
+    assert.match(pageSource, /LAZARETTO_1901_FIVE_HOLDING_ID/);
+    assert.match(pageSource, /LAZARETTO_1901_TEN_HOLDING_ID/);
+    assert.match(pageSource, /t\.holdingCta1901Five/);
+    assert.match(pageSource, /t\.holdingCta1901Ten/);
+    assert.match(pageSource, /lazarettoComposite/);
     assert.match(lazarettosNumismaticsCopy.es.holdingCta, /2 centavos de 1921/);
     assert.match(lazarettosNumismaticsCopy.en.holdingCta, /1921 2 centavos/);
     assert.match(lazarettosNumismaticsCopy.es.holdingCta1931, /50 centavos de 1931/);

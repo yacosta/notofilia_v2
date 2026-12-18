@@ -768,7 +768,7 @@ export function searchDocuments(locale: Locale): SearchDocument[] {
         en: lazarettosNumismaticsCopy.en.metaDescription,
       },
       extra:
-        'coscoja lazareto Caño del Loro Contratación Agua de Dios cruz de San Lázaro Marroquín 1901 1921 2 centavos KM L10 leprocomio',
+        'coscoja lazareto Caño del Loro Contratación Agua de Dios cruz de San Lázaro Marroquín 1901 1921 2 centavos 5 centavos 10 centavos KM L2 KM L3 KM L10 leprocomio',
     },
     {
       href: INDIAN_HEAD_QUARTER_EAGLE_PATH,

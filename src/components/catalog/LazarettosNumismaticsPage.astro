@@ -7,9 +7,11 @@ import { coinagePieceById, coinagePiecePath } from '../../data/colombia-coinage-
 import { enhanceProseHtml } from '../../data/editorial';
 import { LAZARETTOS_PATH } from '../../data/lazarettos';
 import {
-  LAZARETTO_1921_COMPOSITE,
+  LAZARETTO_1901_FIVE_HOLDING_ID,
+  LAZARETTO_1901_TEN_HOLDING_ID,
   LAZARETTO_1921_HOLDING_ID,
   LAZARETTO_1931_HOLDING_ID,
+  lazarettoComposite,
   LAZARETTOS_NUMISMATICS_HERO,
   lazarettoCardAlt,
   lazarettosNumismaticsCopy,
@@ -33,15 +35,21 @@ const pathname = lazarettosNumismaticsPath(locale);
 const numismaticaHref = localizePath(NUMISMATICA_PATH, locale);
 const caseHref = localizePath(LAZARETTOS_PATH, locale);
 const body = enhanceProseHtml(locale === 'en' ? bodyEn : bodyEs, locale);
-const holdingIds = [LAZARETTO_1921_HOLDING_ID, LAZARETTO_1931_HOLDING_ID] as const;
+const holdingIds = [
+  LAZARETTO_1901_FIVE_HOLDING_ID,
+  LAZARETTO_1901_TEN_HOLDING_ID,
+  LAZARETTO_1921_HOLDING_ID,
+  LAZARETTO_1931_HOLDING_ID,
+] as const;
 const holdings = holdingIds.map((id) => {
   const piece = coinagePieceById(id);
   if (!piece) throw new Error(`Missing lazaretto holding ${id}`);
   return piece;
 });
-const holding = holdings[0];
-const holdingHref = coinagePiecePath(holding, locale);
-const holding1931Href = coinagePiecePath(holdings[1], locale);
+const holdingHref = coinagePiecePath(holdings[2], locale);
+const holding1931Href = coinagePiecePath(holdings[3], locale);
+const holding1901FiveHref = coinagePiecePath(holdings[0], locale);
+const holding1901TenHref = coinagePiecePath(holdings[1], locale);
 const hero = LAZARETTOS_NUMISMATICS_HERO[locale];
 const ogImage = hero.src;
 const pageUrl = new URL(pathname, SITE_URL).href;
@@ -132,8 +140,8 @@ const jsonLd = {
                 <CatalogThumb
                   src={piece.images.composite}
                   alt={lazarettoCardAlt(piece.id, locale)}
-                  width={LAZARETTO_1921_COMPOSITE.width}
-                  height={LAZARETTO_1921_COMPOSITE.height}
+                  width={lazarettoComposite(piece.id).width}
+                  height={lazarettoComposite(piece.id).height}
                   class="mb-3 aspect-[3/2] w-full rounded-[2px] bg-bg object-contain sm:mb-4"
                 />
                 <h3 class="mb-2 mt-0 font-display text-[clamp(0.85rem,2.2vw,1.35rem)] leading-tight font-normal text-cream-dim group-hover:text-cream">
@@ -152,6 +160,12 @@ const jsonLd = {
       <div class="prose-notofilia" lang={locale} set:html={body} />
 
       <p class="mt-12 flex flex-col gap-3 font-sans text-[15px]">
+        <a href={holding1901FiveHref} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
+          {t.holdingCta1901Five}
+        </a>
+        <a href={holding1901TenHref} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
+          {t.holdingCta1901Ten}
+        </a>
         <a href={holdingHref} class="inline-flex min-h-11 items-center text-gold-light hover:text-cream">
           {t.holdingCta}
         </a>

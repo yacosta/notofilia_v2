@@ -55,9 +55,9 @@ describe('US Series 1934A yellow-seal $10 star Fr. 2309★', () => {
     assert.match(printed, /★01160539A/);
     assert.match(printed, /★01008001A–★01284000A/);
     assert.doesNotMatch(note, /\$\d{3,}|\$\d+\.\d/);
-    assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
-    assert.equal(additions.at(-1)?.kind, 'banknote');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
+    assert.equal(additions.at(-1)?.id, 'co-1901-10-centavos-lazareto');
+    assert.equal(additions.at(-1)?.kind, 'coin');
+    assert.equal(catalogAdditions.at(-1)?.id, 'co-1901-10-centavos-lazareto-km-l3');
   });
 
   it('keeps thin ES and EN piece routes on the United States note layout', () => {

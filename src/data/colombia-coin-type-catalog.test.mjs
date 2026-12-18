@@ -77,13 +77,15 @@ describe('Colombia coin type catalog enrichment', () => {
     assert.match(coinCatalogSource, /holdingId: '1-peso-bogota-1826-jf'/);
     assert.match(coinCatalogSource, /holdingId: '1-real-bogota-1810-nr-jf'/);
     assert.match(coinCatalogSource, /holdingId: '2-reales-cartagena-1812-1814'/);
+    assert.match(coinCatalogSource, /holdingId: '5-centavos-lazareto-1901'/);
+    assert.match(coinCatalogSource, /holdingId: '10-centavos-lazareto-1901'/);
     assert.match(coinCatalogSource, /holdingId: '2-centavos-lazareto-1921'/);
     assert.match(coinCatalogSource, /holdingId: '50-centavos-lazareto-1931'/);
     assert.match(coinCatalogSource, /holdingId: '50-centavos-santander-1902'/);
     assert.match(coinCatalogSource, /holdingId: '20-centavos-santander-1902'/);
     assert.match(coinCatalogSource, /holdingId: '10-centavos-santander-1902'/);
     assert.match(coinCatalogSource, /holdingId: '50-centavos-1916-km193-1'/);
-    assert.equal([...coinCatalogSource.matchAll(/holdingId:/g)].length, 24);
+    assert.equal([...coinCatalogSource.matchAll(/holdingId:/g)].length, 26);
     assert.match(coinagePieceSource, /'2-escudos-bogota-nd-felipe-v'/);
     assert.match(coinagePieceSource, /Restrepo M80 \/ KM 17\.2 \(comparación\)/);
     const bogotaCob = coinagePieceSource.slice(
@@ -165,6 +167,8 @@ describe('Colombia coin type catalog enrichment', () => {
     );
     assert.doesNotMatch(bogota1826, /tirada de \d/);
     assert.doesNotMatch(bogota1826, /\$\s*\d/);
+    assert.match(coinagePieceSource, /'5-centavos-lazareto-1901'/);
+    assert.match(coinagePieceSource, /'10-centavos-lazareto-1901'/);
     assert.match(coinagePieceSource, /'2-centavos-lazareto-1921'/);
     assert.match(coinagePieceSource, /'50-centavos-lazareto-1931'/);
     assert.match(coinagePieceSource, /'50-centavos-santander-1902'/);

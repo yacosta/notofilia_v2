@@ -274,6 +274,8 @@ export const additions: Holding[] = [
   { id: 'mx-1970-1-peso-k000825', kind: 'banknote', country: 'MX' },
   { id: 'us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US' },
   { id: 'us-sc-1934a-yellow-seal-star-01160539a', kind: 'banknote', country: 'US' },
+  { id: 'co-1901-5-centavos-lazareto', kind: 'coin', country: 'CO' },
+  { id: 'co-1901-10-centavos-lazareto', kind: 'coin', country: 'CO' },
 ];
 
 /** Newly added catalog records (fichas), independent of piece counts. */
@@ -472,6 +474,8 @@ export const catalogAdditions: CatalogEntry[] = [
   { id: 'mx-1970-1-peso-p59l' },
   { id: 'us-nj-178-1776-6s' },
   { id: 'us-sc-1934a-yellow-seal-fr2309-star' },
+  { id: 'co-1901-5-centavos-lazareto-km-l2' },
+  { id: 'co-1901-10-centavos-lazareto-km-l3' },
 ];
 
 export type CollectionStats = {

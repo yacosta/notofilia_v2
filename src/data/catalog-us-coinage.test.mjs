@@ -371,7 +371,7 @@ describe('US 1856 Indian Princess gold dollar', () => {
     assert.match(holdings, /fj-2018-1-dollar-coca-cola-4417680-048', kind: 'coin', country: 'FJ'/);
     assert.match(
       holdings,
-      /us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US' },\n  \{ id: 'us-sc-1934a-yellow-seal-star-01160539a', kind: 'banknote', country: 'US' },\n];/,
+      /us-nj-178-6s-1776-11338', kind: 'banknote', country: 'US' },\n  \{ id: 'us-sc-1934a-yellow-seal-star-01160539a', kind: 'banknote', country: 'US' },\n  \{ id: 'co-1901-5-centavos-lazareto', kind: 'coin', country: 'CO' },\n  \{ id: 'co-1901-10-centavos-lazareto', kind: 'coin', country: 'CO' },\n];/,
     );
   });
 });

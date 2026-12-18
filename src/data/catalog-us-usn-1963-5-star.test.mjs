@@ -54,9 +54,9 @@ describe('US Series 1963 star $5 Fr. 1536★', () => {
     assert.match(printed, /March 1964 and November 1967/);
     assert.doesNotMatch(note, /\$\d{2,}/);
     assert.doesNotMatch(note, /Decreto 188/);
-    assert.equal(additions.at(-1)?.id, 'us-sc-1934a-yellow-seal-star-01160539a');
-    assert.equal(additions.at(-1)?.kind, 'banknote');
-    assert.equal(catalogAdditions.at(-1)?.id, 'us-sc-1934a-yellow-seal-fr2309-star');
+    assert.equal(additions.at(-1)?.id, 'co-1901-10-centavos-lazareto');
+    assert.equal(additions.at(-1)?.kind, 'coin');
+    assert.equal(catalogAdditions.at(-1)?.id, 'co-1901-10-centavos-lazareto-km-l3');
   });
 
   it('keeps thin ES and EN piece routes on the United States note layout', () => {

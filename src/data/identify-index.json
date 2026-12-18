@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T01:33:01.969Z",
+  "generatedAt": "2026-12-18T04:10:01.656Z",
   "algorithm": "dhash-9x8",
   "faces": [
     {
@@ -781,6 +781,84 @@
       "title": {
         "es": "1 peso · Bogotá JF · 1826",
         "en": "1 peso · Bogotá JF · 1826"
+      }
+    },
+    {
+      "pieceId": "5-centavos-lazareto-1901",
+      "face": "front",
+      "hash": "006195943633a300",
+      "kind": "coin",
+      "path": "/coleccion/colombia-numismatica/5-centavos-lazareto-1901/",
+      "pick": "KM# L2 · Restrepo 364 · Hernández Cód. 304 · Numista N#24866",
+      "image": "/images/catalog/colombia/colombia-lazareto-5-centavos-1901-composite.jpg",
+      "title": {
+        "es": "5 centavos · Lazareto · 1901",
+        "en": "5 centavos · Lazaretto · 1901"
+      }
+    },
+    {
+      "pieceId": "5-centavos-lazareto-1901",
+      "face": "front",
+      "hash": "0096616ce3591400",
+      "kind": "coin",
+      "path": "/coleccion/colombia-numismatica/5-centavos-lazareto-1901/",
+      "pick": "KM# L2 · Restrepo 364 · Hernández Cód. 304 · Numista N#24866",
+      "image": "/images/catalog/colombia/colombia-lazareto-5-centavos-1901-front.jpg",
+      "title": {
+        "es": "5 centavos · Lazareto · 1901",
+        "en": "5 centavos · Lazaretto · 1901"
+      }
+    },
+    {
+      "pieceId": "5-centavos-lazareto-1901",
+      "face": "back",
+      "hash": "000a5be6cf6f0e00",
+      "kind": "coin",
+      "path": "/coleccion/colombia-numismatica/5-centavos-lazareto-1901/",
+      "pick": "KM# L2 · Restrepo 364 · Hernández Cód. 304 · Numista N#24866",
+      "image": "/images/catalog/colombia/colombia-lazareto-5-centavos-1901-back.jpg",
+      "title": {
+        "es": "5 centavos · Lazareto · 1901",
+        "en": "5 centavos · Lazaretto · 1901"
+      }
+    },
+    {
+      "pieceId": "10-centavos-lazareto-1901",
+      "face": "front",
+      "hash": "006155b5b453a300",
+      "kind": "coin",
+      "path": "/coleccion/colombia-numismatica/10-centavos-lazareto-1901/",
+      "pick": "KM# L3 · Restrepo 374 · Hernández Cód. 305 · Numista N#24880",
+      "image": "/images/catalog/colombia/colombia-lazareto-10-centavos-1901-composite.jpg",
+      "title": {
+        "es": "10 centavos · Lazareto · 1901",
+        "en": "10 centavos · Lazaretto · 1901"
+      }
+    },
+    {
+      "pieceId": "10-centavos-lazareto-1901",
+      "face": "front",
+      "hash": "008a555437271400",
+      "kind": "coin",
+      "path": "/coleccion/colombia-numismatica/10-centavos-lazareto-1901/",
+      "pick": "KM# L3 · Restrepo 374 · Hernández Cód. 305 · Numista N#24880",
+      "image": "/images/catalog/colombia/colombia-lazareto-10-centavos-1901-front.jpg",
+      "title": {
+        "es": "10 centavos · Lazareto · 1901",
+        "en": "10 centavos · Lazaretto · 1901"
+      }
+    },
+    {
+      "pieceId": "10-centavos-lazareto-1901",
+      "face": "back",
+      "hash": "00162b5c55531700",
+      "kind": "coin",
+      "path": "/coleccion/colombia-numismatica/10-centavos-lazareto-1901/",
+      "pick": "KM# L3 · Restrepo 374 · Hernández Cód. 305 · Numista N#24880",
+      "image": "/images/catalog/colombia/colombia-lazareto-10-centavos-1901-back.jpg",
+      "title": {
+        "es": "10 centavos · Lazareto · 1901",
+        "en": "10 centavos · Lazaretto · 1901"
       }
     },
     {
