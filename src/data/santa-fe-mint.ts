@@ -224,7 +224,7 @@ export const santaFeMintCopy: Record<Locale, SantaFeMintCopy> = {
         id: 'vitrina',
         title: 'Lo que guarda esta vitrina',
         paragraphs: [
-          'Nueve discos: la macuquina de Felipe V; los 1 escudos NR–JJ de 1795 y 1802; el real de 1810 NR–JF; los 1 escudos NR–JF de 1811 y 1820; el 8 reales de 1821 BA–JF; el peso de oro de 1826 JF; y el 2 centavos Lazareto de 1921. El 50 centavos de 1916 (KM# 193.1) se lista como Birmingham / Bogotá, sin marca en el disco: no entra aquí. Tampoco el 50 centavos Lazareto de 1931, sin marca de ceca, ni las coscojas de Santander, ni Popayán.',
+          'Nueve discos: la macuquina de Felipe V; los 1 escudos NR–JJ de 1795 y 1802; el real de 1810 NR–JF; los 1 escudos NR–JF de 1811 y 1820; el 8 reales de 1821 BA–JF; el peso de oro de 1826 JF; y el 2 centavos Lazareto de 1921. El 50 centavos de 1916 (KM# 193.1) se lista como Birmingham / Bogotá, sin marca en el disco: no entra aquí. Tampoco el 50 centavos Lazareto de 1921, sin marca de ceca en el disco, ni las coscojas de Santander, ni Popayán.',
           'No se publica un censo de encapsulados ni un martillo. Las fotografías no autentican el metal. Las tablas BanRep de moneda empiezan en 1987.',
         ],
       },
@@ -391,7 +391,7 @@ export const santaFeMintCopy: Record<Locale, SantaFeMintCopy> = {
         id: 'vitrina',
         title: 'What this case holds',
         paragraphs: [
-          'Nine discs: the Philip V cob; the 1795 and 1802 NR–JJ 1 escudos; the 1810 NR–JF real; the 1811 and 1820 NR–JF 1 escudos; the 1821 BA–JF 8 reales; the 1826 JF gold peso; and the 1921 Lazaretto 2 centavos. The 1916 50 centavos (KM# 193.1) is listed as Birmingham / Bogotá, with no mark on the disc: it does not enter here. Neither does the 1931 Lazaretto 50 centavos, without a mint mark, nor the Santander coscojas, nor Popayán.',
+          'Nine discs: the Philip V cob; the 1795 and 1802 NR–JJ 1 escudos; the 1810 NR–JF real; the 1811 and 1820 NR–JF 1 escudos; the 1821 BA–JF 8 reales; the 1826 JF gold peso; and the 1921 Lazaretto 2 centavos. The 1916 50 centavos (KM# 193.1) is listed as Birmingham / Bogotá, with no mark on the disc: it does not enter here. Neither does the 1921 Lazaretto 50 centavos, with no mint mark on the disc, nor the Santander coscojas, nor Popayán.',
           'No slab census and no hammer are published. Photographs do not authenticate the metal. BanRep’s coin tables begin in 1987.',
         ],
       },

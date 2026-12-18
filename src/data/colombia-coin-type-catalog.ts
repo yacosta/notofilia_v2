@@ -35,7 +35,7 @@ export type ColombiaCoinTypeId =
   | '10-centavos-lazareto-1901'
   | '2-centavos-lazareto-1921'
   | '50-centavos-1916-km193-1'
-  | '50-centavos-lazareto-1931'
+  | '50-centavos-lazareto-1921'
   | 'lazareto-50-centavos-1928'
   | '50-pesos-1989'
   | '200-pesos-1994'
@@ -498,22 +498,22 @@ export const colombiaCoinTypes: ColombiaCoinType[] = [
     holdingId: '2-centavos-lazareto-1921',
   },
   {
-    id: '50-centavos-lazareto-1931',
+    id: '50-centavos-lazareto-1921',
     era: 'republica',
-    year: '1931',
+    year: '1921',
     denomination: { es: '50 centavos', en: '50 centavos' },
     issuer: {
       es: 'Lazaretos (Agua de Dios, Contratación, Caño del Oro)',
       en: 'Lazarettos (Agua de Dios, Contratación, Caño del Oro)',
     },
-    reference: 'Atribución pendiente · no es KM# 193.1',
-    title: { es: '50 centavos · Lazareto · 1931', en: '50 centavos · Lazaretto · 1931' },
+    reference: 'KM# L13 · Restrepo 417 · Hernández Cód. 316',
+    title: { es: '50 centavos · Lazareto · 1921', en: '50 centavos · Lazaretto · 1921' },
     dek: {
-      es: 'Disco fechado 1931 con la cruz y el valor entre ramos. En la colección. KM, Hernández y Restrepo no listan ese año; no se asigna L13 ni L14.',
-      en: 'A disc dated 1931 with the cross and the value inside a wreath. In the collection. KM, Hernández, and Restrepo do not list that year; neither L13 nor L14 is assigned.',
+      es: 'Cuproníquel de 1921 para el cordón sanitario, KM# L13. En la colección.',
+      en: '1921 cupronickel for the sanitary cordon, KM# L13. In the collection.',
     },
     flags: ['holding'],
-    holdingId: '50-centavos-lazareto-1931',
+    holdingId: '50-centavos-lazareto-1921',
   },
   {
     id: 'lazareto-50-centavos-1928',
@@ -524,8 +524,8 @@ export const colombiaCoinTypes: ColombiaCoinType[] = [
     reference: 'Hernández 8.ª ed. 2023',
     title: { es: '50 centavos · lazareto · 1928', en: '50 centavos · lazaretto · 1928' },
     dek: {
-      es: 'Última acuñación de la moneda exclusiva del cordón, bajo Abadía Méndez: solo 50 centavos en bronce, KM# L14. Banrepcultural y Hernández la documentan. Esta vitrina no tiene el año 1928. El disco fechado 1931 es otra ficha y no lleva ese número.',
-      en: 'Last striking of the exclusive cordon coin, under Abadía Méndez: only bronze 50 centavos, KM# L14. Banrepcultural and Hernández document it. This case does not have the year 1928. The disc dated 1931 is another record and does not carry that number.',
+      es: 'Última acuñación de la moneda exclusiva del cordón, bajo Abadía Méndez: solo 50 centavos en bronce, KM# L14. Banrepcultural y Hernández la documentan. Esta vitrina no tiene el año 1928. El 50 centavos de 1921 es otra ficha, KM# L13.',
+      en: 'Last striking of the exclusive cordon coin, under Abadía Méndez: only bronze 50 centavos, KM# L14. Banrepcultural and Hernández document it. This case does not have the year 1928. The 1921 50 centavos is another record, KM# L13.',
     },
     flags: ['pending'],
   },

@@ -75,13 +75,15 @@ describe('Colombia coinage guide', () => {
     assert.match(body.en, /1 July 1994/);
   });
 
-  it('keeps the lazaretto note honest about 1901, 1907, and 1931', () => {
+  it('keeps the lazaretto note on the 1901, 1907, and 1921 issues', () => {
     const note = chapter('republica').note;
     assert.match(note.before.es, /decreto 300 de 1901/);
     assert.match(note.before.es, /1907/);
-    assert.match(note.after.es, /no listan ese 1931/);
-    assert.match(note.after.es, /no le asigna número/);
-    assert.match(note.after.en, /assigns it no number/);
+    assert.match(note.before.es, /50 centavos de 1921/);
+    assert.match(note.after.es, /KM# L13/);
+    assert.match(note.after.es, /KM# L14/);
+    assert.match(note.after.en, /KM# L13/);
+    assert.match(note.after.en, /not in this case/);
     assert.doesNotMatch(dataSource, /falsific/i);
     assert.doesNotMatch(dataSource, /contemporary forgery/i);
   });

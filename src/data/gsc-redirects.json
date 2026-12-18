@@ -3,9 +3,9 @@
   "csv": "docs/seo/gsc-404-2026-09.csv",
   "counts": {
     "gone": 16,
-    "existing": 1719,
+    "existing": 1721,
     "legacy-dc": 64,
-    "manual": 57,
+    "manual": 61,
     "last-slug": 8,
     "category-hub": 26,
     "hub-fallback": 109,
@@ -954,6 +954,16 @@
       "target": "/coleccion/estados-unidos/mpc-vietnam/20-dolares-serie-692/",
       "status": 301,
       "rule": "last-slug"
+    },
+    "/coleccion/colombia-numismatica/50-centavos-lazareto-1931/": {
+      "target": "/coleccion/colombia-numismatica/50-centavos-lazareto-1921/",
+      "status": 301,
+      "rule": "manual"
+    },
+    "/coleccion/colombia-numismatica/50-centavos-lazareto-1931": {
+      "target": "/coleccion/colombia-numismatica/50-centavos-lazareto-1921/",
+      "status": 301,
+      "rule": "manual"
     },
     "/coleccion/colombia-numismatica/fichas-de-hacienda/manzano-farming-co/10-1901/": {
       "target": "/coleccion/colombia-numismatica/fichas-de-hacienda/manzano-farming-co/manzano_10_1901/",
@@ -2325,13 +2335,23 @@
       "status": 301,
       "rule": "existing"
     },
+    "/en/coleccion/colombia-numismatica/50-centavos-lazareto-1921/": {
+      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
+      "status": 301,
+      "rule": "existing"
+    },
+    "/en/coleccion/colombia-numismatica/50-centavos-lazareto-1921": {
+      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
+      "status": 301,
+      "rule": "existing"
+    },
     "/en/coleccion/colombia-numismatica/50-centavos-lazareto-1931/": {
-      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1931/",
+      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
       "status": 301,
       "rule": "existing"
     },
     "/en/coleccion/colombia-numismatica/50-centavos-lazareto-1931": {
-      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1931/",
+      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
       "status": 301,
       "rule": "existing"
     },
@@ -5562,6 +5582,16 @@
     },
     "/en/collection/city-bank-new-haven/5-dollars": {
       "target": "/en/collection/united-states/5-dollars-city-bank-new-haven/",
+      "status": 301,
+      "rule": "manual"
+    },
+    "/en/collection/colombia-numismatics/50-centavos-lazareto-1931/": {
+      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
+      "status": 301,
+      "rule": "manual"
+    },
+    "/en/collection/colombia-numismatics/50-centavos-lazareto-1931": {
+      "target": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
       "status": 301,
       "rule": "manual"
     },

@@ -426,12 +426,12 @@
       "redirectTo": ""
     },
     {
-      "path": "/coleccion/colombia-numismatica/50-centavos-lazareto-1931/",
+      "path": "/coleccion/colombia-numismatica/50-centavos-lazareto-1921/",
       "lang": "es",
       "type": "catalogue",
-      "lastSlug": "50-centavos-lazareto-1931",
-      "title": "Moneda de 50 centavos, 1931",
-      "alternate": "/en/collection/colombia-numismatics/50-centavos-lazareto-1931/",
+      "lastSlug": "50-centavos-lazareto-1921",
+      "title": "Moneda de 50 centavos, 1921",
+      "alternate": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
       "redirectTo": ""
     },
     {
@@ -3243,13 +3243,13 @@
       "redirectTo": "/en/collection/colombia-numismatics/50-centavos-1916-km193-1/"
     },
     {
-      "path": "/en/coleccion/colombia-numismatica/50-centavos-lazareto-1931/",
+      "path": "/en/coleccion/colombia-numismatica/50-centavos-lazareto-1921/",
       "lang": "en",
       "type": "catalogue",
-      "lastSlug": "50-centavos-lazareto-1931",
-      "title": "Redirecting to: /en/collection/colombia-numismatics/50-centavos-lazareto-1931/",
+      "lastSlug": "50-centavos-lazareto-1921",
+      "title": "Redirecting to: /en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
       "alternate": "",
-      "redirectTo": "/en/collection/colombia-numismatics/50-centavos-lazareto-1931/"
+      "redirectTo": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/"
     },
     {
       "path": "/en/coleccion/colombia-numismatica/50-centavos-santander-1902/",
@@ -6348,12 +6348,12 @@
       "redirectTo": ""
     },
     {
-      "path": "/en/collection/colombia-numismatics/50-centavos-lazareto-1931/",
+      "path": "/en/collection/colombia-numismatics/50-centavos-lazareto-1921/",
       "lang": "en",
       "type": "catalogue",
-      "lastSlug": "50-centavos-lazareto-1931",
-      "title": "50 centavos coin, 1931",
-      "alternate": "/coleccion/colombia-numismatica/50-centavos-lazareto-1931/",
+      "lastSlug": "50-centavos-lazareto-1921",
+      "title": "50 centavos coin, 1921",
+      "alternate": "/coleccion/colombia-numismatica/50-centavos-lazareto-1921/",
       "redirectTo": ""
     },
     {

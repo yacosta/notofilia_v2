@@ -87,8 +87,8 @@ export const colombiaCoinageChapters: ColombiaCoinageChapter[] = [
     },
     note: {
       before: {
-        es: 'La moneda de los lazaretos incluye las fichas de 1901, el 2 centavos de 1921 y el disco fechado 1931: el decreto 300 de 1901 y la serie de 1907 están en ',
-        en: 'Lazaretto coin includes the 1901 records, the 1921 2 centavos, and the disc dated 1931: decree 300 of 1901 and the 1907 series are on ',
+        es: 'La moneda de los lazaretos incluye las fichas de 1901, el 2 centavos de 1921 y el 50 centavos de 1921: el decreto 300 de 1901 y la serie de 1907 están en ',
+        en: 'Lazaretto coin includes the 1901 records, the 1921 2 centavos, and the 1921 50 centavos: decree 300 of 1901 and the 1907 series are on ',
       },
       path: LAZARETTOS_NUMISMATICS_PATH,
       label: {
@@ -96,8 +96,8 @@ export const colombiaCoinageChapters: ColombiaCoinageChapter[] = [
         en: 'Numismatics of the Lazarettos',
       },
       after: {
-        es: '. KM, Hernández y Restrepo no listan ese 1931, y la ficha no le asigna número.',
-        en: '. KM, Hernández, and Restrepo do not list that 1931, and the record assigns it no number.',
+        es: '. El 50 centavos de 1921 es KM# L13. El bronce de 1928, KM# L14, no está en esta vitrina.',
+        en: '. The 1921 50 centavos is KM# L13. The 1928 bronze, KM# L14, is not in this case.',
       },
     },
   },

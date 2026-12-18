@@ -38,6 +38,12 @@ function normalizeRedirects(map) {
 
 /** Hand-written 301s. Applied after generated maps so a specific target wins the slash collision. */
 const explicitRedirects = {
+    '/coleccion/colombia-numismatica/50-centavos-lazareto-1931/':
+      '/coleccion/colombia-numismatica/50-centavos-lazareto-1921/',
+    '/en/collection/colombia-numismatics/50-centavos-lazareto-1931/':
+      '/en/collection/colombia-numismatics/50-centavos-lazareto-1921/',
+    '/en/coleccion/colombia-numismatica/50-centavos-lazareto-1931/':
+      '/en/collection/colombia-numismatics/50-centavos-lazareto-1921/',
     '/coleccion/colombia-numismatica/fichas-de-hacienda/manzano-farming-co/10-1901/':
       '/coleccion/colombia-numismatica/fichas-de-hacienda/manzano-farming-co/manzano_10_1901/',
     '/en/collection/colombia-numismatics/hacienda-tokens/manzano-farming-co/10-1901/':
